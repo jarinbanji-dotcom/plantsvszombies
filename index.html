@@ -951,7 +951,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   outline:2px solid #fbbf24;
   border-radius:3px;
 }
-#chat-search-input:focus{ border-color:var(--accent); }
+#chat-search-input:focus,#pv-search-input:focus{ border-color:var(--accent); }
 
 /* ── Love Stats ── */
 .stats-card{background:rgba(255,255,255,.05);border:1px solid rgba(240,171,252,.15);border-radius:16px;padding:20px;margin-bottom:16px;}
@@ -1187,7 +1187,18 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
       <div class="pv-title">Nikky &amp; Grey <span class="pv-badge">Preview</span></div>
       <div class="pv-sub" id="pv-subtitle">Jun 1 – Oct 1, 2026 · Read-only</div>
     </div>
+    <button class="icon-btn" id="pv-open-search" title="Search" style="flex-shrink:0;">🔍</button>
     <button class="pv-cal-btn" id="pv-open-cal">📅 Calendar</button>
+  </div>
+  <!-- Preview in-chat search bar (same behaviour as main chat search) -->
+  <div id="pv-search-bar" style="display:none;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;background:var(--bg-sidebar);border-bottom:1px solid var(--border);flex-shrink:0;">
+    <input id="pv-search-input" placeholder="Search messages…" autocomplete="off" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);user-select:text;-webkit-user-select:text;"/>
+    <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:auto;">
+      <span id="pv-search-count" style="font-size:12px;color:var(--text-muted);white-space:nowrap;"></span>
+      <button class="icon-btn" id="pv-search-prev" title="Previous">↑</button>
+      <button class="icon-btn" id="pv-search-next" title="Next">↓</button>
+      <button class="icon-btn" id="pv-search-close" title="Close">✕</button>
+    </div>
   </div>
   <div id="pv-messages">
     <div class="pv-empty"><div class="spinner"></div><span>Loading chats…</span></div>
@@ -4890,6 +4901,7 @@ document.addEventListener("touchstart", function(e){
   var pvHasMoreUp   = false;
   var pvLoading     = false;
   var pvLoaded      = false;
+  var pvEpoch       = 0;   // bumps whenever the list is rebuilt, so stale page-loads are ignored
   var activeCalMonth = 5;
   var selectedDateKey = null;
 
@@ -5024,6 +5036,7 @@ document.addEventListener("touchstart", function(e){
   }
 
   function renderInitial(msgs, highlightDateKey){
+    pvEpoch++; pvLoading = false;
     listEl.innerHTML = "";
     if(!msgs.length){
       listEl.innerHTML = '<div class="pv-empty">💬 No chats found for this date.</div>';
@@ -5056,9 +5069,11 @@ document.addEventListener("touchstart", function(e){
   function loadMoreDown(){
     if(pvLoading || !pvHasMoreDown || !pvLastTs) return;
     pvLoading = true;
+    var ep = pvEpoch;
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(pvLastTs + 1).endAt(PREVIEW_END).limitToFirst(PAGE_SIZE)
       .once("value", function(snap){
+        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) — drop stale page
         pvLoading = false;
         var msgs = extractMsgs(snap);
         if(!msgs.length){ pvHasMoreDown = false; return; }
@@ -5083,9 +5098,11 @@ document.addEventListener("touchstart", function(e){
   function loadMoreUp(){
     if(pvLoading || !pvHasMoreUp || !pvFirstTs) return;
     pvLoading = true;
+    var ep = pvEpoch;
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(PREVIEW_START).endAt(pvFirstTs - 1).limitToLast(PAGE_SIZE)
       .once("value", function(snap){
+        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) — drop stale page
         pvLoading = false;
         var msgs = extractMsgs(snap);
         if(!msgs.length){ pvHasMoreUp = false; return; }
@@ -5173,6 +5190,172 @@ document.addEventListener("touchstart", function(e){
   document.getElementById("pv-open-cal").addEventListener("click", function(){ renderCalendar(); calModal.classList.add("open"); });
   document.getElementById("pv-cal-close").addEventListener("click", function(){ calModal.classList.remove("open"); });
   calModal.addEventListener("click", function(e){ if(e.target === calModal) calModal.classList.remove("open"); });
+
+  // ── Preview in-chat search (same behaviour as the main chat search) ──
+  var pvSearchBar   = document.getElementById("pv-search-bar");
+  var pvSearchInput = document.getElementById("pv-search-input");
+  var pvSearchCount = document.getElementById("pv-search-count");
+  var pvSearchResults = [], pvSearchIdx = 0, pvSearchDebounce = null;
+  var pvSearchToken = 0, pvJumpToken = 0;
+  var pvSearchIndex = null; // text messages in the preview range, read once then reused
+
+  function pvSearchIsOpen(){ return pvSearchBar.style.display !== "none"; }
+
+  function pvClearHighlights(){
+    listEl.querySelectorAll(".msg-highlight,.msg-highlight-current").forEach(function(el){
+      el.classList.remove("msg-highlight", "msg-highlight-current");
+    });
+  }
+
+  function pvCloseSearch(){
+    pvSearchBar.style.display = "none";
+    pvSearchInput.blur();
+    pvSearchInput.value = "";
+    pvSearchCount.textContent = "";
+    pvClearHighlights();
+    pvSearchResults = []; pvSearchIdx = 0;
+    pvSearchToken++; pvJumpToken++;      // cancel anything still in flight
+    listEl.style.visibility = "visible";
+  }
+
+  function pvLoadIndex(cb){
+    if(pvSearchIndex) return cb(null);
+    db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
+      .startAt(PREVIEW_START).endAt(PREVIEW_END)
+      .once("value", function(snap){
+        var arr = [];
+        snap.forEach(function(c){
+          var v = c.val();
+          if(v && v.ts && v.text) arr.push({ key: c.key, ts: v.ts, lower: String(v.text).toLowerCase() });
+        });
+        arr.sort(function(a, b){ return a.ts - b.ts; });
+        pvSearchIndex = arr;
+        cb(null);
+      }, function(err){ cb(err); });
+  }
+
+  function pvDoSearch(q){
+    pvClearHighlights();
+    pvSearchResults = []; pvSearchIdx = 0;
+    var token = ++pvSearchToken;
+    if(!q || !q.trim()){ pvSearchCount.textContent = ""; return; }
+    pvSearchCount.textContent = "Searching…";
+    var lower = q.toLowerCase();
+    pvLoadIndex(function(err){
+      if(token !== pvSearchToken || !pvSearchIsOpen()) return;
+      if(err){ pvSearchCount.textContent = "Search failed"; return; }
+      var all = pvSearchIndex.filter(function(m){ return m.lower.indexOf(lower) !== -1; });
+      if(!all.length){ pvSearchCount.textContent = "No results"; return; }
+      pvSearchResults = all;
+      pvSearchIdx = all.length - 1;      // start from the most recent match
+      pvJumpToResult();
+    });
+  }
+
+  function pvHighlightRow(row){
+    pvClearHighlights();
+    var bt = row.querySelector(".bubble-text");
+    if(bt) bt.classList.add("msg-highlight-current");
+  }
+
+  function pvJumpToResult(){
+    if(!pvSearchResults.length) return;
+    var item = pvSearchResults[pvSearchIdx];
+    pvSearchCount.textContent = (pvSearchIdx + 1) + " / " + pvSearchResults.length;
+
+    // Already on screen → just highlight + scroll
+    var existing = listEl.querySelector('.msg-row[data-key="' + item.key + '"]');
+    if(existing){
+      pvHighlightRow(existing);
+      existing.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+
+    // Not loaded → fetch a window of messages above and below it
+    var jt = ++pvJumpToken;
+    listEl.style.visibility = "hidden";
+    var older = null, newer = null, failed = false;
+
+    function fail(){
+      if(failed || jt !== pvJumpToken) return;
+      failed = true;
+      listEl.style.visibility = "visible";
+      pvSearchCount.textContent = "Load failed";
+    }
+    function finish(){
+      if(failed || older === null || newer === null || jt !== pvJumpToken) return;
+
+      var seen = {}, msgs = [];
+      older.concat(newer).forEach(function(m){
+        if(!seen[m.key]){ seen[m.key] = 1; msgs.push(m); }
+      });
+      msgs.sort(function(a, b){ return a.val.ts - b.val.ts || (a.key < b.key ? -1 : 1); });
+
+      pvEpoch++; pvLoading = false;
+      listEl.innerHTML = "";
+      var frag = document.createDocumentFragment(), lastDk = null;
+      msgs.forEach(function(m){
+        var dk = toDateKey(m.val.ts);
+        if(dk !== lastDk){
+          var sep = document.createElement("div");
+          sep.className = "date-sep"; sep.dataset.datekey = dk; sep.textContent = fmtDate(m.val.ts);
+          frag.appendChild(sep); lastDk = dk;
+        }
+        frag.appendChild(buildMsgRow(m));
+      });
+      listEl.appendChild(frag);
+      pvFirstTs = msgs[0].val.ts;
+      pvLastTs  = msgs[msgs.length - 1].val.ts;
+      pvHasMoreUp   = older.length >= PAGE_SIZE && pvFirstTs > PREVIEW_START;
+      pvHasMoreDown = newer.length >= PAGE_SIZE && pvLastTs  < PREVIEW_END;
+
+      function center(){
+        var target = listEl.querySelector('.msg-row[data-key="' + item.key + '"]');
+        if(target) target.scrollIntoView({ behavior: "instant", block: "center" });
+        return target;
+      }
+      var target = center();
+      if(target) pvHighlightRow(target);
+      listEl.style.visibility = "visible";
+      // images/gifs lazy-load and shift layout — re-centre once more
+      setTimeout(function(){ if(jt === pvJumpToken) center(); }, 150);
+    }
+
+    db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
+      .startAt(PREVIEW_START).endAt(item.ts).limitToLast(PAGE_SIZE)
+      .once("value", function(s){ older = extractMsgs(s); finish(); }, fail);
+    db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
+      .startAt(item.ts).endAt(PREVIEW_END).limitToFirst(PAGE_SIZE)
+      .once("value", function(s){ newer = extractMsgs(s); finish(); }, fail);
+  }
+
+  function pvGoNext(){   // same direction as main chat: towards older matches
+    if(!pvSearchResults.length) return;
+    pvSearchIdx = (pvSearchIdx - 1 + pvSearchResults.length) % pvSearchResults.length;
+    pvJumpToResult();
+  }
+  function pvGoPrev(){
+    if(!pvSearchResults.length) return;
+    pvSearchIdx = (pvSearchIdx + 1) % pvSearchResults.length;
+    pvJumpToResult();
+  }
+
+  document.getElementById("pv-open-search").addEventListener("click", function(){
+    if(pvSearchIsOpen()){ pvCloseSearch(); }
+    else { pvSearchBar.style.display = "flex"; pvSearchInput.focus(); }
+  });
+  document.getElementById("pv-search-close").addEventListener("click", pvCloseSearch);
+  document.getElementById("pv-search-next").addEventListener("click", pvGoNext);
+  document.getElementById("pv-search-prev").addEventListener("click", pvGoPrev);
+  pvSearchInput.addEventListener("input", function(){
+    clearTimeout(pvSearchDebounce);
+    var q = this.value;
+    pvSearchDebounce = setTimeout(function(){ pvDoSearch(q); }, 400);
+  });
+  pvSearchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); pvGoNext(); }
+    if(e.key === "Escape") pvCloseSearch();
+  });
 
   window.openPreviewPage = function(){
     screenEl.classList.add("open");
