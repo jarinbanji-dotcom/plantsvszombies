@@ -4851,52 +4851,6 @@ document.addEventListener("touchstart", function(e){
     decoy.classList.add("hide");
     document.getElementById("loading-screen").style.display = "none";
     document.getElementById("secret-msg-screen").classList.add("show");
-    startMessageTracking();
-  }
-
-  // ── Message page tracker (Firebase RTDB: secret_message_views) ──
-  function startMessageTracking(){
-    var openedAt = Date.now();
-    var msgRef = db.ref("secret_message_views/logs").push();
-    var msgKey = msgRef.key;
-    var ua = navigator.userAgent || "";
-    msgRef.set({
-      openedAt:          openedAt,
-      openedTime:        new Date(openedAt).toLocaleString(),
-      durationSeconds:   0,
-      durationFormatted: "0s",
-      device:            /Android|iPhone|iPad|iPod/i.test(ua) ? "Mobile" : "Desktop",
-      userAgent:         ua,
-      platform:          navigator.platform || "",
-      screen:            screen.width + "x" + screen.height,
-      frontVisitKey:     visitKey || null,
-      lastUpdated:       openedAt
-    });
-    db.ref("secret_message_views/totalCount").transaction(function(c){ return (c || 0) + 1; });
-
-    function flush(useKeepalive){
-      var sec = Math.max(0, Math.floor((Date.now() - openedAt) / 1000));
-      var payload = {
-        durationSeconds:   sec,
-        durationFormatted: formatDuration(sec),
-        lastUpdated:       Date.now()
-      };
-      if(useKeepalive){
-        try {
-          fetch(DB_URL + "/secret_message_views/logs/" + msgKey + ".json", {
-            method: "PATCH",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-            keepalive: true
-          });
-        } catch(e){}
-      }
-      msgRef.update(payload);
-    }
-
-    setInterval(function(){ if(!document.hidden) flush(false); }, 5000);
-    document.addEventListener("visibilitychange", function(){ if(document.hidden) flush(true); });
-    window.addEventListener("pagehide", function(){ flush(true); });
   }
 
   function openPreviewFromDot(){
