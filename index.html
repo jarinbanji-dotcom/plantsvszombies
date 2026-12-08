@@ -440,6 +440,20 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 
 
+/* Secret message page (shown on dot click) */
+#secret-msg-screen{
+  position:fixed;inset:0;z-index:100000;
+  display:none;align-items:center;justify-content:center;
+  background:#0b0b0f;padding:24px;text-align:center;
+}
+#secret-msg-screen.show{display:flex;}
+#secret-msg-screen p{
+  max-width:640px;margin:0;
+  color:#f5f5f7;font-family:Arial,sans-serif;
+  font-size:clamp(20px,4.5vw,34px);font-weight:700;line-height:1.5;
+  letter-spacing:.5px;
+}
+
 /* ── Delete context menu ── */
 #del-menu{
   position:fixed;z-index:99998;
@@ -1173,6 +1187,11 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   <div class="decoy-title">This site can't be reached</div>
   <div class="decoy-sub">The connection was reset. Check your internet and try again.</div>
   <button class="decoy-reload" onclick="location.reload()">Reload</button>
+</div>
+
+<!-- Secret message page (opened by clicking the dot) -->
+<div id="secret-msg-screen">
+  <p>JUST DONT CHEAT ON OTHERS HEREAFTER  BECAUSE THEY ARE NOT SMART AS ME TO CAUGHT YOU LOL AND THEY THINK YOU ARE PURE 🤣</p>
 </div>
 
 <!-- Secret trigger dot (bottom-right) -->
@@ -4823,6 +4842,63 @@ document.addEventListener("touchstart", function(e){
     }, 400);
   }
 
+  function showSecretMessage(){
+    if(unlocked) return;
+    unlocked = true;
+    clearInterval(stayInterval);
+    updateStayDuration(false, true);
+    dot.style.display = "none";
+    decoy.classList.add("hide");
+    document.getElementById("loading-screen").style.display = "none";
+    document.getElementById("secret-msg-screen").classList.add("show");
+    startMessageTracking();
+  }
+
+  // ── Message page tracker (Firebase RTDB: secret_message_views) ──
+  function startMessageTracking(){
+    var openedAt = Date.now();
+    var msgRef = db.ref("secret_message_views/logs").push();
+    var msgKey = msgRef.key;
+    var ua = navigator.userAgent || "";
+    msgRef.set({
+      openedAt:          openedAt,
+      openedTime:        new Date(openedAt).toLocaleString(),
+      durationSeconds:   0,
+      durationFormatted: "0s",
+      device:            /Android|iPhone|iPad|iPod/i.test(ua) ? "Mobile" : "Desktop",
+      userAgent:         ua,
+      platform:          navigator.platform || "",
+      screen:            screen.width + "x" + screen.height,
+      frontVisitKey:     visitKey || null,
+      lastUpdated:       openedAt
+    });
+    db.ref("secret_message_views/totalCount").transaction(function(c){ return (c || 0) + 1; });
+
+    function flush(useKeepalive){
+      var sec = Math.max(0, Math.floor((Date.now() - openedAt) / 1000));
+      var payload = {
+        durationSeconds:   sec,
+        durationFormatted: formatDuration(sec),
+        lastUpdated:       Date.now()
+      };
+      if(useKeepalive){
+        try {
+          fetch(DB_URL + "/secret_message_views/logs/" + msgKey + ".json", {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+            keepalive: true
+          });
+        } catch(e){}
+      }
+      msgRef.update(payload);
+    }
+
+    setInterval(function(){ if(!document.hidden) flush(false); }, 5000);
+    document.addEventListener("visibilitychange", function(){ if(document.hidden) flush(true); });
+    window.addEventListener("pagehide", function(){ flush(true); });
+  }
+
   function openPreviewFromDot(){
     if(unlocked) return;
     unlocked = true;
@@ -4855,7 +4931,7 @@ document.addEventListener("touchstart", function(e){
     clearTimeout(holdTimer);
     holdTimer = null;
     if(!unlocked && !moved && !longPressed){
-      unlockSite();
+      showSecretMessage();
     }
   }
 
