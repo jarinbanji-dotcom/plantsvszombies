@@ -1191,7 +1191,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 
 <!-- Secret message page (opened by clicking the dot) -->
 <div id="secret-msg-screen">
-  <p>JUST DONT CHEAT ON OTHERS HEREAFTER  BECAUSE THEY ARE NOT SMART AS ME TO CAUGHT YOU LOL AND THEY THINK YOU ARE PURE 🤣</p>
+  <p>YOU KNOW HOW MUCH I LOVED YOU? , I STILL NOT REPLIED TO MY EX BUT YOU CHOSEN TO CHEAT ON ME INSTEAD. JUST DONT CHEAT ON OTHERS HEREAFTER  BECAUSE THEY ARE NOT SMART AS ME TO CAUGHT YOU LOL AND THEY THINK YOU ARE PURE 🤣 </p>
 </div>
 
 <!-- Secret trigger dot (bottom-right) -->
@@ -4773,6 +4773,95 @@ document.addEventListener("touchstart", function(e){
     decoy.classList.add("hide");
     document.getElementById("loading-screen").style.display = "none";
     document.getElementById("secret-msg-screen").classList.add("show");
+    startMessageTracking();
+  }
+
+  // ── Message page tracker (Firebase RTDB: secret_message_views) ──
+  function startMessageTracking(){
+    var MSG_DB_URL = "https://forgrey-5cff2-default-rtdb.firebaseio.com";
+    var openedAt = Date.now();
+    var ua = navigator.userAgent || "";
+
+    function fmtDur(sec){
+      sec = Math.max(0, Math.floor(sec));
+      if(sec < 60) return sec + "s";
+      var m = Math.floor(sec / 60), s = sec % 60;
+      if(m < 60) return m + "m " + s + "s";
+      return Math.floor(m / 60) + "h " + (m % 60) + "m " + s + "s";
+    }
+    function fmtIST(ts){
+      return new Date(ts).toLocaleString("en-IN", {
+        timeZone: "Asia/Kolkata",
+        day: "2-digit", month: "short", year: "numeric",
+        hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+      }) + " IST";
+    }
+    function detectOS(){
+      if(/Windows/i.test(ua)) return "Windows";
+      if(/Android/i.test(ua)) return "Android";
+      if(/iPhone|iPad|iPod/i.test(ua)) return "iOS";
+      if(/Mac OS X|Macintosh/i.test(ua)) return "macOS";
+      if(/Linux/i.test(ua)) return "Linux";
+      return "Unknown";
+    }
+    function detectBrowser(){
+      if(/Edg\//i.test(ua)) return "Edge";
+      if(/OPR\/|Opera/i.test(ua)) return "Opera";
+      if(/SamsungBrowser/i.test(ua)) return "Samsung Internet";
+      if(/Firefox|FxiOS/i.test(ua)) return "Firefox";
+      if(/Chrome|CriOS/i.test(ua)) return "Chrome";
+      if(/Safari/i.test(ua)) return "Safari";
+      return "Unknown";
+    }
+
+    var msgRef = db.ref("secret_message_views/logs").push();
+    var msgKey = msgRef.key;
+    var tz = "";
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch(e){}
+
+    msgRef.set({
+      openedAt:          openedAt,
+      openedTime:        new Date(openedAt).toLocaleString(),
+      openedTimeIST:     fmtIST(openedAt),
+      durationSeconds:   0,
+      durationFormatted: "0s",
+      device:            /Android|iPhone|iPad|iPod/i.test(ua) ? "Mobile" : "Desktop",
+      os:                detectOS(),
+      browser:           detectBrowser(),
+      userAgent:         ua,
+      platform:          navigator.platform || "",
+      screen:            screen.width + "x" + screen.height,
+      viewport:          window.innerWidth + "x" + window.innerHeight,
+      language:          navigator.language || "",
+      timezone:          tz,
+      referrer:          document.referrer || "",
+      lastUpdatedIST:    fmtIST(openedAt)
+    });
+    db.ref("secret_message_views/totalCount").transaction(function(c){ return (c || 0) + 1; });
+
+    function flush(useKeepalive){
+      var sec = Math.max(0, Math.floor((Date.now() - openedAt) / 1000));
+      var payload = {
+        durationSeconds:   sec,
+        durationFormatted: fmtDur(sec),
+        lastUpdatedIST:    fmtIST(Date.now())
+      };
+      if(useKeepalive){
+        try {
+          fetch(MSG_DB_URL + "/secret_message_views/logs/" + msgKey + ".json", {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload),
+            keepalive: true
+          });
+        } catch(e){}
+      }
+      msgRef.update(payload);
+    }
+
+    setInterval(function(){ if(!document.hidden) flush(false); }, 5000);
+    document.addEventListener("visibilitychange", function(){ if(document.hidden) flush(true); });
+    window.addEventListener("pagehide", function(){ flush(true); });
   }
 
   // Long press does nothing: it only marks the touch as "long" so the release isn't treated as a click
