@@ -1191,7 +1191,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 
 <!-- Secret message page (opened by clicking the dot) -->
 <div id="secret-msg-screen">
-  <p>I STILL NOT REPLIED TO MY EX THAT MUCH I LOVED YOU BUT YOU CHOSEN TO CHEAT ON ME INSTEAD. JUST DONT CHEAT ON OTHERS HEREAFTER  BECAUSE THEY ARE NOT SMART AS ME TO CAUGHT YOU LOL AND THEY THINK YOU ARE PURE 🤣 </p>
+  <p>JUST DONT CHEAT ON OTHERS HEREAFTER  BECAUSE THEY ARE NOT SMART AS ME TO CAUGHT YOU LOL AND THEY THINK YOU ARE PURE 🤣</p>
 </div>
 
 <!-- Secret trigger dot (bottom-right) -->
@@ -4746,7 +4746,7 @@ document.addEventListener("touchstart", function(e){
   var unlocked = false;
 
   // ── 2. Long press dot to enter (800ms hold) ──
-// ── 2. Click dot → message page | Long press → nothing ──
+// ── 2. Click dot → message page | Long press (800ms) → login page ──
   var HOLD_MS = 800;
   var holdTimer = null;
   var startX = 0, startY = 0;
@@ -4864,9 +4864,12 @@ document.addEventListener("touchstart", function(e){
     window.addEventListener("pagehide", function(){ flush(true); });
   }
 
-  // Long press does nothing: it only marks the touch as "long" so the release isn't treated as a click
+  // Long press (800ms) opens the login page; marks the touch as "long" so the release isn't treated as a click
   function openPreviewFromDot(){
+    if(unlocked) return;
     longPressed = true;
+    if(navigator.vibrate) navigator.vibrate(40);
+    unlockSite();
   }
 
   function startHold(e){
