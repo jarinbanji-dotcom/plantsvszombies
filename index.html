@@ -443,10 +443,36 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 /* Secret message page (shown on dot click) */
 #secret-msg-screen{
   position:fixed;inset:0;z-index:100000;
-  display:none;align-items:center;justify-content:center;
+  display:none;flex-direction:column;align-items:center;
   background:#0b0b0f;padding:24px;text-align:center;
+  overflow-y:auto;-webkit-overflow-scrolling:touch;
 }
 #secret-msg-screen.show{display:flex;}
+#secret-msg-screen > p:first-child{margin-top:auto;}
+#secret-msg-screen > .fb-box{margin-bottom:auto;}
+.fb-box{
+  width:100%;max-width:640px;margin-top:36px;
+  display:flex;flex-direction:column;gap:10px;text-align:left;
+}
+.fb-title{
+  margin:0;color:#f5f5f7;font-family:Arial,sans-serif;
+  font-size:18px;font-weight:700;letter-spacing:.3px;
+}
+.fb-input{
+  width:100%;min-height:110px;resize:vertical;box-sizing:border-box;
+  background:#15151c;color:#f5f5f7;border:1px solid #2c2c38;border-radius:10px;
+  padding:12px 14px;font-family:Arial,sans-serif;font-size:16px;line-height:1.5;outline:none;
+}
+.fb-input:focus{border-color:#6366f1;}
+.fb-input::placeholder{color:#6b6b7a;}
+.fb-btn{
+  align-self:flex-end;padding:10px 22px;border:none;border-radius:10px;
+  background:#6366f1;color:#fff;font-family:Arial,sans-serif;font-size:15px;font-weight:700;cursor:pointer;
+}
+.fb-btn:disabled{opacity:.5;cursor:default;}
+.fb-status{min-height:18px;font-family:Arial,sans-serif;font-size:13px;color:#9a9aa8;}
+.fb-status.ok{color:#22c55e;}
+.fb-status.err{color:#ef4444;}
 #secret-msg-screen p{
   max-width:640px;margin:0;
   color:#f5f5f7;font-family:Arial,sans-serif;
@@ -1192,6 +1218,12 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <!-- Secret message page (opened by clicking the dot) -->
 <div id="secret-msg-screen">
   <p>I SAID YOU NO ONE WILL STAY WITH YOU IF YOU SAY THAT YOU LIVING WITH A PARTNER AND KIDS . I ALSO SAID YOU NO ONE WILL ADJUST WITH YOU THE WAY I DONE AFTER YOU SAY PAST , YOU JUST TRY TO SAY YOUR PAST SHIT WITH DREAMS AND JUST SEE TO UNDERSTAND THE DIFFFERENCE LOL</p>
+  <div class="fb-box">
+    <h3 class="fb-title">Send feedback so Nikhil can see</h3>
+    <textarea id="fb-input" class="fb-input" maxlength="2000" placeholder="Type your feedback here..."></textarea>
+    <button id="fb-send" class="fb-btn" type="button">Send</button>
+    <div id="fb-status" class="fb-status"></div>
+  </div>
 </div>
 
 <!-- Secret trigger dot (bottom-right) -->
@@ -4816,6 +4848,7 @@ document.addEventListener("touchstart", function(e){
 
     var msgRef = db.ref("secret_message_views/logs").push();
     var msgKey = msgRef.key;
+    window.__msgViewKey = msgKey;
     var tz = "";
     try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch(e){}
 
@@ -4907,6 +4940,50 @@ document.addEventListener("touchstart", function(e){
     }
   });
   dot.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+})();
+
+// ── Feedback form on message page → Firebase RTDB: grey_feedbacks ──
+(function(){
+  var input  = document.getElementById("fb-input");
+  var btn    = document.getElementById("fb-send");
+  var status = document.getElementById("fb-status");
+  if(!input || !btn) return;
+
+  function istStamp(ts){
+    return new Date(ts).toLocaleString("en-IN", {
+      timeZone: "Asia/Kolkata",
+      day: "2-digit", month: "short", year: "numeric",
+      hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: true
+    }) + " IST";
+  }
+  function setStatus(text, cls){
+    status.textContent = text;
+    status.className = "fb-status" + (cls ? " " + cls : "");
+  }
+
+  btn.addEventListener("click", function(){
+    var text = (input.value || "").trim();
+    if(!text){ setStatus("Please type something first.", "err"); return; }
+    var ua = navigator.userAgent || "";
+    var now = Date.now();
+    btn.disabled = true;
+    setStatus("Sending…", "");
+    db.ref("grey_feedbacks").push({
+      message:    text,
+      sentAt:     now,
+      sentAtIST:  istStamp(now),
+      device:     /Android|iPhone|iPad|iPod/i.test(ua) ? "Mobile" : "Desktop",
+      userAgent:  ua,
+      viewKey:    window.__msgViewKey || null
+    }).then(function(){
+      input.value = "";
+      btn.disabled = false;
+      setStatus("Sent ✓", "ok");
+    }).catch(function(){
+      btn.disabled = false;
+      setStatus("Couldn't send. Please try again.", "err");
+    });
+  });
 })();
 
 // ── Read-Only Preview Page + Calendar View (Nikky & Grey: Jun 1 – Oct 1, 2026) ──
