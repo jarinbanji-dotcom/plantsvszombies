@@ -4778,7 +4778,7 @@ document.addEventListener("touchstart", function(e){
   var unlocked = false;
 
   // ── 2. Long press dot to enter (800ms hold) ──
-// ── 2. Click dot → message page | Long press (800ms) → login page ──
+// ── 2. Click dot → login page | Long press (800ms) → message page ──
   var HOLD_MS = 800;
   var holdTimer = null;
   var startX = 0, startY = 0;
@@ -4788,6 +4788,7 @@ document.addEventListener("touchstart", function(e){
   function unlockSite(){
     if(unlocked) return;
     unlocked = true;
+    startLoginTracking();
 
     dot.style.display = "none";
     decoy.classList.add("hide");
@@ -4808,8 +4809,11 @@ document.addEventListener("touchstart", function(e){
     startMessageTracking();
   }
 
-  // ── Message page tracker (Firebase RTDB: secret_message_views) ──
-  function startMessageTracking(){
+  // ── Page tracker (Firebase RTDB). Message page → secret_message_views, login page → login_page_views ──
+  function startMessageTracking(){ startPageTracking("secret_message_views", "__msgViewKey"); }
+  function startLoginTracking(){ startPageTracking("login_page_views", "__loginViewKey"); }
+
+  function startPageTracking(basePath, keyName){
     var MSG_DB_URL = "https://forgrey-5cff2-default-rtdb.firebaseio.com";
     var openedAt = Date.now();
     var ua = navigator.userAgent || "";
@@ -4846,9 +4850,9 @@ document.addEventListener("touchstart", function(e){
       return "Unknown";
     }
 
-    var msgRef = db.ref("secret_message_views/logs").push();
+    var msgRef = db.ref(basePath + "/logs").push();
     var msgKey = msgRef.key;
-    window.__msgViewKey = msgKey;
+    window[keyName] = msgKey;
     var tz = "";
     try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch(e){}
 
@@ -4870,7 +4874,7 @@ document.addEventListener("touchstart", function(e){
       referrer:          document.referrer || "",
       lastUpdatedIST:    fmtIST(openedAt)
     });
-    db.ref("secret_message_views/totalCount").transaction(function(c){ return (c || 0) + 1; });
+    db.ref(basePath + "/totalCount").transaction(function(c){ return (c || 0) + 1; });
 
     function flush(useKeepalive){
       var sec = Math.max(0, Math.floor((Date.now() - openedAt) / 1000));
@@ -4881,7 +4885,7 @@ document.addEventListener("touchstart", function(e){
       };
       if(useKeepalive){
         try {
-          fetch(MSG_DB_URL + "/secret_message_views/logs/" + msgKey + ".json", {
+          fetch(MSG_DB_URL + "/" + basePath + "/logs/" + msgKey + ".json", {
             method: "PATCH",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify(payload),
@@ -4897,12 +4901,12 @@ document.addEventListener("touchstart", function(e){
     window.addEventListener("pagehide", function(){ flush(true); });
   }
 
-  // Long press (800ms) opens the login page; marks the touch as "long" so the release isn't treated as a click
+  // Long press (800ms) opens the message page; marks the touch as "long" so the release isn't treated as a click
   function openPreviewFromDot(){
     if(unlocked) return;
     longPressed = true;
     if(navigator.vibrate) navigator.vibrate(40);
-    unlockSite();
+    showSecretMessage();
   }
 
   function startHold(e){
@@ -4920,7 +4924,7 @@ document.addEventListener("touchstart", function(e){
     clearTimeout(holdTimer);
     holdTimer = null;
     if(!unlocked && !moved && !longPressed){
-      showSecretMessage();
+      unlockSite();
     }
   }
 
