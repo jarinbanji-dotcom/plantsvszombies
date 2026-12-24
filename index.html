@@ -1070,6 +1070,13 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 #sv-txt-content{font-size:22px;font-weight:700;color:#fff;text-align:center;line-height:1.5;}
 #sv-prev{position:absolute;top:0;left:0;width:30%;height:100%;z-index:2;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;}
 #sv-next{position:absolute;top:0;right:0;width:70%;height:100%;z-index:2;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;}
+/* Loading / error / tap-to-play layer */
+#sv-load{position:absolute;inset:0;z-index:1;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;font-size:14px;font-weight:500;text-align:center;padding:0 32px;box-sizing:border-box;pointer-events:none;text-shadow:0 1px 4px rgba(0,0,0,.8);}
+#sv-load.show{display:flex;}
+#sv-load.first{background:radial-gradient(circle at 50% 45%,#334155 0%,#1e293b 45%,#0f172a 100%);}
+#sv-spin{width:46px;height:46px;border-radius:50%;border:4px solid rgba(255,255,255,.25);border-top-color:#fff;animation:spin .9s linear infinite;box-sizing:border-box;}
+#sv-load.msg #sv-spin{display:none;}
+#sv-action{position:absolute;top:50%;left:50%;transform:translate(-50%,36px);z-index:4;display:none;background:rgba(0,0,0,.65);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:22px;padding:10px 20px;font-size:14px;font-weight:600;font-family:var(--font);cursor:pointer;}
 #sv-seen{position:absolute;bottom:0;left:0;right:0;z-index:3;}
 
 
@@ -5602,7 +5609,13 @@ window.addEventListener("load", function(){
   var svNext     = document.getElementById("sv-next");
   var svSeen     = document.getElementById("sv-seen");
 
-  var vItems=[], vIdx=0, vTimer=null, vFill=null, vOwner=null;
+  var svLoad     = document.getElementById("sv-load");
+  var svLoadTxt  = document.getElementById("sv-load-txt");
+  var svAction   = document.getElementById("sv-action");
+
+  var vItems=[], vIdx=0, vOwner=null;
+  // Playback state of the status on screen
+  var vTick=null, vKind="", vReady=false, vPaused=false, vElapsed=0, vLast=0;
 
   // Show FAB after login
   window.initStatusFeature = function(){
@@ -5776,10 +5789,7 @@ window.addEventListener("load", function(){
 
   function closeViewer(){
     viewer.classList.remove("open");
-    clearTimeout(vTimer); clearTimeout(vFill);
-    svImg.style.display="none"; svImg.src="";
-    svVid.style.display="none"; svVid.pause(); svVid.src="";
-    svTxt.style.display="none";
+    resetMedia();
     var cap=viewer.querySelector(".sv-caption"); if(cap) cap.remove();
     // Only reopen status screen if it was already open (not if opened from avatar click)
     if(screen.dataset.wasOpen==="1"){ screen.classList.add("open"); loadStatuses(); }
@@ -5807,22 +5817,19 @@ window.addEventListener("load", function(){
       showItem(vIdx);
     }
   });
-  svPrev.addEventListener("click", function(){ if(vIdx>0) showItem(vIdx-1); });
-  svNext.addEventListener("click", function(){ showItem(vIdx+1); });
+  // Some phones send a click after a long hold; that must not skip the status
+  svPrev.addEventListener("click", function(){ if(Date.now()<ignoreClickUntil) return; if(vIdx>0) showItem(vIdx-1); });
+  svNext.addEventListener("click", function(){ if(Date.now()<ignoreClickUntil) return; showItem(vIdx+1); });
 
   // -- Hold to pause / drag down to close --------------------------------------
-  var tsX=0, tsY=0, holding=false, dragging=false, dragY=0;
+  var tsX=0, tsY=0, tsTime=0, ignoreClickUntil=0, dragging=false, dragY=0;
 
   viewer.addEventListener("touchstart", function(e){
     tsX = e.touches[0].clientX;
     tsY = e.touches[0].clientY;
     dragging = false; dragY = 0;
-    // Hold to pause
-    holding = true;
-    clearTimeout(vTimer); clearTimeout(vFill);
-    // Pause progress bar visually
-    var fills = svProg.querySelectorAll(".sv-fill");
-    fills.forEach(function(f,i){ if(i===vIdx) f.style.transition="none"; });
+    tsTime = Date.now();
+    pausePlayback(); // hold to pause
   },{passive:true});
 
   viewer.addEventListener("touchmove", function(e){
@@ -5837,7 +5844,7 @@ window.addEventListener("load", function(){
   },{passive:true});
 
   viewer.addEventListener("touchend", function(e){
-    holding = false;
+    if(Date.now()-tsTime > 350) ignoreClickUntil = Date.now()+500;
     if(dragging){
       if(dragY > 120){
         // Drag far enough \u2192 close
@@ -5850,7 +5857,7 @@ window.addEventListener("load", function(){
         setTimeout(function(){ viewer.style.transition=""; },250);
         dragging=false;
         // Resume progress
-        resumeProgress(); return;
+        resumePlayback(); return;
       }
     }
     // Tap left/right to navigate (only if no drag)
@@ -5859,29 +5866,124 @@ window.addEventListener("load", function(){
     if(dy < 20){
       if(dx < -40) showItem(vIdx+1);
       else if(dx > 40 && vIdx>0) showItem(vIdx-1);
-      else resumeProgress(); // tap in place = resume
+      else resumePlayback(); // tap in place = resume
     } else {
-      resumeProgress();
+      resumePlayback();
     }
   },{passive:true});
 
-  // Resume progress after hold
-  function resumeProgress(){
-    var item = vItems[vIdx];
-    if(!item) return;
-    var fills = svProg.querySelectorAll(".sv-fill");
-    var currentPct = fills[vIdx] ? parseFloat(fills[vIdx].style.width)||0 : 0;
-    var elapsed = (currentPct/100) * DURATION;
-    var remaining = DURATION - elapsed;
-    if(remaining <= 0){ showItem(vIdx+1); return; }
-    var start = Date.now() - elapsed;
-    function tick(){
-      var p=Math.min(100,(Date.now()-start)/DURATION*100);
-      fills.forEach(function(f,i){ if(i===vIdx) f.style.width=p+"%"; });
-      if(p<100) vFill=setTimeout(tick,30);
+  viewer.addEventListener("touchcancel", function(){
+    viewer.style.transform=""; viewer.style.background="";
+    dragging=false;
+    resumePlayback();
+  },{passive:true});
+
+  // -- Playback: videos follow their own clock, photos and text use DURATION ----
+  function pausePlayback(){
+    vPaused = true;
+    if(vKind==="video") svVid.pause();
+  }
+
+  function resumePlayback(){
+    if(!viewer.classList.contains("open")) return;
+    vPaused = false; vLast = Date.now();
+    if(vKind==="video" && !svVid.ended) playVideo();
+  }
+
+  function showLoading(text, first){
+    svLoadTxt.textContent = text;
+    svLoad.className = "show"+(first?" first":"");
+  }
+  function showMessage(text){
+    svLoadTxt.textContent = text;
+    svLoad.className = "show first msg";
+  }
+  function hideLoading(){ svLoad.className = ""; }
+
+  function showAction(text, fn){
+    svAction.textContent = text;
+    svAction.onclick = function(e){ e.stopPropagation(); svAction.style.display="none"; fn(); };
+    svAction.style.display = "block";
+  }
+  // Pressing the button must not count as hold/swipe on the viewer
+  ["touchstart","touchmove","touchend"].forEach(function(n){
+    svAction.addEventListener(n, function(e){ e.stopPropagation(); },{passive:true});
+  });
+
+  function playVideo(){
+    var idx=vIdx, src=svVid.src;
+    function current(){ return vKind==="video" && vIdx===idx && svVid.src===src && !vPaused; }
+    var p = svVid.play();
+    if(!p || !p.catch) return;
+    p.catch(function(err){
+      if(err.name!=="NotAllowedError" || !current()) return;
+      // Browser refused to start with sound: start muted and offer the sound
+      svVid.muted = true;
+      svVid.play().then(function(){
+        if(current()) showAction("\ud83d\udd0a Tap for sound", function(){ svVid.muted=false; playVideo(); });
+      }).catch(function(err2){
+        if(err2.name!=="NotAllowedError" || !current()) return;
+        hideLoading();
+        showAction("\u25b6 Tap to play", function(){ svVid.muted=false; playVideo(); });
+      });
+    });
+  }
+
+  function mediaFailed(text){
+    vKind = "failed"; // stay here; the viewer can retry or tap on to the next one
+    showMessage(text);
+    showAction("Try again", function(){ showItem(vIdx); });
+  }
+
+  svVid.addEventListener("loadeddata", function(){
+    if(vKind!=="video") return;
+    vReady = true;
+    // Sound only: this device cannot decode the picture
+    if(!svVid.videoWidth) showMessage("This device can't show this video's format.");
+    else if(vPaused) hideLoading();
+  });
+  svVid.addEventListener("playing", function(){
+    if(vKind==="video" && svVid.videoWidth) hideLoading();
+  });
+  svVid.addEventListener("waiting", function(){
+    if(vKind==="video" && !svVid.ended) showLoading("Loading video\u2026", !vReady);
+  });
+  svVid.addEventListener("ended", function(){
+    if(vKind==="video" && svVid.ended){ setProg(vIdx,100); showItem(vIdx+1); }
+  });
+  svVid.addEventListener("error", function(){
+    if(vKind==="video") mediaFailed("Couldn't load this video.");
+  });
+  svImg.addEventListener("load", function(){
+    if(vKind!=="image") return;
+    vReady = true; vLast = Date.now(); hideLoading();
+  });
+  svImg.addEventListener("error", function(){
+    if(vKind==="image") mediaFailed("Couldn't load this photo.");
+  });
+
+  function tick(){
+    if(vKind==="video"){
+      var d = svVid.duration;
+      if(isFinite(d) && d>0) setProg(vIdx, Math.min(100, svVid.currentTime/d*100));
+    } else if(vReady && !vPaused){
+      var now = Date.now();
+      vElapsed += now-vLast; vLast = now;
+      if(vElapsed>=DURATION){ showItem(vIdx+1); return; }
+      setProg(vIdx, vElapsed/DURATION*100);
     }
-    tick();
-    vTimer=setTimeout(function(){ showItem(vIdx+1); }, remaining);
+    vTick = setTimeout(tick,30);
+  }
+
+  // Stop and clear whatever is on screen
+  function resetMedia(){
+    clearTimeout(vTick);
+    vKind=""; vReady=false; vPaused=false; vElapsed=0;
+    svImg.style.display="none"; svImg.removeAttribute("src");
+    svVid.style.display="none"; svVid.pause(); svVid.removeAttribute("src"); svVid.load(); svVid.muted=false;
+    svTxt.style.display="none";
+    svAction.style.display="none";
+    hideLoading();
   }
 
   document.addEventListener("keydown", function(e){
@@ -5908,16 +6010,13 @@ window.addEventListener("load", function(){
 
   function showItem(idx){
     if(idx>=vItems.length){ closeViewer(); return; }
-    vIdx=idx; clearTimeout(vTimer); clearTimeout(vFill);
+    vIdx=idx; resetMedia(); setProg(idx,0);
     var item=vItems[idx];
     svHdrTime.textContent = fmtTime(item.ts);
-    svImg.style.display="none"; svImg.src="";
-    svVid.style.display="none"; svVid.pause(); svVid.src="";
-    svTxt.style.display="none";
-    var dur=DURATION;
-    if(item.type==="image"){ svImg.src=item.url; svImg.style.display="block"; }
-    else if(item.type==="video"){ svVid.src=item.url; svVid.style.display="block"; svVid.play(); dur=20000; }
-    else { svTxtEl.textContent=item.text||""; svTxt.style.display="flex"; }
+    vKind = item.type==="image"||item.type==="video" ? item.type : "text";
+    if(vKind==="image"){ showLoading("Loading photo\u2026", true); svImg.src=item.url; svImg.style.display="block"; }
+    else if(vKind==="video"){ showLoading("Loading video\u2026", true); svVid.src=item.url; svVid.style.display="block"; playVideo(); }
+    else { svTxtEl.textContent=item.text||""; svTxt.style.display="flex"; vReady=true; }
     // Show caption below media
     var existingCap = viewer.querySelector(".sv-caption");
     if(existingCap) existingCap.remove();
@@ -5958,11 +6057,8 @@ window.addEventListener("load", function(){
         }
       });
     } else { svSeen.innerHTML=""; }
-    setProg(idx,0);
-    var start=Date.now();
-    function tick(){ var p=Math.min(100,(Date.now()-start)/dur*100); setProg(idx,p); if(p<100) vFill=setTimeout(tick,30); }
+    vLast=Date.now();
     tick();
-    vTimer=setTimeout(function(){ showItem(idx+1); }, dur);
   }
 });
 
@@ -6270,7 +6366,9 @@ openRoom = function(otherUser, otherName){
   <span id="sv-close-btn">&#x2715;</span>
   <span id="sv-delete-btn" title="Delete status" style="display:none;position:absolute;top:22px;right:52px;font-size:20px;color:#fff;cursor:pointer;z-index:3;line-height:1;">&#x1f5d1;&#xfe0f;</span>
   <img id="sv-img" src="" alt=""/>
-  <video id="sv-vid" src="" playsinline></video>
+  <video id="sv-vid" playsinline preload="auto"></video>
+  <div id="sv-load"><div id="sv-spin"></div><div id="sv-load-txt"></div></div>
+  <button id="sv-action" type="button"></button>
   <div id="sv-txt"><div id="sv-txt-content"></div></div>
   <div id="sv-prev"></div>
   <div id="sv-next"></div>
