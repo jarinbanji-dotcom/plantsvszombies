@@ -14,7 +14,7 @@
   --text-muted:#484f58;--accent:#3b82f6;--accent-hover:#60a5fa;
   --green:#22c55e;--tick:#93c5fd;--danger:#ef4444;
   --font:'Segoe UI',system-ui,sans-serif;
-  /* ðŸŽ‚ Birthday theme */
+  /* \01f382 Birthday theme */
   --bday-pink:#ff6eb4;
   --bday-purple:#c084fc;
   --bday-yellow:#fbbf24;
@@ -23,13 +23,13 @@
 }
 html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:var(--text-primary);overflow:hidden;max-width:100%;}
 
-/* â”€â”€ Birthday background overlay â”€â”€ */
+/* -- Birthday background overlay -- */
 #bday-overlay{
   position:fixed;inset:0;pointer-events:none;z-index:99998;overflow:hidden;
   background:transparent;
 }
 
-/* â”€â”€ Birthday banner â”€â”€ */
+/* -- Birthday banner -- */
 #bday-banner,#bday-title,#bday-lights,.bday-corner,#bday-overlay{
   display:none;
 }
@@ -50,7 +50,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   box-shadow:0 0 0 2px rgba(255,110,180,.4), 0 0 25px rgba(255,110,180,.12);
 }
 
-/* â”€â”€ Confetti particles â”€â”€ */
+/* -- Confetti particles -- */
 .bday-confetti{
   position:absolute;
   width:8px;height:8px;
@@ -64,7 +64,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   100%{transform:translateY(105vh) rotate(720deg); opacity:0;}
 }
 
-/* â”€â”€ Floating balloons â”€â”€ */
+/* -- Floating balloons -- */
 .bday-balloon{
   position:absolute;
   font-size:28px;
@@ -79,7 +79,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   100%{transform:translateY(-10vh) rotate(5deg);  opacity:0;}
 }
 
-/* â”€â”€ Corner flowers â”€â”€ */
+/* -- Corner flowers -- */
 .bday-corner{
   position:fixed;font-size:32px;pointer-events:none;z-index:2;
   animation:bdayCornerPulse 2.5s ease-in-out infinite;
@@ -90,7 +90,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   50%    {transform:scale(1.15) rotate(8deg);}
 }
 
-/* â”€â”€ Top edge string of lights â”€â”€ */
+/* -- Top edge string of lights -- */
 #bday-lights{
   position:fixed;top:5px;left:0;right:0;z-index:3;
   pointer-events:none;
@@ -110,7 +110,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   to  {opacity:1;  filter:drop-shadow(0 0 10px currentColor);}
 }
 
-/* Sidebar left edge glow â€” use box-shadow only, don't touch background */
+/* Sidebar left edge glow \002014 use box-shadow only, don't touch background */
 #sidebar{
   box-shadow:2px 0 20px rgba(255,110,180,.15),inset -1px 0 0 rgba(255,110,180,.3);
 }
@@ -127,12 +127,12 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   border-top:1px solid rgba(255,110,180,.18) !important;
 }
 
-/* Message bubbles â€” mine get a pink shimmer */
+/* Message bubbles \002014 mine get a pink shimmer */
 .msg-row.mine .bubble{
   box-shadow:0 0 12px rgba(255,110,180,.15);
 }
 
-/* ðŸŽ‚ Birthday title decoration */
+/* \01f382 Birthday title decoration */
 #bday-title{
   position:fixed;top:8px;left:50%;transform:translateX(-50%);
   z-index:3;pointer-events:none;
@@ -148,12 +148,12 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 
 
-/* â”€â”€ Spinner â”€â”€ */
+/* -- Spinner -- */
 #loading-screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;background:var(--bg-base);z-index:999;color:var(--text-secondary);font-size:14px;}
 .spinner{width:34px;height:34px;border:3px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite;}
 @keyframes spin{to{transform:rotate(360deg);}}
 
-/* â”€â”€ Auth â”€â”€ */
+/* -- Auth -- */
 #auth-screen{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:var(--bg-base);z-index:200;}
 .auth-card{background:var(--bg-sidebar);border:1px solid var(--border);border-radius:16px;padding:36px 32px;width:min(400px,94vw);display:flex;flex-direction:column;gap:13px;}
 .auth-logo{display:flex;align-items:center;gap:11px;}
@@ -171,7 +171,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .btn-primary{background:var(--accent);color:#fff;}
 .auth-error{font-size:12.5px;color:var(--danger);min-height:16px;}
 
-/* â”€â”€ App layout â”€â”€ */
+/* -- App layout -- */
 #app-screen{
   position:fixed;inset:0;
   display:none;          /* shown as flex when logged in */
@@ -179,7 +179,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   overflow:hidden;
 }
 
-/* â”€â”€ Sidebar â”€â”€ */
+/* -- Sidebar -- */
 #sidebar{
   width:280px;flex-shrink:0;
   height:100%;
@@ -214,7 +214,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .empty-state{display:flex;flex-direction:column;align-items:center;padding:40px 16px;color:var(--text-muted);gap:9px;font-size:13px;text-align:center;}
 .empty-icon{font-size:36px;opacity:.35;}
 
-/* â”€â”€ Chat area â”€â”€ */
+/* -- Chat area -- */
 #chat-area{
   flex:1;
   min-width:0;
@@ -249,7 +249,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .placeholder-icon{font-size:52px;opacity:.25;}
 
 /* Messages area */
-/* â”€â”€ Chat background image â”€â”€ */
+/* -- Chat background image -- */
 #chat-view-active{
   flex:1;
   display:none;
@@ -258,7 +258,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   min-height:0;
   position:relative;
 }
-/* Background image layer â€” set dynamically via Firebase */
+/* Background image layer \002014 set dynamically via Firebase */
 #chat-view-active.has-bg::before{
   content:"";
   position:absolute;
@@ -388,7 +388,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .e{font-size:22px;cursor:pointer;text-align:center;padding:4px 2px;border-radius:6px;transition:background .1s;line-height:1.3;}
 .e:hover{background:var(--bg-hover);}
 
-/* â”€â”€ Mobile â”€â”€ */
+/* -- Mobile -- */
 @media(max-width:680px){
   #sidebar{position:absolute;top:0;left:0;width:85vw;max-width:300px;height:100%;z-index:20;}
   #sidebar:not(.open){transform:translateX(-100%);}
@@ -400,7 +400,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 *{scrollbar-width:thin;scrollbar-color:var(--border) transparent;}
 
-/* â”€â”€ Decoy screen â”€â”€ */
+/* -- Decoy screen -- */
 #decoy-screen{
   position:fixed;inset:0;
   background:#fff;
@@ -480,7 +480,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   letter-spacing:.5px;
 }
 
-/* â”€â”€ Delete context menu â”€â”€ */
+/* -- Delete context menu -- */
 #del-menu{
   position:fixed;z-index:99998;
   background:#1e293b;border:1px solid #334155;
@@ -498,7 +498,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 .del-menu-item:hover{background:#2d3f55;}
 
-/* â”€â”€ Typing indicator â”€â”€ */
+/* -- Typing indicator -- */
 #typing-indicator{
   font-size:12px;
   color:var(--text-secondary);
@@ -526,7 +526,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .typing-dots span:nth-child(3){animation-delay:.4s;}
 @keyframes tdot{0%,80%,100%{transform:scale(.7);opacity:.4;}40%{transform:scale(1);opacity:1;}}
 
-/* â”€â”€ GIF button & panel â”€â”€ */
+/* -- GIF button & panel -- */
 .gif-btn{
   background:transparent;border:none;
   color:var(--text-secondary);
@@ -607,7 +607,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   #fmt-help-panel{left:6px;width:calc(100vw - 12px);}
 }
 
-/* â”€â”€ Image send â”€â”€ */
+/* -- Image send -- */
 .img-btn{background:transparent;color:var(--text-secondary);font-size:20px;border-radius:50%;border:none;width:32px;height:32px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:color .15s;padding:0;}
 .img-btn:hover{color:var(--text-primary);}
 #img-file-input{display:none;}
@@ -626,7 +626,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .msg-audio-wrap audio{height:34px;flex:1;min-width:0;}
 .msg-audio-wrap audio::-webkit-media-controls-panel{background:rgba(255,255,255,.08);}
 
-/* â”€â”€ Text formatting commands â”€â”€ */
+/* -- Text formatting commands -- */
 .fmt-bold{font-weight:700;}
 .fmt-italic{font-style:italic;}
 .fmt-strike{text-decoration:line-through;opacity:.75;}
@@ -691,7 +691,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   padding:6px 10px;background:var(--bg-bubble-me);border-radius:12px;
 }
 
-/* â”€â”€ Link rendering & preview â”€â”€ */
+/* -- Link rendering & preview -- */
 .bubble-text a{
   color:#93c5fd;text-decoration:underline;word-break:break-all;
 }
@@ -716,7 +716,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .link-preview-desc{font-size:12px;color:var(--text-secondary);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 .link-preview-url{font-size:11px;color:#93c5fd;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
-/* â”€â”€ Reply bar â”€â”€ */
+/* -- Reply bar -- */
 #reply-bar{
   display:none;align-items:center;gap:10px;
   padding:7px 14px;background:var(--bg-input);
@@ -834,7 +834,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 .presence-dot.online{background:#22c55e;}
 
-/* â”€â”€ WhatsApp-style reaction picker bottom sheet â”€â”€ */
+/* -- WhatsApp-style reaction picker bottom sheet -- */
 #react-picker{display:none;position:fixed;inset:0;z-index:999998;}
 #rp-overlay{position:absolute;inset:0;background:rgba(0,0,0,.5);}
 #rp-sheet{
@@ -888,13 +888,13 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   -webkit-touch-callout:none;
 }
 
-/* â”€â”€ Message long-press highlight â”€â”€ */
+/* -- Message long-press highlight -- */
 .msg-row.highlighted{
   background:rgba(255,255,255,.1);
   border-radius:6px;
   transition:background .15s;
 }
-/* â”€â”€ Message long-press highlight â”€â”€ */
+/* -- Message long-press highlight -- */
 .msg-row.highlighted{
   background:rgba(255,255,255,.08);
   border-radius:8px;
@@ -923,7 +923,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .ctx-action:hover,.ctx-action:active{background:rgba(255,255,255,.12);transform:scale(1.15);}
 .ctx-action.danger:hover,.ctx-action.danger:active{background:rgba(248,113,113,.15);}
 
-/* â”€â”€ Reactions â€” WhatsApp style â”€â”€ */
+/* -- Reactions \002014 WhatsApp style -- */
 .msg-row{ position:relative; }
 .msg-row.has-reaction{ margin-bottom:28px; }
 
@@ -959,7 +959,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .reaction-pill.mine-reacted{ background:#1a3a5c; border-color:var(--accent); }
 .reaction-count{ font-size:10px; color:#aaa; font-weight:600; }
 
-/* â”€â”€ Unread badge â”€â”€ */
+/* -- Unread badge -- */
 .unread-badge{
   min-width:18px;height:18px;
   background:var(--accent);
@@ -981,7 +981,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   .bubble-text{user-select:text;-webkit-user-select:text;}
 }
 
-/* â”€â”€ In-chat search â”€â”€ */
+/* -- In-chat search -- */
 .msg-highlight{
   background:rgba(250,204,21,.35) !important;
   border-radius:3px;
@@ -993,7 +993,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 #chat-search-input:focus,#pv-search-input:focus{ border-color:var(--accent); }
 
-/* â”€â”€ Love Stats â”€â”€ */
+/* -- Love Stats -- */
 .stats-card{background:rgba(255,255,255,.05);border:1px solid rgba(240,171,252,.15);border-radius:16px;padding:20px;margin-bottom:16px;}
 .stats-card h3{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#c084fc;margin-bottom:14px;font-weight:600;}
 .stats-name{font-size:15px;font-weight:600;color:#f0abfc;}
@@ -1005,7 +1005,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .astro-sign{font-size:32px;line-height:1;}
 .compat-ring{width:100px;height:100px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#fff;margin:0 auto 8px;position:relative;}
 
-/* â”€â”€ Chat loading overlay â”€â”€ */
+/* -- Chat loading overlay -- */
 #chat-loading-overlay{
   position:absolute;inset:0;
   background:var(--bg-chat);
@@ -1017,7 +1017,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 #chat-loading-overlay.show{ display:flex; }
 
-/* â”€â”€ WhatsApp Status â”€â”€ */
+/* -- WhatsApp Status -- */
 #status-fab{position:fixed;bottom:20px;right:20px;width:54px;height:54px;border-radius:50%;background:var(--accent);color:#fff;font-size:24px;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:8000;box-shadow:0 4px 16px rgba(59,130,246,.55);border:none;transition:transform .15s,background .15s;}
 #status-fab:hover{background:var(--accent-hover);transform:scale(1.07);}
 #status-screen{position:fixed;inset:0;z-index:8001;background:var(--bg-base);display:none;flex-direction:column;user-select:none;-webkit-user-select:none;}
@@ -1074,7 +1074,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 
 
 
-/* â”€â”€ Read-only Chat Preview Screen â”€â”€ */
+/* -- Read-only Chat Preview Screen -- */
 #preview-screen{
   position:fixed;inset:0;z-index:10000;
   background:var(--bg-chat);color:var(--text-primary);
@@ -1152,7 +1152,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   gap:10px;color:var(--text-muted);font-size:13.5px;text-align:center;padding:30px;
 }
 
-/* â”€â”€ Calendar Modal â”€â”€ */
+/* -- Calendar Modal -- */
 #pv-cal-modal{
   position:fixed;inset:0;z-index:10001;
   background:rgba(0,0,0,.72);
@@ -1207,9 +1207,9 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <body>
 
 
-<!-- â”€â”€ DECOY SCREEN â”€â”€ -->
+<!-- -- DECOY SCREEN -- -->
 <div id="decoy-screen">
-  <div class="decoy-icon">ðŸŒ</div>
+  <div class="decoy-icon">&#x1f310;</div>
   <div class="decoy-title">This site can't be reached</div>
   <div class="decoy-sub">The connection was reset. Check your internet and try again.</div>
   <button class="decoy-reload" onclick="location.reload()">Reload</button>
@@ -1230,31 +1230,31 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <div id="secret-dot" title=""></div>
 
 
-  <!-- Read-Only Chat Preview Screen (Jun 1 â€“ Oct 1, 2026) -->
+  <!-- Read-Only Chat Preview Screen (Jun 1 &#x2013; Oct 1, 2026) -->
 <div id="preview-screen">
   <div class="pv-header">
     <div class="pv-av">NG</div>
     <div class="pv-info">
       <div class="pv-title">Nikky &amp; Grey <span class="pv-badge">Preview</span></div>
-      <div class="pv-sub" id="pv-subtitle">Jun 1 â€“ Oct 1, 2026 Â· Read-only</div>
+      <div class="pv-sub" id="pv-subtitle">Jun 1 &#x2013; Oct 1, 2026 &#xb7; Read-only</div>
     </div>
-    <button class="icon-btn" id="pv-open-search" title="Search" style="flex-shrink:0;">ðŸ”</button>
-    <button class="pv-cal-btn" id="pv-open-cal">ðŸ“… Calendar</button>
+    <button class="icon-btn" id="pv-open-search" title="Search" style="flex-shrink:0;">&#x1f50d;</button>
+    <button class="pv-cal-btn" id="pv-open-cal">&#x1f4c5; Calendar</button>
   </div>
   <!-- Preview in-chat search bar (same behaviour as main chat search) -->
   <div id="pv-search-bar" style="display:none;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;background:var(--bg-sidebar);border-bottom:1px solid var(--border);flex-shrink:0;">
-    <input id="pv-search-input" placeholder="Search messagesâ€¦" autocomplete="off" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);user-select:text;-webkit-user-select:text;"/>
+    <input id="pv-search-input" placeholder="Search messages&#x2026;" autocomplete="off" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);user-select:text;-webkit-user-select:text;"/>
     <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:auto;">
       <span id="pv-search-count" style="font-size:12px;color:var(--text-muted);white-space:nowrap;"></span>
-      <button class="icon-btn" id="pv-search-prev" title="Previous">â†‘</button>
-      <button class="icon-btn" id="pv-search-next" title="Next">â†“</button>
-      <button class="icon-btn" id="pv-search-close" title="Close">âœ•</button>
+      <button class="icon-btn" id="pv-search-prev" title="Previous">&#x2191;</button>
+      <button class="icon-btn" id="pv-search-next" title="Next">&#x2193;</button>
+      <button class="icon-btn" id="pv-search-close" title="Close">&#x2715;</button>
     </div>
   </div>
   <div id="pv-messages">
-    <div class="pv-empty"><div class="spinner"></div><span>Loading chatsâ€¦</span></div>
+    <div class="pv-empty"><div class="spinner"></div><span>Loading chats&#x2026;</span></div>
   </div>
-  <div class="pv-readonly-bar">ðŸ”’ Preview only â€” editing and messaging are disabled</div>
+  <div class="pv-readonly-bar">&#x1f512; Preview only &#x2014; editing and messaging are disabled</div>
 </div>
 
 <!-- Preview Calendar Modal -->
@@ -1262,7 +1262,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   <div class="pv-cal-card">
     <div class="pv-cal-top">
       <h3 id="pv-cal-title">June 2026</h3>
-      <button class="icon-btn" id="pv-cal-close" title="Close">âœ•</button>
+      <button class="icon-btn" id="pv-cal-close" title="Close">&#x2715;</button>
     </div>
     <div class="pv-cal-months" id="pv-cal-months"></div>
     <div class="pv-cal-weekdays">
@@ -1271,31 +1271,31 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
     <div class="pv-cal-grid" id="pv-cal-grid"></div>
     <div class="pv-cal-legend">
       <span id="pv-cal-stats">Tap a highlighted date to jump</span>
-      <span>Jun 1 â€“ Oct 1, 2026</span>
+      <span>Jun 1 &#x2013; Oct 1, 2026</span>
     </div>
   </div>
 </div>
 
 <!-- Fullscreen image viewer -->
 <div id="img-viewer">
-  <span id="img-viewer-close">âœ•</span>
+  <span id="img-viewer-close">&#x2715;</span>
   <img id="img-viewer-img" src="" alt=""/>
-  <div id="img-viewer-hint">Pinch or double-tap to zoom Â· Drag down to close</div>
+  <div id="img-viewer-hint">Pinch or double-tap to zoom &#xb7; Drag down to close</div>
 </div>
 
-<div id="del-menu"><div class="del-menu-item" id="del-btn">ðŸ—‘ï¸ Delete message</div></div>
+<div id="del-menu"><div class="del-menu-item" id="del-btn">&#x1f5d1;&#xfe0f; Delete message</div></div>
 <div id="ctx-menu">
   <div class="ctx-emoji-row">
-    <span class="ctx-emoji" data-emoji="ðŸ¥°">ðŸ¥°</span>
-    <span class="ctx-emoji" data-emoji="ðŸ˜‚">ðŸ˜‚</span>
-    <span class="ctx-emoji" data-emoji="ðŸ˜">ðŸ˜</span>
-    <span class="ctx-emoji" data-emoji="ðŸ’¦">ðŸ’¦</span>
-    <span class="ctx-emoji" data-emoji="ðŸ‘">ðŸ‘</span>
-    <span class="ctx-emoji" data-emoji="ðŸ†">ðŸ†</span>
-    <span class="ctx-emoji" id="ctx-more-emoji" style="font-size:18px;color:var(--text-secondary);">ï¼‹</span>
+    <span class="ctx-emoji" data-emoji="&#x1f970;">&#x1f970;</span>
+    <span class="ctx-emoji" data-emoji="&#x1f602;">&#x1f602;</span>
+    <span class="ctx-emoji" data-emoji="&#x1f60f;">&#x1f60f;</span>
+    <span class="ctx-emoji" data-emoji="&#x1f4a6;">&#x1f4a6;</span>
+    <span class="ctx-emoji" data-emoji="&#x1f351;">&#x1f351;</span>
+    <span class="ctx-emoji" data-emoji="&#x1f346;">&#x1f346;</span>
+    <span class="ctx-emoji" id="ctx-more-emoji" style="font-size:18px;color:var(--text-secondary);">&#xff0b;</span>
     <span class="ctx-divider">|</span>
-    <span class="ctx-action" id="ctx-edit" title="Edit">âœï¸</span>
-    <span class="ctx-action danger" id="ctx-delete" title="Delete">ðŸ—‘ï¸</span>
+    <span class="ctx-action" id="ctx-edit" title="Edit">&#x270f;&#xfe0f;</span>
+    <span class="ctx-action danger" id="ctx-delete" title="Delete">&#x1f5d1;&#xfe0f;</span>
   </div>
 </div>
 
@@ -1303,14 +1303,14 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <!-- Loading -->
 <div id="loading-screen">
   <div class="spinner"></div>
-  <span>Connectingâ€¦</span>
+  <span>Connecting&#x2026;</span>
 </div>
 
 <!-- Auth -->
 <div id="auth-screen">
   <div class="auth-card">
     <div class="auth-logo">
-      <div class="auth-logo-icon">ðŸ’¬</div>
+      <div class="auth-logo-icon">&#x1f4ac;</div>
       <h1>ForYou</h1>
     </div>
     <p class="auth-sub">Real-time messaging. No email needed.</p>
@@ -1344,14 +1344,14 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
     <div style="max-width:480px;margin:0 auto;">
       <!-- Header -->
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
-        <button id="btn-close-stats" style="background:transparent;border:none;color:#e879f9;font-size:22px;cursor:pointer;">â†</button>
-        <h2 style="color:#f0abfc;font-size:20px;font-weight:700;letter-spacing:.5px;">ðŸ’• Love Stats</h2>
+        <button id="btn-close-stats" style="background:transparent;border:none;color:#e879f9;font-size:22px;cursor:pointer;">&#x2190;</button>
+        <h2 style="color:#f0abfc;font-size:20px;font-weight:700;letter-spacing:.5px;">&#x1f495; Love Stats</h2>
         <div style="width:32px;"></div>
       </div>
       <!-- Loading state -->
       <div id="stats-loading" style="text-align:center;padding:60px 0;color:#c084fc;font-size:14px;">
-        <div style="font-size:48px;margin-bottom:16px;">ðŸ’</div>
-        <div>Calculating your loveâ€¦</div>
+        <div style="font-size:48px;margin-bottom:16px;">&#x1f49d;</div>
+        <div>Calculating your love&#x2026;</div>
       </div>
       <!-- Stats content -->
       <div id="stats-content" style="display:none;"></div>
@@ -1365,14 +1365,14 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
         <div class="user-av" id="user-av"></div>
         <span id="user-display-name"></span>
       </div>
-      <button class="icon-btn" id="btn-signout" title="Sign out">â»</button>
+      <button class="icon-btn" id="btn-signout" title="Sign out">&#x23fb;</button>
     </div>
     <div class="search-wrap">
-      <input class="search-input" id="search-input" placeholder="Search usersâ€¦"/>
+      <input class="search-input" id="search-input" placeholder="Search users&#x2026;"/>
     </div>
     <div class="rooms-label">People</div>
     <div id="rooms-list">
-      <div class="empty-state"><div class="empty-icon">ðŸ‘¤</div><span>Loadingâ€¦</span></div>
+      <div class="empty-state"><div class="empty-icon">&#x1f464;</div><span>Loading&#x2026;</span></div>
     </div>
   </div>
 
@@ -1380,43 +1380,43 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   <div id="chat-area">
 
     <div class="chat-header">
-      <button class="icon-btn" id="back-btn">â†</button>
+      <button class="icon-btn" id="back-btn">&#x2190;</button>
       <div class="header-room-av" id="chat-av"></div>
       <div class="chat-header-info">
         <div id="room-name">Select a chat</div>
         <div id="room-status"></div>
       </div>
-      <button class="icon-btn" id="btn-search-chat" title="Search">ðŸ”</button>
+      <button class="icon-btn" id="btn-search-chat" title="Search">&#x1f50d;</button>
     </div>
 
 <!-- In-chat search bar -->
     <div id="chat-search-bar" style="display:none;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;background:var(--bg-sidebar);border-bottom:1px solid var(--border);flex-shrink:0;">
       
-      <input id="chat-search-input" placeholder="Search messagesâ€¦" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);"/>
+      <input id="chat-search-input" placeholder="Search messages&#x2026;" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);"/>
       <!-- NEW: Invisible Date Picker Trick -->
       <div style="position:relative; flex:0 1 130px; display:flex;">
-        <div id="chat-date-label" style="width:100%; padding:8px 12px; background:var(--bg-input); border:1px solid var(--border); border-radius:20px; color:var(--text-muted); font-size:13.5px; font-family:var(--font); pointer-events:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">ðŸ“… Calendar</div>
+        <div id="chat-date-label" style="width:100%; padding:8px 12px; background:var(--bg-input); border:1px solid var(--border); border-radius:20px; color:var(--text-muted); font-size:13.5px; font-family:var(--font); pointer-events:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">&#x1f4c5; Calendar</div>
         <input type="date" id="chat-date-input" style="position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer;" />
       </div>
       <!-- Grouped buttons so they wrap nicely on mobile -->
       <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:auto;">
         <span id="chat-search-count" style="font-size:12px;color:var(--text-muted);white-space:nowrap;"></span>
-        <button class="icon-btn" id="chat-search-prev" title="Previous">â†‘</button>
-        <button class="icon-btn" id="chat-search-next" title="Next">â†“</button>
-        <button class="icon-btn" id="chat-search-close" title="Close">âœ•</button>
+        <button class="icon-btn" id="chat-search-prev" title="Previous">&#x2191;</button>
+        <button class="icon-btn" id="chat-search-next" title="Next">&#x2193;</button>
+        <button class="icon-btn" id="chat-search-close" title="Close">&#x2715;</button>
       </div>
 
     </div>
 
     <div id="chat-view-placeholder">
-      <div class="placeholder-icon">ðŸ’¬</div>
+      <div class="placeholder-icon">&#x1f4ac;</div>
       <span style="font-size:14px;">Pick someone to chat with</span>
     </div>
 
     <div id="chat-view-active" style="position:relative;">
       <div id="chat-loading-overlay">
         <div class="spinner"></div>
-        <span>Loading messagesâ€¦</span>
+        <span>Loading messages&#x2026;</span>
       </div>
       <!-- Music mini player (appears above messages when music playing) -->
       <div id="music-mini-bar" style="display:none;flex-direction:column;background:var(--bg-sidebar);border-bottom:1px solid var(--border);flex-shrink:0;">
@@ -1428,8 +1428,8 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
             <div id="music-mini-title" style="font-size:13px;font-weight:600;color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"></div>
             <div id="music-mini-channel" style="font-size:11px;color:var(--text-muted);margin-top:1px;"></div>
           </div>
-          <button id="music-mini-playpause" style="background:none;border:none;font-size:22px;cursor:pointer;color:var(--text-primary);padding:4px;line-height:1;">â–¶</button>
-          <button id="music-mini-stop" style="background:none;border:none;font-size:18px;cursor:pointer;color:var(--text-muted);padding:4px;line-height:1;">â¹</button>
+          <button id="music-mini-playpause" style="background:none;border:none;font-size:22px;cursor:pointer;color:var(--text-primary);padding:4px;line-height:1;">&#x25b6;</button>
+          <button id="music-mini-stop" style="background:none;border:none;font-size:18px;cursor:pointer;color:var(--text-muted);padding:4px;line-height:1;">&#x23f9;</button>
         </div>
         <!-- YouTube plays in popup window - no embed needed -->
         <div id="music-yt-player" style="width:100%;height:60px;overflow:hidden;flex-shrink:0;position:relative;"></div>
@@ -1443,7 +1443,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
           <div class="reply-bar-name" id="reply-bar-name"></div>
           <div class="reply-bar-text" id="reply-bar-text"></div>
         </div>
-        <span class="reply-bar-close" id="reply-bar-close">âœ•</span>
+        <span class="reply-bar-close" id="reply-bar-close">&#x2715;</span>
       </div>
       <div class="chat-input-bar">
         <!-- Emoji picker popup -->
@@ -1457,7 +1457,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
                 <span id="rain-track" style="position:absolute;inset:0;background:#334155;border-radius:20px;transition:background .2s;cursor:pointer;"></span>
                 <span id="rain-thumb" style="position:absolute;top:3px;left:3px;width:14px;height:14px;background:#fff;border-radius:50%;transition:transform .2s;pointer-events:none;"></span>
               </div>
-              <span style="font-size:16px;">ðŸŒ§ï¸</span>
+              <span style="font-size:16px;">&#x1f327;&#xfe0f;</span>
             </label>
           </div>
           <div class="emoji-tabs" id="emoji-tabs"></div>
@@ -1468,20 +1468,20 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
         <div id="media-picker" style="display:none;flex-direction:column;position:absolute;bottom:64px;left:0;right:0;background:var(--bg-sidebar);border-top:1px solid var(--border);z-index:50;">
           <!-- Tab row -->
           <div style="display:flex;border-bottom:1px solid var(--border);">
-            <button id="media-tab-music" style="flex:1;padding:12px;background:none;border:none;color:var(--accent);font-size:14px;font-weight:700;cursor:pointer;border-bottom:2px solid var(--accent);font-family:var(--font);">ðŸŽµ Music</button>
-            <button id="media-tab-images" style="flex:1;padding:12px;background:none;border:none;color:var(--text-muted);font-size:14px;font-weight:600;cursor:pointer;border-bottom:2px solid transparent;font-family:var(--font);">ðŸ–¼ï¸ Images</button>
+            <button id="media-tab-music" style="flex:1;padding:12px;background:none;border:none;color:var(--accent);font-size:14px;font-weight:700;cursor:pointer;border-bottom:2px solid var(--accent);font-family:var(--font);">&#x1f3b5; Music</button>
+            <button id="media-tab-images" style="flex:1;padding:12px;background:none;border:none;color:var(--text-muted);font-size:14px;font-weight:600;cursor:pointer;border-bottom:2px solid transparent;font-family:var(--font);">&#x1f5bc;&#xfe0f; Images</button>
           </div>
           <!-- Music panel -->
           <div id="music-panel" style="display:flex;flex-direction:column;height:280px;">
             <div style="display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--border);">
-              <input id="music-search-input" placeholder="Search YouTube musicâ€¦" style="flex:1;padding:7px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13px;outline:none;font-family:var(--font);"/>
+              <input id="music-search-input" placeholder="Search YouTube music&#x2026;" style="flex:1;padding:7px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13px;outline:none;font-family:var(--font);"/>
               <button id="music-search-btn" style="padding:7px 14px;background:var(--accent);color:#fff;border:none;border-radius:20px;font-size:13px;cursor:pointer;font-family:var(--font);">Search</button>
             </div>
             <div id="music-results" style="flex:1;overflow-y:auto;padding:6px 0;"></div>
           </div>
           <!-- Images panel -->
           <div id="images-panel" style="display:none;flex-direction:column;height:280px;">
-            <div style="padding:10px 14px;font-size:12px;color:var(--text-muted);border-bottom:1px solid var(--border);flex-shrink:0;">Shared images &amp; GIFs â€” tap to view full size</div>
+            <div style="padding:10px 14px;font-size:12px;color:var(--text-muted);border-bottom:1px solid var(--border);flex-shrink:0;">Shared images &amp; GIFs &#x2014; tap to view full size</div>
             <div id="images-grid" style="flex:1;overflow-y:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:3px;"></div>
           </div>
         </div>
@@ -1489,19 +1489,19 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
         <!-- GIF panel -->
         <div id="gif-panel">
           <div class="gif-tab-row">
-            <button class="gif-tab active" id="gif-tab-search" data-tab="search">ðŸ” Search</button>
-            <button class="gif-tab" id="gif-tab-sent" data-tab="sent">ðŸ“ Sent</button>
+            <button class="gif-tab active" id="gif-tab-search" data-tab="search">&#x1f50d; Search</button>
+            <button class="gif-tab" id="gif-tab-sent" data-tab="sent">&#x1f4c1; Sent</button>
           </div>
           <div class="gif-search-row" id="gif-search-row">
-            <input id="gif-search-input" placeholder="Search GIFsâ€¦" />
+            <input id="gif-search-input" placeholder="Search GIFs&#x2026;" />
             <button class="gif-search-btn" id="gif-search-btn">Search</button>
           </div>
-          <div id="gif-grid"><div class="gif-loading">Search for GIFs above â˜ï¸</div></div>
+          <div id="gif-grid"><div class="gif-loading">Search for GIFs above &#x261d;&#xfe0f;</div></div>
         </div>
 
         <!-- Text formatting help panel -->
         <div id="fmt-help-panel">
-          <div class="fmt-help-title">âœ¨ Text formatting</div>
+          <div class="fmt-help-title">&#x2728; Text formatting</div>
           <div class="fmt-help-row"><span class="fmt-help-code">*text*</span><span class="fmt-help-preview"><span class="fmt-bold">Bold</span></span></div>
           <div class="fmt-help-row"><span class="fmt-help-code">_text_</span><span class="fmt-help-preview"><span class="fmt-italic">Italic</span></span></div>
           <div class="fmt-help-row"><span class="fmt-help-code">__text__</span><span class="fmt-help-preview"><span class="fmt-underline">Underline</span></span></div>
@@ -1514,32 +1514,32 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
           <div class="fmt-help-row"><span class="fmt-help-code">||text||</span><span class="fmt-help-preview"><span class="fmt-spoiler">Tap to reveal</span></span></div>
         </div>
 
-        <button class="emoji-btn" id="btn-emoji" title="Emoji">ðŸ˜Š</button>
+        <button class="emoji-btn" id="btn-emoji" title="Emoji">&#x1f60a;</button>
         <button class="gif-btn"   id="btn-gif"   title="GIF">GIF</button>
-        <button class="gif-btn"   id="btn-music" title="Music">ðŸŽµ</button>
+        <button class="gif-btn"   id="btn-music" title="Music">&#x1f3b5;</button>
         <input  type="file" id="img-file-input" accept="image/*,audio/*,.m4a,.mp3"/>
         <input  type="file" id="bg-file-input"  accept="image/*" style="display:none;"/>
         <!-- File action menu -->
         <div id="file-action-menu" style="display:none;position:absolute;bottom:64px;left:50%;transform:translateX(-50%);background:var(--bg-sidebar);border:1px solid var(--border);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.5);z-index:52;min-width:200px;overflow:hidden;">
           <div id="file-action-send" style="display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;font-size:14px;color:var(--text-primary);transition:background .15s;">
-            <span style="font-size:18px;">ðŸ“Ž</span> Send Image / Audio
+            <span style="font-size:18px;">&#x1f4ce;</span> Send Image / Audio
           </div>
           <div style="height:1px;background:var(--border);"></div>
           <div id="file-action-bg" style="display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;font-size:14px;color:var(--text-primary);transition:background .15s;">
-            <span style="font-size:18px;">ðŸ–¼ï¸</span> Set Chat Background
+            <span style="font-size:18px;">&#x1f5bc;&#xfe0f;</span> Set Chat Background
           </div>
           <div style="height:1px;background:var(--border);"></div>
           <div id="file-action-clearbg" style="display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;font-size:14px;color:var(--danger);transition:background .15s;">
-            <span style="font-size:18px;">ðŸ—‘ï¸</span> Remove Background
+            <span style="font-size:18px;">&#x1f5d1;&#xfe0f;</span> Remove Background
           </div>
         </div>
         <div class="input-wrap">
-          <div id="msg-input" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Type a messageâ€¦" inputmode="text"></div>
+          <div id="msg-input" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Type a message&#x2026;" inputmode="text"></div>
           <button class="img-btn" id="btn-img" title="Send image, GIF or audio">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66L9.41 17.41a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
           </button>
         </div>
-        <button class="send-btn" id="btn-send">âž¤</button>
+        <button class="send-btn" id="btn-send">&#x27a4;</button>
       </div>
     </div>
 
@@ -1551,7 +1551,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-storage-compat.js"></script>
 <script>
-// â”€â”€ Firebase â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Firebase ------------------------------------------------------------------
 firebase.initializeApp({
   apiKey:        "AIzaSyC8YuXRtEzefurJD5RFZf5sYr7ec7Wo_iI",
   authDomain:    "forgrey-5cff2.firebaseapp.com",
@@ -1564,20 +1564,20 @@ firebase.initializeApp({
 var db = firebase.database();
 var storage = firebase.storage();
 
-// â”€â”€ Emoji data â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Emoji data ----------------------------------------------------------------
 var EMOJIS = {
-  "ðŸ˜€ Smileys":["ðŸ˜€","ðŸ˜","ðŸ˜‚","ðŸ¤£","ðŸ¥²","ðŸ¥¹","ðŸ˜ƒ","ðŸ˜„","ðŸ˜…","ðŸ˜†","ðŸ˜‰","ðŸ˜Š","ðŸ˜‹","ðŸ˜Ž","ðŸ˜","ðŸ¥°","ðŸ˜˜","ðŸ˜—","ðŸ˜™","ðŸ˜š","ðŸ™‚","ðŸ¤—","ðŸ¤©","ðŸ¤”","ðŸ¤¨","ðŸ˜","ðŸ˜‘","ðŸ˜¶","ðŸ˜¶â€ðŸŒ«ï¸","ðŸ™„","ðŸ˜","ðŸ˜£","ðŸ˜¥","ðŸ˜®","ðŸ¤","ðŸ˜¯","ðŸ˜ª","ðŸ˜«","ðŸ¥±","ðŸ˜´","ðŸ˜Œ","ðŸ˜›","ðŸ˜œ","ðŸ˜","ðŸ¤¤","ðŸ˜’","ðŸ˜“","ðŸ˜”","ðŸ˜•","ðŸ™ƒ","ðŸ¤‘","ðŸ˜²","ðŸ™","ðŸ˜–","ðŸ˜ž","ðŸ˜Ÿ","ðŸ˜¤","ðŸ˜¢","ðŸ˜­","ðŸ˜¦","ðŸ˜§","ðŸ˜¨","ðŸ˜©","ðŸ¤¯","ðŸ˜¬","ðŸ˜°","ðŸ˜±","ðŸ¥µ","ðŸ¥¶","ðŸ˜³","ðŸ¤ª","ðŸ˜µ","ðŸ˜µâ€ðŸ’«","ðŸ¥´","ðŸ˜ ","ðŸ˜¡","ðŸ¤¬","ðŸ˜·","ðŸ¤’","ðŸ¤•","ðŸ¤¢","ðŸ¤®","ðŸ¤§","ðŸ˜‡","ðŸ¥³","ðŸ¥¸","ðŸ¥º","ðŸ¤ ","ðŸ¤¡","ðŸ¤¥","ðŸ«¨","ðŸ«¤","ðŸ«¡","ðŸ« ","ðŸ«£","ðŸ«¢","ðŸ«¥","ðŸ¤«","ðŸ¤­","ðŸ§","ðŸ¤“","ðŸ˜ˆ","ðŸ‘¿","ðŸ‘¹","ðŸ‘º","ðŸ’€","â˜ ï¸","ðŸ‘»","ðŸ‘½","ðŸ‘¾","ðŸ¤–","ðŸ’©","ðŸ˜º","ðŸ˜¸","ðŸ˜¹","ðŸ˜»","ðŸ˜¼","ðŸ˜½","ðŸ™€","ðŸ˜¿","ðŸ˜¾","ðŸ«¶","ðŸ¤","ðŸ‘","ðŸ™Œ","ðŸ‘","ðŸ¤²","ðŸ™","âœï¸","ðŸ’…","ðŸ¤³","ðŸ’ª","ðŸ¦¾","ðŸ‘‹","ðŸ¤š","ðŸ–ï¸","âœ‹","ðŸ––","ðŸ«±","ðŸ«²","ðŸ«³","ðŸ«´","ðŸ‘Œ","ðŸ¤Œ","ðŸ¤","âœŒï¸","ðŸ¤ž","ðŸ¤Ÿ","ðŸ¤˜","ðŸ¤™","ðŸ‘ˆ","ðŸ‘‰","ðŸ‘†","ðŸ–•","ðŸ‘‡","â˜ï¸","ðŸ‘","ðŸ‘Ž","âœŠ","ðŸ‘Š","ðŸ¤›","ðŸ¤œ","ðŸ«µ","ðŸ«°","ðŸ¤™","ðŸ––","ðŸ¤","ðŸ‘ï¸â€ðŸ—¨ï¸"],
-  "ðŸ‘‹ People":["ðŸ‘¶","ðŸ§’","ðŸ‘¦","ðŸ‘§","ðŸ§‘","ðŸ‘±","ðŸ‘¨","ðŸ§”","ðŸ§”â€â™‚ï¸","ðŸ§”â€â™€ï¸","ðŸ‘©","ðŸ§“","ðŸ‘´","ðŸ‘µ","ðŸ™","ðŸ™â€â™‚ï¸","ðŸ™â€â™€ï¸","ðŸ™Ž","ðŸ™Žâ€â™‚ï¸","ðŸ™Žâ€â™€ï¸","ðŸ™…","ðŸ™…â€â™‚ï¸","ðŸ™…â€â™€ï¸","ðŸ™†","ðŸ™†â€â™‚ï¸","ðŸ™†â€â™€ï¸","ðŸ’","ðŸ’â€â™‚ï¸","ðŸ’â€â™€ï¸","ðŸ™‹","ðŸ™‹â€â™‚ï¸","ðŸ™‹â€â™€ï¸","ðŸ§","ðŸ§â€â™‚ï¸","ðŸ§â€â™€ï¸","ðŸ™‡","ðŸ™‡â€â™‚ï¸","ðŸ™‡â€â™€ï¸","ðŸ¤¦","ðŸ¤¦â€â™‚ï¸","ðŸ¤¦â€â™€ï¸","ðŸ¤·","ðŸ¤·â€â™‚ï¸","ðŸ¤·â€â™€ï¸","ðŸ‘®","ðŸ‘®â€â™‚ï¸","ðŸ‘®â€â™€ï¸","ðŸ•µï¸","ðŸ•µï¸â€â™‚ï¸","ðŸ•µï¸â€â™€ï¸","ðŸ’‚","ðŸ’‚â€â™‚ï¸","ðŸ’‚â€â™€ï¸","ðŸ¥·","ðŸ‘·","ðŸ‘·â€â™‚ï¸","ðŸ‘·â€â™€ï¸","ðŸ«…","ðŸ¤´","ðŸ‘¸","ðŸ‘³","ðŸ‘³â€â™‚ï¸","ðŸ‘³â€â™€ï¸","ðŸ‘²","ðŸ§•","ðŸ¤µ","ðŸ¤µâ€â™‚ï¸","ðŸ¤µâ€â™€ï¸","ðŸ‘°","ðŸ‘°â€â™‚ï¸","ðŸ‘°â€â™€ï¸","ðŸ¤°","ðŸ«„","ðŸ¤±","ðŸ‘¼","ðŸŽ…","ðŸ¤¶","ðŸ§‘â€ðŸŽ„","ðŸ¦¸","ðŸ¦¸â€â™‚ï¸","ðŸ¦¸â€â™€ï¸","ðŸ¦¹","ðŸ¦¹â€â™‚ï¸","ðŸ¦¹â€â™€ï¸","ðŸ§™","ðŸ§™â€â™‚ï¸","ðŸ§™â€â™€ï¸","ðŸ§","ðŸ§â€â™‚ï¸","ðŸ§â€â™€ï¸","ðŸ§›","ðŸ§›â€â™‚ï¸","ðŸ§›â€â™€ï¸","ðŸ§Ÿ","ðŸ§Ÿâ€â™‚ï¸","ðŸ§Ÿâ€â™€ï¸","ðŸ§ž","ðŸ§žâ€â™‚ï¸","ðŸ§žâ€â™€ï¸","ðŸ§œ","ðŸ§œâ€â™‚ï¸","ðŸ§œâ€â™€ï¸","ðŸ§š","ðŸ§šâ€â™‚ï¸","ðŸ§šâ€â™€ï¸","ðŸ§Œ","ðŸ‘«","ðŸ‘¬","ðŸ‘­","ðŸ’‘","ðŸ‘©â€â¤ï¸â€ðŸ‘¨","ðŸ’","ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨","ðŸ‘¨â€ðŸ‘©â€ðŸ‘¦","ðŸ‘¨â€ðŸ‘©â€ðŸ‘§","ðŸ‘¨â€ðŸ‘©â€ðŸ‘§â€ðŸ‘¦","ðŸ‘ï¸","ðŸ‘€","ðŸ‘ƒ","ðŸ‘‚","ðŸ«€","ðŸ«","ðŸ§ ","ðŸ¦·","ðŸ¦´","ðŸ‘…","ðŸ‘„","ðŸ«¦","ðŸ’‹","ðŸ‘£","ðŸ¦°","ðŸ¦±","ðŸ¦³","ðŸ¦²","ðŸ§‘â€ðŸ¤â€ðŸ§‘","ðŸ‘©â€ðŸ‘¦","ðŸ‘©â€ðŸ‘§","ðŸ‘¨â€ðŸ‘¦","ðŸ‘¨â€ðŸ‘§","ðŸ§‘â€ðŸ¦¯","ðŸ§‘â€ðŸ¦¼","ðŸ§‘â€ðŸ¦½","ðŸ§‘â€ðŸ’»","ðŸ§‘â€ðŸŽ¤","ðŸ§‘â€ðŸŽ¨","ðŸ§‘â€âœˆï¸","ðŸ§‘â€ðŸš€","ðŸ§‘â€ðŸš’","ðŸ§‘â€âš•ï¸","ðŸ§‘â€ðŸ³","ðŸ§‘â€ðŸŒ¾","ðŸ§‘â€ðŸ”§","ðŸ§‘â€ðŸ­","ðŸ§‘â€ðŸ’¼","ðŸ§‘â€ðŸ”¬","ðŸ§‘â€ðŸ«","ðŸ§‘â€âš–ï¸","ðŸ•º","ðŸ’ƒ","ðŸ§–","ðŸ§–â€â™‚ï¸","ðŸ§–â€â™€ï¸","ðŸ§—","ðŸ§—â€â™‚ï¸","ðŸ§—â€â™€ï¸","ðŸ¤¸","ðŸ¤¸â€â™‚ï¸","ðŸ¤¸â€â™€ï¸","â›¹ï¸","â›¹ï¸â€â™‚ï¸","â›¹ï¸â€â™€ï¸","ðŸ¤º","ðŸ‡","ðŸ‚","ðŸ‹ï¸","ðŸ‹ï¸â€â™‚ï¸","ðŸ‹ï¸â€â™€ï¸","ðŸ¤¼","ðŸ¤¼â€â™‚ï¸","ðŸ¤¼â€â™€ï¸","ðŸ¤½","ðŸ¤½â€â™‚ï¸","ðŸ¤½â€â™€ï¸","ðŸ¤¾","ðŸ¤¾â€â™‚ï¸","ðŸ¤¾â€â™€ï¸","ðŸ¤¹","ðŸ§˜","ðŸ§˜â€â™‚ï¸","ðŸ§˜â€â™€ï¸","ðŸ›€","ðŸ›Œ"],
-  "â¤ï¸ Hearts":["â¤ï¸","ðŸ§¡","ðŸ’›","ðŸ’š","ðŸ’™","ðŸ’œ","ðŸ–¤","ðŸ¤","ðŸ¤Ž","â¤ï¸â€ðŸ”¥","â¤ï¸â€ðŸ©¹","ðŸ’”","â£ï¸","ðŸ’•","ðŸ’ž","ðŸ’“","ðŸ’—","ðŸ’–","ðŸ’˜","ðŸ’","ðŸ’Ÿ","â™¥ï¸","ðŸ«€","ðŸ’Œ","ðŸ’","ðŸ’’","ðŸŒ¹","ðŸŒ·","ðŸŒ¸","ðŸŒº","ðŸŒ»","ðŸŒ¼","ðŸ’","ðŸµï¸","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","âœ¨","ðŸ’«","â­","ðŸŒŸ","ðŸŒ ","â˜€ï¸","ðŸŒˆ","ðŸ•Šï¸","ðŸ¦‹","ðŸ€","ðŸŒ™"],
-  "ðŸ’ Romance":["ðŸ’","ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨","ðŸ‘¨â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨","ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘©","ðŸ’‘","ðŸ‘©â€â¤ï¸â€ðŸ‘¨","ðŸ‘«","ðŸ§‘â€ðŸ¤â€ðŸ§‘","ðŸ‘¬","ðŸ‘­","ðŸ«‚","ðŸ¤—","ðŸ˜˜","ðŸ˜","ðŸ¥°","ðŸ˜š","ðŸ˜™","ðŸ˜—","ðŸ’‹","ðŸ«¦","ðŸ˜»","ðŸ’Œ","ðŸ’","ðŸ’’","ðŸ‘°","ðŸ¤µ","ðŸ’","ðŸ’˜","ðŸ’–","ðŸ’—","ðŸ’“","ðŸ’ž","ðŸ’•","â¤ï¸â€ðŸ”¥","â¤ï¸â€ðŸ©¹","ðŸ«€","ðŸ¥‚","ðŸ¾","ðŸŒ¹","ðŸŒ·","ðŸŒ¸","ðŸ’","ðŸŒº","ðŸµï¸","ðŸŽ€","ðŸŽ","ðŸ§¸","ðŸ«","ðŸ“","ðŸ’","ðŸ°","ðŸŽ‚","ðŸ•¯ï¸","ðŸ›ï¸","ðŸ›","ðŸ«§","ðŸ§´","ðŸ‘™","ðŸ‘—","ðŸ‘ ","ðŸ‘¡","ðŸ’„","ðŸ’…","ðŸ’Ž","ðŸ“¸","ðŸŒ…","ðŸŒ„","ðŸŒƒ","ðŸŒ‰","ðŸŒŒ","ðŸ–ï¸","ðŸï¸","ðŸŒ´","âœˆï¸","ðŸš¢","ðŸŽ ","ðŸŽ¡","ðŸŽ¢","ðŸŽ­","ðŸŽ¬","ðŸŽµ","ðŸŽ¶","ðŸ’ƒ","ðŸ•º","ðŸ¥µ","ðŸ”¥","ðŸ’«","âœ¨","â­","ðŸŒŸ","ðŸŒ™","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","ðŸ«¶","ðŸ’ª","ðŸ¥³","ðŸ˜³","ðŸ¤¤","ðŸ˜‹","ðŸ¥´","ðŸ¤­","ðŸ«£","ðŸ™ˆ","ðŸ™‰","ðŸ™Š","ðŸ˜","ðŸ˜ˆ","ðŸ¤©","ðŸ˜µ","ðŸ¥º","ðŸ« ","ðŸ˜‡","ðŸ’¦","ðŸŒ¶ï¸"],
-  "ðŸ¶ Animals":["ðŸ¶","ðŸ±","ðŸ­","ðŸ¹","ðŸ°","ðŸ¦Š","ðŸ»","ðŸ¼","ðŸ¨","ðŸ¯","ðŸ¦","ðŸ®","ðŸ·","ðŸ¸","ðŸµ","ðŸ™ˆ","ðŸ™‰","ðŸ™Š","ðŸ’","ðŸ¦†","ðŸ¦…","ðŸ¦‰","ðŸ¦‡","ðŸº","ðŸ—","ðŸ´","ðŸ¦„","ðŸ«","ðŸ","ðŸª±","ðŸ›","ðŸ¦‹","ðŸŒ","ðŸž","ðŸœ","ðŸª²","ðŸ¦Ÿ","ðŸ¦—","ðŸ•·ï¸","ðŸ¦‚","ðŸ¢","ðŸ","ðŸ¦Ž","ðŸ¦–","ðŸ¦•","ðŸ™","ðŸ¦‘","ðŸ¦","ðŸ¦ž","ðŸ¦€","ðŸ¡","ðŸ ","ðŸŸ","ðŸ¬","ðŸ³","ðŸ‹","ðŸ¦ˆ","ðŸŠ","ðŸ…","ðŸ†","ðŸ¦“","ðŸ¦","ðŸ¦§","ðŸ¦£","ðŸ˜","ðŸ¦","ðŸ¦›","ðŸ¦’","ðŸ¦˜","ðŸ¦¬","ðŸƒ","ðŸ„","ðŸŽ","ðŸ–","ðŸ","ðŸ‘","ðŸ¦™","ðŸ","ðŸ¦Œ","ðŸ•","ðŸ©","ðŸ¦®","ðŸˆ","ðŸ“","ðŸ¦ƒ","ðŸ¦¤","ðŸ¦š","ðŸ¦œ","ðŸ¦©","ðŸ¦¢","ðŸ‡","ðŸ¦","ðŸ¦¨","ðŸ¦¡","ðŸ¦«","ðŸ¦¦","ðŸ¦¥","ðŸ","ðŸ€","ðŸ¿ï¸","ðŸ¦”","ðŸ¾","ðŸ¦ ","ðŸŒ¿","ðŸ„","ðŸŒµ","ðŸŒ²","ðŸŒ³","ðŸŒ´","ðŸª´","ðŸŽ‹","ðŸŽ","ðŸ€","ðŸŒ±","ðŸŒ¾","ðŸŒ»","ðŸŒº","ðŸŒ¸","ðŸŒ¼","ðŸŒ·","ðŸŒ¹","ðŸ¥€","ðŸŒ™","â­","ðŸŒ","ðŸŒŠ","ðŸ”ï¸","ðŸ•ï¸"],
-  "ðŸŽ Food":["ðŸŽ","ðŸŠ","ðŸ‹","ðŸ‹â€ðŸŸ©","ðŸ‡","ðŸ“","ðŸ«","ðŸˆ","ðŸ’","ðŸ‘","ðŸ¥­","ðŸ","ðŸ¥¥","ðŸ¥","ðŸ…","ðŸ¥‘","ðŸ†","ðŸ¥¦","ðŸ§„","ðŸ§…","ðŸ¥•","ðŸŒ½","ðŸŒ¶ï¸","ðŸ«‘","ðŸ¥’","ðŸ¥¬","ðŸ¥—","ðŸ«™","ðŸ¥™","ðŸ§†","ðŸŒ®","ðŸŒ¯","ðŸ«”","ðŸ¥ª","ðŸ¥«","ðŸ•","ðŸ”","ðŸŸ","ðŸŒ­","ðŸ¿","ðŸ¥š","ðŸ³","ðŸ¥ž","ðŸ§‡","ðŸ¥“","ðŸ—","ðŸ–","ðŸ ","ðŸ«•","ðŸ±","ðŸ˜","ðŸ™","ðŸš","ðŸ›","ðŸœ","ðŸ","ðŸž","ðŸ¥","ðŸ¥–","ðŸ«“","ðŸ¥¨","ðŸ¥¯","ðŸ§€","ðŸ°","ðŸŽ‚","ðŸ§","ðŸ®","ðŸ­","ðŸ¬","ðŸ«","ðŸ©","ðŸª","ðŸŒ°","ðŸ¥œ","ðŸ«˜","ðŸ¯","ðŸ§ƒ","ðŸ¥¤","ðŸ§‹","â˜•","ðŸµ","ðŸ«–","ðŸº","ðŸ»","ðŸ¥‚","ðŸ·","ðŸ¥ƒ","ðŸ¸","ðŸ¹","ðŸ§‰","ðŸ¾","ðŸ«—","ðŸ§Š","ðŸ¥„","ðŸ´","ðŸ½ï¸","ðŸ¥¢","ðŸ«™"],
-  "âš½ Sports":["âš½","ðŸ€","ðŸˆ","âš¾","ðŸ¥Ž","ðŸŽ¾","ðŸ","ðŸ‰","ðŸ¥","ðŸŽ±","ðŸª€","ðŸ“","ðŸ¸","ðŸ¥Š","ðŸ¥‹","ðŸ¥…","â›³","ðŸŽ£","ðŸ¤¿","ðŸŽ½","ðŸŽ¿","ðŸ›·","ðŸ¥Œ","â›¸ï¸","ðŸ›¹","ðŸ›¼","ðŸ›º","ðŸª‚","ðŸ‹ï¸","ðŸ¤¸","ðŸ¤º","ðŸ‡","â›·ï¸","ðŸŠ","ðŸš£","ðŸ§˜","ðŸ§—","ðŸš´","ðŸ†","ðŸ¥‡","ðŸ¥ˆ","ðŸ¥‰","ðŸ…","ðŸŽ–ï¸","ðŸµï¸","ðŸŽ—ï¸","ðŸŽ«","ðŸŽŸï¸","ðŸŽª","ðŸ¤¹","ðŸŽ­","ðŸŽ¨","ðŸŽ¬","ðŸŽ¤","ðŸŽ§","ðŸŽ¼","ðŸŽµ","ðŸŽ¶","ðŸŽ¹","ðŸª‡","ðŸ¥","ðŸª˜","ðŸŽ·","ðŸŽº","ðŸª—","ðŸŽ¸","ðŸª•","ðŸŽ»","ðŸªˆ"],
-  "ðŸš€ Travel":["ðŸš€","âœˆï¸","ðŸ›¸","ðŸš","ðŸ›©ï¸","ðŸª‚","â›µ","ðŸš¤","ðŸ›¥ï¸","ðŸ›³ï¸","â›´ï¸","ðŸš¢","ðŸš‚","ðŸšƒ","ðŸš„","ðŸš…","ðŸš†","ðŸš‡","ðŸšˆ","ðŸš‰","ðŸšŠ","ðŸš","ðŸšž","ðŸš‹","ðŸšŒ","ðŸš","ðŸšŽ","ðŸš","ðŸš‘","ðŸš’","ðŸš“","ðŸš•","ðŸš—","ðŸš™","ðŸ›»","ðŸšš","ðŸš›","ðŸšœ","ðŸŽï¸","ðŸï¸","ðŸ›µ","ðŸ›º","ðŸš²","ðŸ›´","ðŸ›¹","ðŸ›¼","ðŸš","â›½","ðŸš¨","ðŸš¥","ðŸš¦","ðŸ›‘","ðŸ—ï¸","ðŸ ","ðŸ¡","ðŸ¢","ðŸ£","ðŸ¤","ðŸ¥","ðŸ¦","ðŸ¨","ðŸ©","ðŸª","ðŸ«","ðŸ¬","ðŸ­","ðŸ¯","ðŸ°","ðŸ’’","ðŸ—¼","ðŸ—½","â›ª","ðŸ•Œ","ðŸ›•","ðŸ•","â›©ï¸","ðŸ•‹","â›²","â›º","ðŸŒ","ðŸŒƒ","ðŸŒ„","ðŸŒ…","ðŸŒ†","ðŸŒ‡","ðŸŒ‰","ðŸŒŒ","ðŸŒ ","ðŸŽ‡","ðŸŽ†","ðŸ—ºï¸","ðŸ§­","ðŸ”ï¸","â›°ï¸","ðŸŒ‹","ðŸ—»","ðŸ•ï¸","ðŸ–ï¸","ðŸœï¸","ðŸï¸","ðŸžï¸","ðŸŒ","ðŸŒŽ","ðŸŒ","ðŸŒ"],
-  "ðŸ’¡ Objects":["ðŸ’¡","ðŸ”¦","ðŸ•¯ï¸","ðŸª”","ðŸ’°","ðŸ’´","ðŸ’µ","ðŸ’¶","ðŸ’·","ðŸ’¸","ðŸ’³","ðŸª™","ðŸ’Ž","âš–ï¸","ðŸ§²","ðŸ”§","ðŸ”¨","âš’ï¸","ðŸ› ï¸","ðŸ”©","ðŸª›","ðŸªš","ðŸ”«","ðŸ§¨","ðŸ’£","ðŸª“","ðŸ”ª","ðŸ—¡ï¸","âš”ï¸","ðŸ›¡ï¸","ðŸš¬","ðŸ’Š","ðŸ’‰","ðŸ©¸","ðŸ©¹","ðŸ©º","ðŸ©»","ðŸ§´","ðŸ§·","ðŸ§¹","ðŸ§º","ðŸ§»","ðŸ§¼","ðŸ«§","ðŸª¥","ðŸ§½","ðŸ›’","ðŸšª","ðŸªž","ðŸªŸ","ðŸ›‹ï¸","ðŸª‘","ðŸš½","ðŸš¿","ðŸ›","ðŸ“±","ðŸ’»","âŒ¨ï¸","ðŸ–¥ï¸","ðŸ–¨ï¸","ðŸ–±ï¸","ðŸ’¾","ðŸ’¿","ðŸ“€","ðŸ“·","ðŸ“¸","ðŸ“¹","ðŸŽ¥","ðŸ“½ï¸","ðŸ“ž","â˜Žï¸","ðŸ“Ÿ","ðŸ“ ","ðŸ“º","ðŸ“»","ðŸŽ™ï¸","ðŸŽšï¸","ðŸŽ›ï¸","ðŸ§­","â±ï¸","â²ï¸","â°","ðŸ•°ï¸","âŒ›","â³","ðŸ“¡","ðŸ”‹","ðŸª«","ðŸ”Œ","ðŸ’ˆ","ðŸª’","ðŸ§»","ðŸª£","ðŸ§¹","ðŸª ","ðŸ§º","ðŸš¿","ðŸ›","ðŸ§´","ðŸª¥","ðŸ›’","ðŸšª","ðŸªž","ðŸªŸ","ðŸ“¦","ðŸ“«","ðŸ“ª","ðŸ“¬","ðŸ“­","ðŸ“®","ðŸ—³ï¸","âœï¸","âœ’ï¸","ðŸ–Šï¸","ðŸ–‹ï¸","ðŸ“","ðŸ“","ðŸ“‚","ðŸ—‚ï¸","ðŸ“…","ðŸ“†","ðŸ—’ï¸","ðŸ—“ï¸","ðŸ“‡","ðŸ“ˆ","ðŸ“‰","ðŸ“Š","ðŸ“‹","ðŸ“Œ","ðŸ“","ðŸ“Ž","ðŸ–‡ï¸","ðŸ“","ðŸ“","âœ‚ï¸","ðŸ—ƒï¸","ðŸ—„ï¸","ðŸ—‘ï¸","ðŸ”’","ðŸ”“","ðŸ”","ðŸ”","ðŸ”‘","ðŸ—ï¸","ðŸ”¨","ðŸª“","â›ï¸","âš’ï¸","ðŸ› ï¸","ðŸ—œï¸","ðŸ”§","ðŸ”©","ðŸª›","ðŸ”—","â›“ï¸","ðŸª","ðŸ§²","ðŸ”¬","ðŸ”­","ðŸ“¡","ðŸ©º","ðŸ’‰","ðŸ©¹","ðŸ©»","ðŸ©¼","ðŸ©º","ðŸ§¬","ðŸ¦ ","ðŸ§ª","ðŸ§«","ðŸ§²","ðŸ”®","ðŸª„","ðŸ§¿","ðŸ“¿","ðŸ’Š","ðŸš‘","ðŸ®","ðŸª”","ðŸ’¡","ðŸ”¦","ðŸ•¯ï¸","ðŸª‘","ðŸš½","ðŸš°","ðŸ›","ðŸ›ï¸","ðŸ›‹ï¸","ðŸšª","ðŸªž","ðŸªŸ","ðŸ–¼ï¸","ðŸª†","ðŸª…","ðŸŽŽ","ðŸŽ","ðŸŽ","ðŸŽ‘","ðŸ§§","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","ðŸŽ‹","ðŸŽ","ðŸŽ‡","ðŸŽ†","ðŸ®"]
+  "\ud83d\ude00 Smileys":["\ud83d\ude00","\ud83d\ude01","\ud83d\ude02","\ud83e\udd23","\ud83e\udd72","\ud83e\udd79","\ud83d\ude03","\ud83d\ude04","\ud83d\ude05","\ud83d\ude06","\ud83d\ude09","\ud83d\ude0a","\ud83d\ude0b","\ud83d\ude0e","\ud83d\ude0d","\ud83e\udd70","\ud83d\ude18","\ud83d\ude17","\ud83d\ude19","\ud83d\ude1a","\ud83d\ude42","\ud83e\udd17","\ud83e\udd29","\ud83e\udd14","\ud83e\udd28","\ud83d\ude10","\ud83d\ude11","\ud83d\ude36","\ud83d\ude36\u200d\ud83c\udf2b\ufe0f","\ud83d\ude44","\ud83d\ude0f","\ud83d\ude23","\ud83d\ude25","\ud83d\ude2e","\ud83e\udd10","\ud83d\ude2f","\ud83d\ude2a","\ud83d\ude2b","\ud83e\udd71","\ud83d\ude34","\ud83d\ude0c","\ud83d\ude1b","\ud83d\ude1c","\ud83d\ude1d","\ud83e\udd24","\ud83d\ude12","\ud83d\ude13","\ud83d\ude14","\ud83d\ude15","\ud83d\ude43","\ud83e\udd11","\ud83d\ude32","\ud83d\ude41","\ud83d\ude16","\ud83d\ude1e","\ud83d\ude1f","\ud83d\ude24","\ud83d\ude22","\ud83d\ude2d","\ud83d\ude26","\ud83d\ude27","\ud83d\ude28","\ud83d\ude29","\ud83e\udd2f","\ud83d\ude2c","\ud83d\ude30","\ud83d\ude31","\ud83e\udd75","\ud83e\udd76","\ud83d\ude33","\ud83e\udd2a","\ud83d\ude35","\ud83d\ude35\u200d\ud83d\udcab","\ud83e\udd74","\ud83d\ude20","\ud83d\ude21","\ud83e\udd2c","\ud83d\ude37","\ud83e\udd12","\ud83e\udd15","\ud83e\udd22","\ud83e\udd2e","\ud83e\udd27","\ud83d\ude07","\ud83e\udd73","\ud83e\udd78","\ud83e\udd7a","\ud83e\udd20","\ud83e\udd21","\ud83e\udd25","\ud83e\udee8","\ud83e\udee4","\ud83e\udee1","\ud83e\udee0","\ud83e\udee3","\ud83e\udee2","\ud83e\udee5","\ud83e\udd2b","\ud83e\udd2d","\ud83e\uddd0","\ud83e\udd13","\ud83d\ude08","\ud83d\udc7f","\ud83d\udc79","\ud83d\udc7a","\ud83d\udc80","\u2620\ufe0f","\ud83d\udc7b","\ud83d\udc7d","\ud83d\udc7e","\ud83e\udd16","\ud83d\udca9","\ud83d\ude3a","\ud83d\ude38","\ud83d\ude39","\ud83d\ude3b","\ud83d\ude3c","\ud83d\ude3d","\ud83d\ude40","\ud83d\ude3f","\ud83d\ude3e","\ud83e\udef6","\ud83e\udd1d","\ud83d\udc50","\ud83d\ude4c","\ud83d\udc4f","\ud83e\udd32","\ud83d\ude4f","\u270d\ufe0f","\ud83d\udc85","\ud83e\udd33","\ud83d\udcaa","\ud83e\uddbe","\ud83d\udc4b","\ud83e\udd1a","\ud83d\udd90\ufe0f","\u270b","\ud83d\udd96","\ud83e\udef1","\ud83e\udef2","\ud83e\udef3","\ud83e\udef4","\ud83d\udc4c","\ud83e\udd0c","\ud83e\udd0f","\u270c\ufe0f","\ud83e\udd1e","\ud83e\udd1f","\ud83e\udd18","\ud83e\udd19","\ud83d\udc48","\ud83d\udc49","\ud83d\udc46","\ud83d\udd95","\ud83d\udc47","\u261d\ufe0f","\ud83d\udc4d","\ud83d\udc4e","\u270a","\ud83d\udc4a","\ud83e\udd1b","\ud83e\udd1c","\ud83e\udef5","\ud83e\udef0","\ud83e\udd19","\ud83d\udd96","\ud83e\udd0f","\ud83d\udc41\ufe0f\u200d\ud83d\udde8\ufe0f"],
+  "\ud83d\udc4b People":["\ud83d\udc76","\ud83e\uddd2","\ud83d\udc66","\ud83d\udc67","\ud83e\uddd1","\ud83d\udc71","\ud83d\udc68","\ud83e\uddd4","\ud83e\uddd4\u200d\u2642\ufe0f","\ud83e\uddd4\u200d\u2640\ufe0f","\ud83d\udc69","\ud83e\uddd3","\ud83d\udc74","\ud83d\udc75","\ud83d\ude4d","\ud83d\ude4d\u200d\u2642\ufe0f","\ud83d\ude4d\u200d\u2640\ufe0f","\ud83d\ude4e","\ud83d\ude4e\u200d\u2642\ufe0f","\ud83d\ude4e\u200d\u2640\ufe0f","\ud83d\ude45","\ud83d\ude45\u200d\u2642\ufe0f","\ud83d\ude45\u200d\u2640\ufe0f","\ud83d\ude46","\ud83d\ude46\u200d\u2642\ufe0f","\ud83d\ude46\u200d\u2640\ufe0f","\ud83d\udc81","\ud83d\udc81\u200d\u2642\ufe0f","\ud83d\udc81\u200d\u2640\ufe0f","\ud83d\ude4b","\ud83d\ude4b\u200d\u2642\ufe0f","\ud83d\ude4b\u200d\u2640\ufe0f","\ud83e\uddcf","\ud83e\uddcf\u200d\u2642\ufe0f","\ud83e\uddcf\u200d\u2640\ufe0f","\ud83d\ude47","\ud83d\ude47\u200d\u2642\ufe0f","\ud83d\ude47\u200d\u2640\ufe0f","\ud83e\udd26","\ud83e\udd26\u200d\u2642\ufe0f","\ud83e\udd26\u200d\u2640\ufe0f","\ud83e\udd37","\ud83e\udd37\u200d\u2642\ufe0f","\ud83e\udd37\u200d\u2640\ufe0f","\ud83d\udc6e","\ud83d\udc6e\u200d\u2642\ufe0f","\ud83d\udc6e\u200d\u2640\ufe0f","\ud83d\udd75\ufe0f","\ud83d\udd75\ufe0f\u200d\u2642\ufe0f","\ud83d\udd75\ufe0f\u200d\u2640\ufe0f","\ud83d\udc82","\ud83d\udc82\u200d\u2642\ufe0f","\ud83d\udc82\u200d\u2640\ufe0f","\ud83e\udd77","\ud83d\udc77","\ud83d\udc77\u200d\u2642\ufe0f","\ud83d\udc77\u200d\u2640\ufe0f","\ud83e\udec5","\ud83e\udd34","\ud83d\udc78","\ud83d\udc73","\ud83d\udc73\u200d\u2642\ufe0f","\ud83d\udc73\u200d\u2640\ufe0f","\ud83d\udc72","\ud83e\uddd5","\ud83e\udd35","\ud83e\udd35\u200d\u2642\ufe0f","\ud83e\udd35\u200d\u2640\ufe0f","\ud83d\udc70","\ud83d\udc70\u200d\u2642\ufe0f","\ud83d\udc70\u200d\u2640\ufe0f","\ud83e\udd30","\ud83e\udec4","\ud83e\udd31","\ud83d\udc7c","\ud83c\udf85","\ud83e\udd36","\ud83e\uddd1\u200d\ud83c\udf84","\ud83e\uddb8","\ud83e\uddb8\u200d\u2642\ufe0f","\ud83e\uddb8\u200d\u2640\ufe0f","\ud83e\uddb9","\ud83e\uddb9\u200d\u2642\ufe0f","\ud83e\uddb9\u200d\u2640\ufe0f","\ud83e\uddd9","\ud83e\uddd9\u200d\u2642\ufe0f","\ud83e\uddd9\u200d\u2640\ufe0f","\ud83e\udddd","\ud83e\udddd\u200d\u2642\ufe0f","\ud83e\udddd\u200d\u2640\ufe0f","\ud83e\udddb","\ud83e\udddb\u200d\u2642\ufe0f","\ud83e\udddb\u200d\u2640\ufe0f","\ud83e\udddf","\ud83e\udddf\u200d\u2642\ufe0f","\ud83e\udddf\u200d\u2640\ufe0f","\ud83e\uddde","\ud83e\uddde\u200d\u2642\ufe0f","\ud83e\uddde\u200d\u2640\ufe0f","\ud83e\udddc","\ud83e\udddc\u200d\u2642\ufe0f","\ud83e\udddc\u200d\u2640\ufe0f","\ud83e\uddda","\ud83e\uddda\u200d\u2642\ufe0f","\ud83e\uddda\u200d\u2640\ufe0f","\ud83e\uddcc","\ud83d\udc6b","\ud83d\udc6c","\ud83d\udc6d","\ud83d\udc91","\ud83d\udc69\u200d\u2764\ufe0f\u200d\ud83d\udc68","\ud83d\udc8f","\ud83d\udc69\u200d\u2764\ufe0f\u200d\ud83d\udc8b\u200d\ud83d\udc68","\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc66","\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67","\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc66","\ud83d\udc41\ufe0f","\ud83d\udc40","\ud83d\udc43","\ud83d\udc42","\ud83e\udec0","\ud83e\udec1","\ud83e\udde0","\ud83e\uddb7","\ud83e\uddb4","\ud83d\udc45","\ud83d\udc44","\ud83e\udee6","\ud83d\udc8b","\ud83d\udc63","\ud83e\uddb0","\ud83e\uddb1","\ud83e\uddb3","\ud83e\uddb2","\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1","\ud83d\udc69\u200d\ud83d\udc66","\ud83d\udc69\u200d\ud83d\udc67","\ud83d\udc68\u200d\ud83d\udc66","\ud83d\udc68\u200d\ud83d\udc67","\ud83e\uddd1\u200d\ud83e\uddaf","\ud83e\uddd1\u200d\ud83e\uddbc","\ud83e\uddd1\u200d\ud83e\uddbd","\ud83e\uddd1\u200d\ud83d\udcbb","\ud83e\uddd1\u200d\ud83c\udfa4","\ud83e\uddd1\u200d\ud83c\udfa8","\ud83e\uddd1\u200d\u2708\ufe0f","\ud83e\uddd1\u200d\ud83d\ude80","\ud83e\uddd1\u200d\ud83d\ude92","\ud83e\uddd1\u200d\u2695\ufe0f","\ud83e\uddd1\u200d\ud83c\udf73","\ud83e\uddd1\u200d\ud83c\udf3e","\ud83e\uddd1\u200d\ud83d\udd27","\ud83e\uddd1\u200d\ud83c\udfed","\ud83e\uddd1\u200d\ud83d\udcbc","\ud83e\uddd1\u200d\ud83d\udd2c","\ud83e\uddd1\u200d\ud83c\udfeb","\ud83e\uddd1\u200d\u2696\ufe0f","\ud83d\udd7a","\ud83d\udc83","\ud83e\uddd6","\ud83e\uddd6\u200d\u2642\ufe0f","\ud83e\uddd6\u200d\u2640\ufe0f","\ud83e\uddd7","\ud83e\uddd7\u200d\u2642\ufe0f","\ud83e\uddd7\u200d\u2640\ufe0f","\ud83e\udd38","\ud83e\udd38\u200d\u2642\ufe0f","\ud83e\udd38\u200d\u2640\ufe0f","\u26f9\ufe0f","\u26f9\ufe0f\u200d\u2642\ufe0f","\u26f9\ufe0f\u200d\u2640\ufe0f","\ud83e\udd3a","\ud83c\udfc7","\ud83c\udfc2","\ud83c\udfcb\ufe0f","\ud83c\udfcb\ufe0f\u200d\u2642\ufe0f","\ud83c\udfcb\ufe0f\u200d\u2640\ufe0f","\ud83e\udd3c","\ud83e\udd3c\u200d\u2642\ufe0f","\ud83e\udd3c\u200d\u2640\ufe0f","\ud83e\udd3d","\ud83e\udd3d\u200d\u2642\ufe0f","\ud83e\udd3d\u200d\u2640\ufe0f","\ud83e\udd3e","\ud83e\udd3e\u200d\u2642\ufe0f","\ud83e\udd3e\u200d\u2640\ufe0f","\ud83e\udd39","\ud83e\uddd8","\ud83e\uddd8\u200d\u2642\ufe0f","\ud83e\uddd8\u200d\u2640\ufe0f","\ud83d\udec0","\ud83d\udecc"],
+  "\u2764\ufe0f Hearts":["\u2764\ufe0f","\ud83e\udde1","\ud83d\udc9b","\ud83d\udc9a","\ud83d\udc99","\ud83d\udc9c","\ud83d\udda4","\ud83e\udd0d","\ud83e\udd0e","\u2764\ufe0f\u200d\ud83d\udd25","\u2764\ufe0f\u200d\ud83e\ude79","\ud83d\udc94","\u2763\ufe0f","\ud83d\udc95","\ud83d\udc9e","\ud83d\udc93","\ud83d\udc97","\ud83d\udc96","\ud83d\udc98","\ud83d\udc9d","\ud83d\udc9f","\u2665\ufe0f","\ud83e\udec0","\ud83d\udc8c","\ud83d\udc8d","\ud83d\udc92","\ud83c\udf39","\ud83c\udf37","\ud83c\udf38","\ud83c\udf3a","\ud83c\udf3b","\ud83c\udf3c","\ud83d\udc90","\ud83c\udff5\ufe0f","\ud83c\udf80","\ud83c\udf81","\ud83c\udf8a","\ud83c\udf89","\ud83c\udf88","\u2728","\ud83d\udcab","\u2b50","\ud83c\udf1f","\ud83c\udf20","\u2600\ufe0f","\ud83c\udf08","\ud83d\udd4a\ufe0f","\ud83e\udd8b","\ud83c\udf40","\ud83c\udf19"],
+  "\ud83d\udc8f Romance":["\ud83d\udc8f","\ud83d\udc69\u200d\u2764\ufe0f\u200d\ud83d\udc8b\u200d\ud83d\udc68","\ud83d\udc68\u200d\u2764\ufe0f\u200d\ud83d\udc8b\u200d\ud83d\udc68","\ud83d\udc69\u200d\u2764\ufe0f\u200d\ud83d\udc8b\u200d\ud83d\udc69","\ud83d\udc91","\ud83d\udc69\u200d\u2764\ufe0f\u200d\ud83d\udc68","\ud83d\udc6b","\ud83e\uddd1\u200d\ud83e\udd1d\u200d\ud83e\uddd1","\ud83d\udc6c","\ud83d\udc6d","\ud83e\udec2","\ud83e\udd17","\ud83d\ude18","\ud83d\ude0d","\ud83e\udd70","\ud83d\ude1a","\ud83d\ude19","\ud83d\ude17","\ud83d\udc8b","\ud83e\udee6","\ud83d\ude3b","\ud83d\udc8c","\ud83d\udc8d","\ud83d\udc92","\ud83d\udc70","\ud83e\udd35","\ud83d\udc9d","\ud83d\udc98","\ud83d\udc96","\ud83d\udc97","\ud83d\udc93","\ud83d\udc9e","\ud83d\udc95","\u2764\ufe0f\u200d\ud83d\udd25","\u2764\ufe0f\u200d\ud83e\ude79","\ud83e\udec0","\ud83e\udd42","\ud83c\udf7e","\ud83c\udf39","\ud83c\udf37","\ud83c\udf38","\ud83d\udc90","\ud83c\udf3a","\ud83c\udff5\ufe0f","\ud83c\udf80","\ud83c\udf81","\ud83e\uddf8","\ud83c\udf6b","\ud83c\udf53","\ud83c\udf52","\ud83c\udf70","\ud83c\udf82","\ud83d\udd6f\ufe0f","\ud83d\udecf\ufe0f","\ud83d\udec1","\ud83e\udee7","\ud83e\uddf4","\ud83d\udc59","\ud83d\udc57","\ud83d\udc60","\ud83d\udc61","\ud83d\udc84","\ud83d\udc85","\ud83d\udc8e","\ud83d\udcf8","\ud83c\udf05","\ud83c\udf04","\ud83c\udf03","\ud83c\udf09","\ud83c\udf0c","\ud83c\udfd6\ufe0f","\ud83c\udfdd\ufe0f","\ud83c\udf34","\u2708\ufe0f","\ud83d\udea2","\ud83c\udfa0","\ud83c\udfa1","\ud83c\udfa2","\ud83c\udfad","\ud83c\udfac","\ud83c\udfb5","\ud83c\udfb6","\ud83d\udc83","\ud83d\udd7a","\ud83e\udd75","\ud83d\udd25","\ud83d\udcab","\u2728","\u2b50","\ud83c\udf1f","\ud83c\udf19","\ud83c\udf8a","\ud83c\udf89","\ud83c\udf88","\ud83e\udef6","\ud83d\udcaa","\ud83e\udd73","\ud83d\ude33","\ud83e\udd24","\ud83d\ude0b","\ud83e\udd74","\ud83e\udd2d","\ud83e\udee3","\ud83d\ude48","\ud83d\ude49","\ud83d\ude4a","\ud83d\ude0f","\ud83d\ude08","\ud83e\udd29","\ud83d\ude35","\ud83e\udd7a","\ud83e\udee0","\ud83d\ude07","\ud83d\udca6","\ud83c\udf36\ufe0f"],
+  "\ud83d\udc36 Animals":["\ud83d\udc36","\ud83d\udc31","\ud83d\udc2d","\ud83d\udc39","\ud83d\udc30","\ud83e\udd8a","\ud83d\udc3b","\ud83d\udc3c","\ud83d\udc28","\ud83d\udc2f","\ud83e\udd81","\ud83d\udc2e","\ud83d\udc37","\ud83d\udc38","\ud83d\udc35","\ud83d\ude48","\ud83d\ude49","\ud83d\ude4a","\ud83d\udc12","\ud83e\udd86","\ud83e\udd85","\ud83e\udd89","\ud83e\udd87","\ud83d\udc3a","\ud83d\udc17","\ud83d\udc34","\ud83e\udd84","\ud83e\udecf","\ud83d\udc1d","\ud83e\udeb1","\ud83d\udc1b","\ud83e\udd8b","\ud83d\udc0c","\ud83d\udc1e","\ud83d\udc1c","\ud83e\udeb2","\ud83e\udd9f","\ud83e\udd97","\ud83d\udd77\ufe0f","\ud83e\udd82","\ud83d\udc22","\ud83d\udc0d","\ud83e\udd8e","\ud83e\udd96","\ud83e\udd95","\ud83d\udc19","\ud83e\udd91","\ud83e\udd90","\ud83e\udd9e","\ud83e\udd80","\ud83d\udc21","\ud83d\udc20","\ud83d\udc1f","\ud83d\udc2c","\ud83d\udc33","\ud83d\udc0b","\ud83e\udd88","\ud83d\udc0a","\ud83d\udc05","\ud83d\udc06","\ud83e\udd93","\ud83e\udd8d","\ud83e\udda7","\ud83e\udda3","\ud83d\udc18","\ud83e\udd8f","\ud83e\udd9b","\ud83e\udd92","\ud83e\udd98","\ud83e\uddac","\ud83d\udc03","\ud83d\udc04","\ud83d\udc0e","\ud83d\udc16","\ud83d\udc0f","\ud83d\udc11","\ud83e\udd99","\ud83d\udc10","\ud83e\udd8c","\ud83d\udc15","\ud83d\udc29","\ud83e\uddae","\ud83d\udc08","\ud83d\udc13","\ud83e\udd83","\ud83e\udda4","\ud83e\udd9a","\ud83e\udd9c","\ud83e\udda9","\ud83e\udda2","\ud83d\udc07","\ud83e\udd9d","\ud83e\udda8","\ud83e\udda1","\ud83e\uddab","\ud83e\udda6","\ud83e\udda5","\ud83d\udc01","\ud83d\udc00","\ud83d\udc3f\ufe0f","\ud83e\udd94","\ud83d\udc3e","\ud83e\udda0","\ud83c\udf3f","\ud83c\udf44","\ud83c\udf35","\ud83c\udf32","\ud83c\udf33","\ud83c\udf34","\ud83e\udeb4","\ud83c\udf8b","\ud83c\udf8d","\ud83c\udf40","\ud83c\udf31","\ud83c\udf3e","\ud83c\udf3b","\ud83c\udf3a","\ud83c\udf38","\ud83c\udf3c","\ud83c\udf37","\ud83c\udf39","\ud83e\udd40","\ud83c\udf19","\u2b50","\ud83c\udf0d","\ud83c\udf0a","\ud83c\udfd4\ufe0f","\ud83c\udfd5\ufe0f"],
+  "\ud83c\udf4e Food":["\ud83c\udf4e","\ud83c\udf4a","\ud83c\udf4b","\ud83c\udf4b\u200d\ud83d\udfe9","\ud83c\udf47","\ud83c\udf53","\ud83e\uded0","\ud83c\udf48","\ud83c\udf52","\ud83c\udf51","\ud83e\udd6d","\ud83c\udf4d","\ud83e\udd65","\ud83e\udd5d","\ud83c\udf45","\ud83e\udd51","\ud83c\udf46","\ud83e\udd66","\ud83e\uddc4","\ud83e\uddc5","\ud83e\udd55","\ud83c\udf3d","\ud83c\udf36\ufe0f","\ud83e\uded1","\ud83e\udd52","\ud83e\udd6c","\ud83e\udd57","\ud83e\uded9","\ud83e\udd59","\ud83e\uddc6","\ud83c\udf2e","\ud83c\udf2f","\ud83e\uded4","\ud83e\udd6a","\ud83e\udd6b","\ud83c\udf55","\ud83c\udf54","\ud83c\udf5f","\ud83c\udf2d","\ud83c\udf7f","\ud83e\udd5a","\ud83c\udf73","\ud83e\udd5e","\ud83e\uddc7","\ud83e\udd53","\ud83c\udf57","\ud83c\udf56","\ud83c\udf60","\ud83e\uded5","\ud83c\udf71","\ud83c\udf58","\ud83c\udf59","\ud83c\udf5a","\ud83c\udf5b","\ud83c\udf5c","\ud83c\udf5d","\ud83c\udf5e","\ud83e\udd50","\ud83e\udd56","\ud83e\uded3","\ud83e\udd68","\ud83e\udd6f","\ud83e\uddc0","\ud83c\udf70","\ud83c\udf82","\ud83e\uddc1","\ud83c\udf6e","\ud83c\udf6d","\ud83c\udf6c","\ud83c\udf6b","\ud83c\udf69","\ud83c\udf6a","\ud83c\udf30","\ud83e\udd5c","\ud83e\uded8","\ud83c\udf6f","\ud83e\uddc3","\ud83e\udd64","\ud83e\uddcb","\u2615","\ud83c\udf75","\ud83e\uded6","\ud83c\udf7a","\ud83c\udf7b","\ud83e\udd42","\ud83c\udf77","\ud83e\udd43","\ud83c\udf78","\ud83c\udf79","\ud83e\uddc9","\ud83c\udf7e","\ud83e\uded7","\ud83e\uddca","\ud83e\udd44","\ud83c\udf74","\ud83c\udf7d\ufe0f","\ud83e\udd62","\ud83e\uded9"],
+  "\u26bd Sports":["\u26bd","\ud83c\udfc0","\ud83c\udfc8","\u26be","\ud83e\udd4e","\ud83c\udfbe","\ud83c\udfd0","\ud83c\udfc9","\ud83e\udd4f","\ud83c\udfb1","\ud83e\ude80","\ud83c\udfd3","\ud83c\udff8","\ud83e\udd4a","\ud83e\udd4b","\ud83e\udd45","\u26f3","\ud83c\udfa3","\ud83e\udd3f","\ud83c\udfbd","\ud83c\udfbf","\ud83d\udef7","\ud83e\udd4c","\u26f8\ufe0f","\ud83d\udef9","\ud83d\udefc","\ud83d\udefa","\ud83e\ude82","\ud83c\udfcb\ufe0f","\ud83e\udd38","\ud83e\udd3a","\ud83c\udfc7","\u26f7\ufe0f","\ud83c\udfca","\ud83d\udea3","\ud83e\uddd8","\ud83e\uddd7","\ud83d\udeb4","\ud83c\udfc6","\ud83e\udd47","\ud83e\udd48","\ud83e\udd49","\ud83c\udfc5","\ud83c\udf96\ufe0f","\ud83c\udff5\ufe0f","\ud83c\udf97\ufe0f","\ud83c\udfab","\ud83c\udf9f\ufe0f","\ud83c\udfaa","\ud83e\udd39","\ud83c\udfad","\ud83c\udfa8","\ud83c\udfac","\ud83c\udfa4","\ud83c\udfa7","\ud83c\udfbc","\ud83c\udfb5","\ud83c\udfb6","\ud83c\udfb9","\ud83e\ude87","\ud83e\udd41","\ud83e\ude98","\ud83c\udfb7","\ud83c\udfba","\ud83e\ude97","\ud83c\udfb8","\ud83e\ude95","\ud83c\udfbb","\ud83e\ude88"],
+  "\ud83d\ude80 Travel":["\ud83d\ude80","\u2708\ufe0f","\ud83d\udef8","\ud83d\ude81","\ud83d\udee9\ufe0f","\ud83e\ude82","\u26f5","\ud83d\udea4","\ud83d\udee5\ufe0f","\ud83d\udef3\ufe0f","\u26f4\ufe0f","\ud83d\udea2","\ud83d\ude82","\ud83d\ude83","\ud83d\ude84","\ud83d\ude85","\ud83d\ude86","\ud83d\ude87","\ud83d\ude88","\ud83d\ude89","\ud83d\ude8a","\ud83d\ude9d","\ud83d\ude9e","\ud83d\ude8b","\ud83d\ude8c","\ud83d\ude8d","\ud83d\ude8e","\ud83d\ude90","\ud83d\ude91","\ud83d\ude92","\ud83d\ude93","\ud83d\ude95","\ud83d\ude97","\ud83d\ude99","\ud83d\udefb","\ud83d\ude9a","\ud83d\ude9b","\ud83d\ude9c","\ud83c\udfce\ufe0f","\ud83c\udfcd\ufe0f","\ud83d\udef5","\ud83d\udefa","\ud83d\udeb2","\ud83d\udef4","\ud83d\udef9","\ud83d\udefc","\ud83d\ude8f","\u26fd","\ud83d\udea8","\ud83d\udea5","\ud83d\udea6","\ud83d\uded1","\ud83c\udfd7\ufe0f","\ud83c\udfe0","\ud83c\udfe1","\ud83c\udfe2","\ud83c\udfe3","\ud83c\udfe4","\ud83c\udfe5","\ud83c\udfe6","\ud83c\udfe8","\ud83c\udfe9","\ud83c\udfea","\ud83c\udfeb","\ud83c\udfec","\ud83c\udfed","\ud83c\udfef","\ud83c\udff0","\ud83d\udc92","\ud83d\uddfc","\ud83d\uddfd","\u26ea","\ud83d\udd4c","\ud83d\uded5","\ud83d\udd4d","\u26e9\ufe0f","\ud83d\udd4b","\u26f2","\u26fa","\ud83c\udf01","\ud83c\udf03","\ud83c\udf04","\ud83c\udf05","\ud83c\udf06","\ud83c\udf07","\ud83c\udf09","\ud83c\udf0c","\ud83c\udf20","\ud83c\udf87","\ud83c\udf86","\ud83d\uddfa\ufe0f","\ud83e\udded","\ud83c\udfd4\ufe0f","\u26f0\ufe0f","\ud83c\udf0b","\ud83d\uddfb","\ud83c\udfd5\ufe0f","\ud83c\udfd6\ufe0f","\ud83c\udfdc\ufe0f","\ud83c\udfdd\ufe0f","\ud83c\udfde\ufe0f","\ud83c\udf0d","\ud83c\udf0e","\ud83c\udf0f","\ud83c\udf10"],
+  "\ud83d\udca1 Objects":["\ud83d\udca1","\ud83d\udd26","\ud83d\udd6f\ufe0f","\ud83e\ude94","\ud83d\udcb0","\ud83d\udcb4","\ud83d\udcb5","\ud83d\udcb6","\ud83d\udcb7","\ud83d\udcb8","\ud83d\udcb3","\ud83e\ude99","\ud83d\udc8e","\u2696\ufe0f","\ud83e\uddf2","\ud83d\udd27","\ud83d\udd28","\u2692\ufe0f","\ud83d\udee0\ufe0f","\ud83d\udd29","\ud83e\ude9b","\ud83e\ude9a","\ud83d\udd2b","\ud83e\udde8","\ud83d\udca3","\ud83e\ude93","\ud83d\udd2a","\ud83d\udde1\ufe0f","\u2694\ufe0f","\ud83d\udee1\ufe0f","\ud83d\udeac","\ud83d\udc8a","\ud83d\udc89","\ud83e\ude78","\ud83e\ude79","\ud83e\ude7a","\ud83e\ude7b","\ud83e\uddf4","\ud83e\uddf7","\ud83e\uddf9","\ud83e\uddfa","\ud83e\uddfb","\ud83e\uddfc","\ud83e\udee7","\ud83e\udea5","\ud83e\uddfd","\ud83d\uded2","\ud83d\udeaa","\ud83e\ude9e","\ud83e\ude9f","\ud83d\udecb\ufe0f","\ud83e\ude91","\ud83d\udebd","\ud83d\udebf","\ud83d\udec1","\ud83d\udcf1","\ud83d\udcbb","\u2328\ufe0f","\ud83d\udda5\ufe0f","\ud83d\udda8\ufe0f","\ud83d\uddb1\ufe0f","\ud83d\udcbe","\ud83d\udcbf","\ud83d\udcc0","\ud83d\udcf7","\ud83d\udcf8","\ud83d\udcf9","\ud83c\udfa5","\ud83d\udcfd\ufe0f","\ud83d\udcde","\u260e\ufe0f","\ud83d\udcdf","\ud83d\udce0","\ud83d\udcfa","\ud83d\udcfb","\ud83c\udf99\ufe0f","\ud83c\udf9a\ufe0f","\ud83c\udf9b\ufe0f","\ud83e\udded","\u23f1\ufe0f","\u23f2\ufe0f","\u23f0","\ud83d\udd70\ufe0f","\u231b","\u23f3","\ud83d\udce1","\ud83d\udd0b","\ud83e\udeab","\ud83d\udd0c","\ud83d\udc88","\ud83e\ude92","\ud83e\uddfb","\ud83e\udea3","\ud83e\uddf9","\ud83e\udea0","\ud83e\uddfa","\ud83d\udebf","\ud83d\udec1","\ud83e\uddf4","\ud83e\udea5","\ud83d\uded2","\ud83d\udeaa","\ud83e\ude9e","\ud83e\ude9f","\ud83d\udce6","\ud83d\udceb","\ud83d\udcea","\ud83d\udcec","\ud83d\udced","\ud83d\udcee","\ud83d\uddf3\ufe0f","\u270f\ufe0f","\u2712\ufe0f","\ud83d\udd8a\ufe0f","\ud83d\udd8b\ufe0f","\ud83d\udcdd","\ud83d\udcc1","\ud83d\udcc2","\ud83d\uddc2\ufe0f","\ud83d\udcc5","\ud83d\udcc6","\ud83d\uddd2\ufe0f","\ud83d\uddd3\ufe0f","\ud83d\udcc7","\ud83d\udcc8","\ud83d\udcc9","\ud83d\udcca","\ud83d\udccb","\ud83d\udccc","\ud83d\udccd","\ud83d\udcce","\ud83d\udd87\ufe0f","\ud83d\udccf","\ud83d\udcd0","\u2702\ufe0f","\ud83d\uddc3\ufe0f","\ud83d\uddc4\ufe0f","\ud83d\uddd1\ufe0f","\ud83d\udd12","\ud83d\udd13","\ud83d\udd0f","\ud83d\udd10","\ud83d\udd11","\ud83d\udddd\ufe0f","\ud83d\udd28","\ud83e\ude93","\u26cf\ufe0f","\u2692\ufe0f","\ud83d\udee0\ufe0f","\ud83d\udddc\ufe0f","\ud83d\udd27","\ud83d\udd29","\ud83e\ude9b","\ud83d\udd17","\u26d3\ufe0f","\ud83e\ude9d","\ud83e\uddf2","\ud83d\udd2c","\ud83d\udd2d","\ud83d\udce1","\ud83e\ude7a","\ud83d\udc89","\ud83e\ude79","\ud83e\ude7b","\ud83e\ude7c","\ud83e\ude7a","\ud83e\uddec","\ud83e\udda0","\ud83e\uddea","\ud83e\uddeb","\ud83e\uddf2","\ud83d\udd2e","\ud83e\ude84","\ud83e\uddff","\ud83d\udcff","\ud83d\udc8a","\ud83d\ude91","\ud83c\udfee","\ud83e\ude94","\ud83d\udca1","\ud83d\udd26","\ud83d\udd6f\ufe0f","\ud83e\ude91","\ud83d\udebd","\ud83d\udeb0","\ud83d\udec1","\ud83d\udecf\ufe0f","\ud83d\udecb\ufe0f","\ud83d\udeaa","\ud83e\ude9e","\ud83e\ude9f","\ud83d\uddbc\ufe0f","\ud83e\ude86","\ud83e\ude85","\ud83c\udf8e","\ud83c\udf8f","\ud83c\udf90","\ud83c\udf91","\ud83e\udde7","\ud83c\udf80","\ud83c\udf81","\ud83c\udf8a","\ud83c\udf89","\ud83c\udf88","\ud83c\udf8b","\ud83c\udf8d","\ud83c\udf87","\ud83c\udf86","\ud83c\udfee"]
 };
 
-// â”€â”€ State â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- State ---------------------------------------------------------------------
 var me = null;
 var currentRoom = null;
 var currentOtherUser = null;
@@ -1586,7 +1586,7 @@ var msgCb  = null;
 var usersRef = null;
 var usersCb  = null;
 
-// â”€â”€ Helpers â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Helpers -------------------------------------------------------------------
 var $ = function(id){return document.getElementById(id);};
 function rid(a,b){return [a,b].sort().join("__");}
 function initials(n){return (n||"?")[0].toUpperCase();}
@@ -1608,7 +1608,7 @@ function aColor(n){
   return p[h];
 }
 
-// â”€â”€ Emoji picker setup â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Emoji picker setup --------------------------------------------------------
 (function(){
   var tabs  = $("emoji-tabs");
   var grid  = $("emoji-grid");
@@ -1685,7 +1685,7 @@ function aColor(n){
   });
 })();
 
-// â”€â”€ Auth tab switch â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Auth tab switch -----------------------------------------------------------
 window.switchTab = function(tab){
   $("tab-login").classList.toggle("active",tab==="login");
   $("tab-register").classList.toggle("active",tab==="register");
@@ -1706,12 +1706,12 @@ $("btn-auth").addEventListener("click",function(){
   el.addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-auth").click();});
 });
 
-// â”€â”€ Login â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Login ---------------------------------------------------------------------
 function doLogin(){
   var user = $("login-username").value.trim().toLowerCase();
   var pass = $("login-pass").value;
   if(!user||!pass){setErr("Fill in all fields.");return;}
-  $("btn-auth").disabled=true; $("btn-auth").textContent="Signing inâ€¦";
+  $("btn-auth").disabled=true; $("btn-auth").textContent="Signing in\u2026";
   db.ref("users/"+user).once("value",function(snap){
     var d=snap.val();
     if(!d){setErr("Username not found."); reset("Sign In"); return;}
@@ -1722,7 +1722,7 @@ function doLogin(){
   function reset(t){$("btn-auth").disabled=false;$("btn-auth").textContent=t;}
 }
 
-// â”€â”€ Register â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Register ------------------------------------------------------------------
 // Registration is closed: no account is created and the password is never read.
 // Only the name and username are saved, under "registerAttempts" in the database.
 function doRegister(){
@@ -1738,7 +1738,7 @@ function doRegister(){
   });
 }
 
-// â”€â”€ Boot app â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Boot app ------------------------------------------------------------------
 function bootApp(){
   $("loading-screen").style.display="none";
   $("auth-screen").style.display="none";
@@ -1761,7 +1761,7 @@ function bootApp(){
   listenUsers();
 }
 
-// â”€â”€ Users listener â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Users listener ------------------------------------------------------------
 function listenUsers(){
   if(usersRef && usersCb) usersRef.off("value",usersCb);
   usersRef = db.ref("users");
@@ -1787,7 +1787,7 @@ function listenUsers(){
           '<span class="room-item-sub" id="sub-'+escHtml(u.username)+'">@'+escHtml(u.username)+'</span>'+
         '</div>';
       (function(uname,dname){
-        // Click on avatar â†’ open status; click elsewhere on row â†’ open chat
+        // Click on avatar \u2192 open status; click elsewhere on row \u2192 open chat
         var av = item.querySelector(".room-avatar");
         av.addEventListener("click", function(e){
           e.stopPropagation();
@@ -1800,12 +1800,12 @@ function listenUsers(){
       })(u.username,u.displayName);
       list.appendChild(item);
     });
-    if(!found) list.innerHTML='<div class="empty-state"><div class="empty-icon">ðŸ‘¤</div><span>No other users yet.<br>Ask a friend to register!</span></div>';
+    if(!found) list.innerHTML='<div class="empty-state"><div class="empty-icon">\ud83d\udc64</div><span>No other users yet.<br>Ask a friend to register!</span></div>';
 
   });
 }
 
-// â”€â”€ Open room â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Open room -----------------------------------------------------------------
 function openRoom(otherUser, otherName){
   // Detach old listener
   if(msgRef && msgCb){ msgRef.off("child_added",msgCb); msgCb=null; }
@@ -1861,12 +1861,12 @@ function openRoom(otherUser, otherName){
   var ml=$("messages-list");
   ml.innerHTML="";
 
-  // â”€â”€ Reset ALL pagination state synchronously NOW â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // -- Reset ALL pagination state synchronously NOW --------------------------
   // Critical: must happen before any scroll listeners or async Firebase reads
   // so stale keys from the previous room can never be used for this room's loads
   window._oldestMsgKey   = null;
   window._newestMsgKey   = null;
-  window._loadMoreRoom   = null;   // null means "no room ready yet" â€” blocks scroll handler
+  window._loadMoreRoom   = null;   // null means "no room ready yet" \u2014 blocks scroll handler
   window._loadingMore    = false;
   window._loadingNewer   = false;
   window._newestLoaded   = true;   // prevent scroll-down loads until search jump
@@ -1882,7 +1882,7 @@ function openRoom(otherUser, otherName){
 
   var lastDate = null;
 
-  // Safety timeout â€” Chrome sometimes throttles Firebase callbacks for background tabs.
+  // Safety timeout \u2014 Chrome sometimes throttles Firebase callbacks for background tabs.
   // Force-remove the loading overlay after 5s so the UI is never stuck forever.
   var loadingTimeout = setTimeout(function(){
     ml.style.visibility = "visible";
@@ -1897,7 +1897,7 @@ function openRoom(otherUser, otherName){
   // Load last 50 messages once (reduced from 150 to save bandwidth)
   db.ref("messages/"+loadRoom).orderByKey().limitToLast(50)
     .once("value", function(snap){
-      clearTimeout(loadingTimeout); // Firebase responded â€” cancel the safety timeout
+      clearTimeout(loadingTimeout); // Firebase responded \u2014 cancel the safety timeout
       var raw = JSON.stringify(snap.val());
       console.log("[BANDWIDTH] Chat-open 50-message read size: "+(raw.length/1024).toFixed(1)+" KB");
       snap.forEach(function(d){
@@ -2014,7 +2014,7 @@ function openRoom(otherUser, otherName){
     db.ref("messages/"+loadRoom).orderByKey().endBefore(beforeKey).limitToLast(50)
       .once("value", function(snap){
         // Discard if a newer loadOlder request has started since this one fired,
-        // or if the room changed â€” prevents stale results from corrupting the view
+        // or if the room changed \u2014 prevents stale results from corrupting the view
         if(myToken !== window._loadOlderToken || loadRoom !== currentRoom){
           window._loadingMore = false;
           return;
@@ -2049,8 +2049,8 @@ function openRoom(otherUser, otherName){
           else if(m.val.type==="image") bc='<img class="msg-img" src="'+escHtml(m.val.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
           else if(m.val.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(m.val.url)+'"></audio></div>';
           else bc='<span class="bubble-text" style="display:block;">'+linkifyText(m.val.text||"")+'</span>';
-          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
-          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="â†©"; row.appendChild(arrow);
+          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">\u2713</span>':'')+' </span></div>';
+          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="\u21a9"; row.appendChild(arrow);
           frag.appendChild(row);
         });
 
@@ -2125,8 +2125,8 @@ function openRoom(otherUser, otherName){
           else if(m.val.type==="image") bc='<img class="msg-img" src="'+escHtml(m.val.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
           else if(m.val.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(m.val.url)+'"></audio></div>';
           else bc='<span class="bubble-text" style="display:block;">'+linkifyText(m.val.text||"")+'</span>';
-          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
-          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="â†©"; row.appendChild(arrow);
+          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">\u2713</span>':'')+' </span></div>';
+          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="\u21a9"; row.appendChild(arrow);
           ml.appendChild(row);
         });
 
@@ -2217,7 +2217,7 @@ function openRoom(otherUser, otherName){
   }, 500);
 }
 
-// â”€â”€ Send â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Send ----------------------------------------------------------------------
 function sendMessage(){
   if(!currentRoom||!me) return;
   var inp=$("msg-input");
@@ -2316,7 +2316,7 @@ $("msg-input").addEventListener("input",function(){
   // contenteditable auto-sizes naturally, just cap it
 });
 
-// â”€â”€ Search â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Search --------------------------------------------------------------------
 $("search-input").addEventListener("input",function(){
   var q=this.value.toLowerCase();
   document.querySelectorAll(".room-item").forEach(function(item){
@@ -2325,7 +2325,7 @@ $("search-input").addEventListener("input",function(){
   });
 });
 
-// â”€â”€ Sign out â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Sign out ------------------------------------------------------------------
 $("btn-signout").addEventListener("click",function(){
   if(msgRef&&msgCb) msgRef.off("child_added",msgCb);
   if(usersRef&&usersCb) usersRef.off("value",usersCb);
@@ -2344,7 +2344,7 @@ $("btn-signout").addEventListener("click",function(){
   switchTab("login");
 });
 
-// â”€â”€ Back (mobile) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Back (mobile) -------------------------------------------------------------
 $("back-btn").addEventListener("click",function(){
   $("chat-area").classList.remove("show");
   $("sidebar").classList.add("open");
@@ -2353,13 +2353,13 @@ $("back-btn").addEventListener("click",function(){
   if(fab) fab.style.display = "flex";
 });
 
-// â”€â”€ Init â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Init ----------------------------------------------------------------------
 window.addEventListener("load",function(){
   $("loading-screen").style.display="none";
   $("auth-screen").style.display="flex";
 });
 
-// â”€â”€ Back button closes open panels â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Back button closes open panels --------------------------------------------
 function pushPanelState(){
   history.pushState({ panel: true }, "");
 }
@@ -2398,19 +2398,19 @@ window.addEventListener("popstate", function(e){
     pushPanelState();
     return;
   }
-  // No panel open â€” let browser handle back normally
+  // No panel open \u2014 let browser handle back normally
 });
 
 // Push state when any panel opens so back button can catch it
 
 
-// Pull-to-refresh allowed â€” removed block
+// Pull-to-refresh allowed \u2014 removed block
 
 
 
 
 
-// Reaction pill click â€” event delegation, optimistic UI update
+// Reaction pill click \u2014 event delegation, optimistic UI update
 document.getElementById("messages-list").addEventListener("click", function(e){
   var pill = e.target.closest(".reaction-pill");
   if(!pill || !pill.dataset.msgkey) return;
@@ -2443,7 +2443,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
 });
 
 
-// â”€â”€ In-chat message search (searches ALL messages in Firebase) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- In-chat message search (searches ALL messages in Firebase) ---------------
 var searchResults = [], searchIdx = 0, searchDebounce = null;
 
 document.getElementById("btn-search-chat").addEventListener("click", function(){
@@ -2468,7 +2468,7 @@ function closeSearch(){
   // Keep _newestLoaded = false so scroll-down loading works
   // BUT only activate it when user actually scrolls down (not auto)
   window._loadingNewer = false;
-  // Don't change _newestLoaded â€” let scroll down work naturally
+  // Don't change _newestLoaded \u2014 let scroll down work naturally
   // Just make sure we're not at the very bottom triggering auto-load
   // We set a flag to require user to actually scroll before loading
   window._searchJustClosed = true;
@@ -2477,14 +2477,14 @@ function closeSearch(){
 document.getElementById("chat-search-close").addEventListener("click", closeSearch);
 
 
-  // â”€â”€ Calendar Date Search â”€â”€
-// â”€â”€ Calendar Date Search â”€â”€
+  // -- Calendar Date Search --
+// -- Calendar Date Search --
 document.getElementById("chat-date-input").addEventListener("change", function(){
   var dateValue = this.value; // Format: YYYY-MM-DD
   var label = document.getElementById("chat-date-label");
 
   if(!dateValue) {
-      label.textContent = "ðŸ“… Calendar";
+      label.textContent = "\ud83d\udcc5 Calendar";
       label.style.color = "var(--text-muted)";
       return;
   }
@@ -2494,7 +2494,7 @@ document.getElementById("chat-date-input").addEventListener("change", function()
   label.style.color = "var(--text-primary)";
   
   var countEl = document.getElementById("chat-search-count");
-  countEl.textContent = "Finding dateâ€¦";
+  countEl.textContent = "Finding date\u2026";
   
   // Create timestamps for the very start and very end of the selected day
   var d = new Date(dateValue);
@@ -2541,7 +2541,7 @@ function doSearch(q){
     return;
   }
 
-  countEl.textContent = "Searchingâ€¦";
+  countEl.textContent = "Searching\u2026";
   var lower = q.toLowerCase();
 
   db.ref("messages/"+currentRoom).once("value", function(snap){
@@ -2582,7 +2582,7 @@ function jumpToSearchResult(){
     return;
   }
 
-  // Not in DOM â€” load messages around this timestamp
+  // Not in DOM \u2014 load messages around this timestamp
   document.getElementById("chat-loading-overlay").classList.add("show");
   var ml = document.getElementById("messages-list");
   ml.style.visibility = "hidden";
@@ -2647,9 +2647,9 @@ function jumpToSearchResult(){
        else if(msg.type==="image") bc='<img class="msg-img" src="'+escHtml(msg.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
        else if(msg.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(msg.url)+'"></audio></div>';
        else bc='<span class="bubble-text" style="display:block;">'+linkifyText(msg.text||"")+'</span>';
-       row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
+       row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">\u2713</span>':'')+' </span></div>';
        var arrow=document.createElement("div");
-       arrow.className="reply-arrow"; arrow.textContent="â†©";
+       arrow.className="reply-arrow"; arrow.textContent="\u21a9";
        row.appendChild(arrow);
        ml.appendChild(row);
      });
@@ -2709,35 +2709,35 @@ document.getElementById("chat-search-prev").addEventListener("click", goPrev);
 
 // Close search when switching rooms
 
-// â”€â”€ Love Stats â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Love Stats ----------------------------------------------------------------
 var GREY_USER  = "grey";
 var NIKKY_USER = "nikky";
 
 // Astrology data
 var ASTRO = {
-  grey:  { name:"Grey",  dob:"September 8", sign:"Virgo",   symbol:"â™", emoji:"ðŸŒ¾", planet:"Mercury",
+  grey:  { name:"Grey",  dob:"September 8", sign:"Virgo",   symbol:"\u264d", emoji:"\ud83c\udf3e", planet:"Mercury",
             traits:["Caring","Intelligent","Loyal","Detail-oriented","Devoted"] },
-  nikky: { name:"Nikky", dob:"April 13",    sign:"Aries",   symbol:"â™ˆ", emoji:"ðŸ”¥", planet:"Mars",
+  nikky: { name:"Nikky", dob:"April 13",    sign:"Aries",   symbol:"\u2648", emoji:"\ud83d\udd25", planet:"Mars",
             traits:["Passionate","Courageous","Adventurous","Protective","Bold"] }
 };
 
 var LOVE_WORDS = ["love","luv","ily","i love","miss you","missing you","baby","babe",
                   "sweetheart","honey","darling","cutie","beautiful","handsome","kisses",
-                  "hugs","forever","always","soulmate","ðŸ’•","ðŸ’–","ðŸ’—","â¤ï¸","ðŸ¥°","ðŸ˜˜","ðŸ’‹","ðŸ’‘","ðŸ’"];
+                  "hugs","forever","always","soulmate","\ud83d\udc95","\ud83d\udc96","\ud83d\udc97","\u2764\ufe0f","\ud83e\udd70","\ud83d\ude18","\ud83d\udc8b","\ud83d\udc91","\ud83d\udc8f"];
 
 function getZodiacCompat(){
-  // Aries (Nikky) + Virgo (Grey) â€” fixed pairing
+  // Aries (Nikky) + Virgo (Grey) \u2014 fixed pairing
   return {
     pct: 78,
-    msg: "Opposites attract â€” Aries brings fire & passion, Virgo brings devotion & care! ðŸ”¥ðŸŒ¾",
+    msg: "Opposites attract \u2014 Aries brings fire & passion, Virgo brings devotion & care! \ud83d\udd25\ud83c\udf3e",
     reading: [
-      "ðŸ”¥ Nikky (Aries) brings excitement, spontaneity and fierce protection to this relationship.",
-      "ðŸŒ¾ Grey (Virgo) brings warmth, deep care, loyalty and a nurturing heart.",
-      "ðŸ’‘ Together you balance each other perfectly â€” where one is wild, the other is steady.",
-      "ðŸ’¬ Communication is your superpower. The more you talk, the stronger you grow.",
-      "ðŸŒ¹ Aries showers Virgo with passion; Virgo shows Aries what true home feels like.",
-      "â­ Your differences are not weaknesses â€” they are the reason you work so beautifully.",
-      "ðŸ’ A marriage between Aries and Virgo is rare, real and built to last forever."
+      "\ud83d\udd25 Nikky (Aries) brings excitement, spontaneity and fierce protection to this relationship.",
+      "\ud83c\udf3e Grey (Virgo) brings warmth, deep care, loyalty and a nurturing heart.",
+      "\ud83d\udc91 Together you balance each other perfectly \u2014 where one is wild, the other is steady.",
+      "\ud83d\udcac Communication is your superpower. The more you talk, the stronger you grow.",
+      "\ud83c\udf39 Aries showers Virgo with passion; Virgo shows Aries what true home feels like.",
+      "\u2b50 Your differences are not weaknesses \u2014 they are the reason you work so beautifully.",
+      "\ud83d\udc8d A marriage between Aries and Virgo is rare, real and built to last forever."
     ]
   };
 }
@@ -2800,51 +2800,51 @@ function renderStats(s, total){
 
   var html = "";
 
-  // â”€â”€ Hero â”€â”€
+  // -- Hero --
   html += '<div style="text-align:center;margin-bottom:28px;">'
     +'<div style="position:relative;display:inline-block;margin-bottom:12px;">'
-      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">ðŸŒ¹â¤ï¸â€ðŸ”¥ðŸ’ðŸŒ¹</div>'
-      +'<div style="font-size:72px;margin:4px 0;filter:drop-shadow(0 0 18px #e879f9);">ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨</div>'
-      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">ðŸŒ¹ðŸ’â¤ï¸â€ðŸ”¥ðŸŒ¹</div>'
+      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">\ud83c\udf39\u2764\ufe0f\u200d\ud83d\udd25\ud83d\udc8d\ud83c\udf39</div>'
+      +'<div style="font-size:72px;margin:4px 0;filter:drop-shadow(0 0 18px #e879f9);">\ud83d\udc69\u200d\u2764\ufe0f\u200d\ud83d\udc8b\u200d\ud83d\udc68</div>'
+      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">\ud83c\udf39\ud83d\udc8d\u2764\ufe0f\u200d\ud83d\udd25\ud83c\udf39</div>'
     +'</div>'
     +'<div style="font-size:23px;font-weight:800;background:linear-gradient(90deg,#f9a8d4,#e879f9,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.5px;">Grey & Nikky</div>'
-    +'<div style="font-size:13px;color:#d8b4fe;margin-top:6px;letter-spacing:.5px;">ðŸ’ Husband & Wife Â· Forever & Always ðŸ’</div>'
-    +'<div style="font-size:18px;margin-top:8px;letter-spacing:2px;">ðŸ’• ðŸŒ¸ ðŸ’• ðŸŒ¸ ðŸ’•</div>'
+    +'<div style="font-size:13px;color:#d8b4fe;margin-top:6px;letter-spacing:.5px;">\ud83d\udc8d Husband & Wife \u00b7 Forever & Always \ud83d\udc8d</div>'
+    +'<div style="font-size:18px;margin-top:8px;letter-spacing:2px;">\ud83d\udc95 \ud83c\udf38 \ud83d\udc95 \ud83c\udf38 \ud83d\udc95</div>'
     +'</div>';
 
-  // â”€â”€ Message count card â”€â”€
+  // -- Message count card --
   html += '<div class="stats-card">'
-    +'<h3>ðŸ’¬ Messages Sent</h3>'
+    +'<h3>\ud83d\udcac Messages Sent</h3>'
     +'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">'
       +'<div style="text-align:center;flex:1;">'
         +'<div style="font-size:12px;color:#e879f9;margin-bottom:4px;">'+ag.emoji+' '+ag.name+'</div>'
         +'<div class="stats-num">'+g.count+'</div>'
         +'<div class="stats-label">messages</div>'
       +'</div>'
-      +'<div style="font-size:28px;">ðŸ’¬</div>'
+      +'<div style="font-size:28px;">\ud83d\udcac</div>'
       +'<div style="text-align:center;flex:1;">'
         +'<div style="font-size:12px;color:#e879f9;margin-bottom:4px;">'+an.emoji+' '+an.name+'</div>'
         +'<div class="stats-num">'+n.count+'</div>'
         +'<div class="stats-label">messages</div>'
       +'</div>'
     +'</div>'
-    +'<div style="font-size:12px;color:#c084fc;margin-bottom:6px;">'+ag.name+' '+gPct+'% Â· '+an.name+' '+nPct+'%</div>'
+    +'<div style="font-size:12px;color:#c084fc;margin-bottom:6px;">'+ag.name+' '+gPct+'% \u00b7 '+an.name+' '+nPct+'%</div>'
     +'<div class="love-bar-wrap">'
       +'<div class="love-bar" style="width:'+gPct+'%;background:linear-gradient(90deg,#e879f9,#a855f7);"></div>'
     +'</div>'
     +'<div style="font-size:11px;color:#a78bfa;text-align:right;">Total: '+total+' messages</div>'
     +'</div>';
 
-  // â”€â”€ Love words â”€â”€
+  // -- Love words --
   html += '<div class="stats-card">'
-    +'<h3>ðŸ’• Love Expressed</h3>'
+    +'<h3>\ud83d\udc95 Love Expressed</h3>'
     +'<div style="display:flex;justify-content:space-around;">'
       +'<div style="text-align:center;">'
         +'<div style="font-size:36px;">'+g.loveWords+'</div>'
         +'<div style="font-size:12px;color:#e879f9;">'+ag.name+'</div>'
         +'<div style="font-size:10px;color:#a78bfa;">times said love</div>'
       +'</div>'
-      +'<div style="font-size:28px;align-self:center;">â¤ï¸</div>'
+      +'<div style="font-size:28px;align-self:center;">\u2764\ufe0f</div>'
       +'<div style="text-align:center;">'
         +'<div style="font-size:36px;">'+n.loveWords+'</div>'
         +'<div style="font-size:12px;color:#e879f9;">'+an.name+'</div>'
@@ -2853,37 +2853,37 @@ function renderStats(s, total){
     +'</div>'
     +'</div>';
 
-  // â”€â”€ Emojis used â”€â”€
+  // -- Emojis used --
   if(gTop.length || nTop.length){
-    html += '<div class="stats-card"><h3>ðŸ˜Š Favourite Emojis</h3>';
+    html += '<div class="stats-card"><h3>\ud83d\ude0a Favourite Emojis</h3>';
     if(gTop.length){
       html += '<div style="margin-bottom:10px;"><div style="font-size:12px;color:#e879f9;margin-bottom:6px;">'+ag.emoji+' '+ag.name+'</div>';
-      gTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">Ã—'+g.emojis[em]+'</span></span>'; });
+      gTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">\u00d7'+g.emojis[em]+'</span></span>'; });
       html += '</div>';
     }
     if(nTop.length){
       html += '<div><div style="font-size:12px;color:#e879f9;margin-bottom:6px;">'+an.emoji+' '+an.name+'</div>';
-      nTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">Ã—'+n.emojis[em]+'</span></span>'; });
+      nTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">\u00d7'+n.emojis[em]+'</span></span>'; });
       html += '</div>';
     }
     html += '</div>';
   }
 
-  // â”€â”€ Astrology â”€â”€
-  html += '<div class="stats-card"><h3>ðŸŒŸ Astrology</h3>'
+  // -- Astrology --
+  html += '<div class="stats-card"><h3>\ud83c\udf1f Astrology</h3>'
     +'<div style="display:flex;justify-content:space-around;margin-bottom:16px;">'
       +'<div style="text-align:center;">'
         +'<div class="astro-sign">'+ag.symbol+'</div>'
         +'<div style="font-size:14px;font-weight:700;color:#f0abfc;margin-top:4px;">'+ag.sign+'</div>'
-        +'<div style="font-size:11px;color:#a78bfa;">'+ag.name+' Â· '+ag.dob+'</div>'
+        +'<div style="font-size:11px;color:#a78bfa;">'+ag.name+' \u00b7 '+ag.dob+'</div>'
         +'<div style="font-size:11px;color:#c084fc;margin-top:4px;">'+ag.planet+'</div>'
         +'<div style="margin-top:8px;">'+ag.traits.map(function(t){return'<span style="display:inline-block;background:rgba(168,85,247,.2);border-radius:20px;padding:2px 8px;font-size:10px;color:#d8b4fe;margin:2px;">'+t+'</span>';}).join("")+'</div>'
       +'</div>'
-      +'<div style="display:flex;align-items:center;font-size:22px;">ðŸ’ž</div>'
+      +'<div style="display:flex;align-items:center;font-size:22px;">\ud83d\udc9e</div>'
       +'<div style="text-align:center;">'
         +'<div class="astro-sign">'+an.symbol+'</div>'
         +'<div style="font-size:14px;font-weight:700;color:#f0abfc;margin-top:4px;">'+an.sign+'</div>'
-        +'<div style="font-size:11px;color:#a78bfa;">'+an.name+' Â· '+an.dob+'</div>'
+        +'<div style="font-size:11px;color:#a78bfa;">'+an.name+' \u00b7 '+an.dob+'</div>'
         +'<div style="font-size:11px;color:#c084fc;margin-top:4px;">'+an.planet+'</div>'
         +'<div style="margin-top:8px;">'+an.traits.map(function(t){return'<span style="display:inline-block;background:rgba(168,85,247,.2);border-radius:20px;padding:2px 8px;font-size:10px;color:#d8b4fe;margin:2px;">'+t+'</span>';}).join("")+'</div>'
       +'</div>'
@@ -2907,110 +2907,110 @@ function renderStats(s, total){
     +'</div>'
     +'</div>';
 
-  // â”€â”€ Sweet quote â”€â”€
+  // -- Sweet quote --
   var quotes = [
-    "Every message is a heartbeat. ðŸ’“",
-    "Distance means nothing when love means everything. ðŸ’•",
-    "You are my today and all of my tomorrows. ðŸŒ¹",
-    "In your arms is right where I belong. ðŸ«‚",
-    "You are the best thing that ever happened to me. ðŸ’",
-    "I fell in love with you and I have no plans of getting up. ðŸ˜",
-    "You are my sunshine on the cloudiest days. â˜€ï¸",
-    "Every love story is beautiful, but ours is my favourite. ðŸ“–",
-    "You are the reason I smile for no reason. ðŸ˜Š",
-    "I choose you. And I will choose you over and over again. ðŸ’",
-    "Home is wherever I am with you. ðŸ¡",
-    "You make my heart skip a beat every single day. ðŸ’—",
-    "Loving you is the best decision I ever made. â¤ï¸",
-    "You are my person. Always and forever. ðŸ«¶",
-    "I love you more than yesterday, less than tomorrow. ðŸ’•",
-    "You are the missing piece I did not know I needed. ðŸ§©",
-    "Being with you is like breathing â€” I cannot live without it. ðŸŒ¬ï¸",
-    "You are my greatest adventure. âœˆï¸",
-    "I want to grow old with you and still hold your hand. ðŸ‘´ðŸ‘µ",
-    "My heart found its home when it found you. ðŸ ",
-    "You are not just my love, you are my life. ðŸŒ¸",
-    "Every day with you is a gift I never want to return. ðŸŽ",
-    "You are the calm in my storm. ðŸŒˆ",
-    "I would rather fight with you than laugh with anyone else. ðŸ˜‚",
-    "You are my favourite notification. ðŸ“±",
-    "When I count my blessings I count you twice. ðŸ™",
-    "You had me at hello and kept me with every smile. ðŸ˜˜",
-    "I love you not only for what you are but for what I am when I am with you. ðŸ’ž",
-    "You are the first thought in my morning and the last in my night. ðŸŒ™",
-    "Falling in love with you was the easiest thing I ever did. ðŸ’«",
-    "You complete me in ways I did not know I was incomplete. ðŸ’‘",
-    "Your laugh is my favourite sound in the world. ðŸ˜„",
-    "I never knew what love felt like until I met you. â¤ï¸â€ðŸ”¥",
-    "Every kiss from you feels like the first one. ðŸ˜š",
-    "You are worth every late night and every early morning. â°",
-    "My love for you grows stronger with every heartbeat. ðŸ’“",
-    "You are my forever and always. ðŸŒŸ",
-    "I love the way you love me. ðŸ¥°",
-    "Together is my favourite place to be. ðŸ«‚",
-    "You are everything I never knew I always wanted. ðŸ’­",
-    "I will spend an eternity loving you. â™¾ï¸",
-    "Your smile is the reason my world is beautiful. ðŸŒº",
-    "You are the poetry my heart always wanted to write. ðŸ“",
-    "I love you a little more every single day. ðŸ’—",
-    "You are my happy place. ðŸ˜Œ",
-    "Life with you is the greatest blessing. ðŸŒ ",
-    "You are my heart walking outside my body. ðŸ’˜",
-    "Being loved by you is the best feeling in the world. ðŸŒ",
-    "I never want to stop making memories with you. ðŸ“¸",
-    "You are my rainbow after every storm. ðŸŒˆ",
-    "I love you to the moon and back, every single night. ðŸŒ™",
-    "Your love makes me brave. ðŸ¦",
-    "You are proof that dreams really do come true. âœ¨",
-    "No matter where I am, you are home to me. ðŸ ",
-    "You are the reason I believe in love. ðŸ’",
-    "Holding your hand is my favourite hobby. ðŸ¤",
-    "I look at you and see the rest of my life in your eyes. ðŸ‘€",
-    "You are my favourite part of every day. ðŸŒ…",
-    "Being with you makes every moment count. â³",
-    "I love you more than words could ever say. ðŸ—£ï¸",
-    "Your love is the only language my heart speaks. ðŸ’¬",
-    "You are my anchor in every storm. âš“",
-    "I was made to love you. ðŸ’–",
-    "You are my favourite person in all the universe. ðŸŒŒ",
-    "Our love is a story I never want to end. ðŸ“š",
-    "You make the ordinary feel extraordinary. âœ¨",
-    "I am so lucky to call you mine. ðŸ€",
-    "You are worth it â€” every single moment. â­",
-    "I love you more today than I did yesterday. ðŸ’•",
-    "You are my whole heart wrapped in one person. ðŸ’ž",
-    "Meeting you was fate. Falling for you was a choice. Loving you is my life. ðŸŒ¹",
-    "You are the best thing that has ever been mine. ðŸ’",
-    "I would choose you in a hundred lifetimes. ðŸ”„",
-    "You are my safe place. ðŸ›¡ï¸",
-    "Love is not something you find â€” it found me in you. ðŸ¥¹",
-    "I want to be your last everything. ðŸŒŸ",
-    "You make my world a better place just by being in it. ðŸŒŽ",
-    "Thank you for loving me at my worst and celebrating me at my best. ðŸ™",
-    "You are the thought that starts each morning and ends each night. â˜€ï¸",
-    "My heart is and always will be yours. ðŸ’“",
-    "Every moment with you is a moment I treasure. ðŸ’Ž",
-    "You are the reason I wake up with a smile. ðŸ˜Š",
-    "I love you for all that you are and all you are yet to be. ðŸŒ±",
-    "You are my greatest love story. ðŸ“–",
-    "I fell in love slowly and then all at once. ðŸ˜´ðŸ’•",
-    "You and I â€” that is my favourite story. ðŸ’‘",
-    "Your love is the kind that changes everything. ðŸŒŠ",
-    "I want a thousand more mornings waking up next to you. â˜€ï¸",
-    "You are my dream and my reality at the same time. ðŸ’­",
-    "Loving you is the most natural thing I have ever done. ðŸŒ¿",
-    "You are the only one I want to annoy for the rest of my life. ðŸ˜„",
-    "My love for you is not just a feeling â€” it is a promise. ðŸ¤ž",
-    "You light up every room and every corner of my heart. ðŸ’¡",
-    "No one else could ever be what you are to me. ðŸ‘«",
-    "I love you not just with words but with every breath I take. ðŸŒ¬ï¸",
-    "You are my today, my tomorrow and my forever. ðŸ•Šï¸",
-    "In a sea of people, my eyes will always search for you. ðŸ”",
-    "You are my exception â€” my one and only. ðŸ’¯",
-    "With you, every season feels like spring. ðŸŒ¸",
-    "You are the best chapter of my life. ðŸ“–",
-    "My favourite place is next to you. ðŸ›‹ï¸",
-    "You are loved more than you will ever know. ðŸ’Œ"
+    "Every message is a heartbeat. \ud83d\udc93",
+    "Distance means nothing when love means everything. \ud83d\udc95",
+    "You are my today and all of my tomorrows. \ud83c\udf39",
+    "In your arms is right where I belong. \ud83e\udec2",
+    "You are the best thing that ever happened to me. \ud83d\udc8d",
+    "I fell in love with you and I have no plans of getting up. \ud83d\ude0d",
+    "You are my sunshine on the cloudiest days. \u2600\ufe0f",
+    "Every love story is beautiful, but ours is my favourite. \ud83d\udcd6",
+    "You are the reason I smile for no reason. \ud83d\ude0a",
+    "I choose you. And I will choose you over and over again. \ud83d\udc8d",
+    "Home is wherever I am with you. \ud83c\udfe1",
+    "You make my heart skip a beat every single day. \ud83d\udc97",
+    "Loving you is the best decision I ever made. \u2764\ufe0f",
+    "You are my person. Always and forever. \ud83e\udef6",
+    "I love you more than yesterday, less than tomorrow. \ud83d\udc95",
+    "You are the missing piece I did not know I needed. \ud83e\udde9",
+    "Being with you is like breathing \u2014 I cannot live without it. \ud83c\udf2c\ufe0f",
+    "You are my greatest adventure. \u2708\ufe0f",
+    "I want to grow old with you and still hold your hand. \ud83d\udc74\ud83d\udc75",
+    "My heart found its home when it found you. \ud83c\udfe0",
+    "You are not just my love, you are my life. \ud83c\udf38",
+    "Every day with you is a gift I never want to return. \ud83c\udf81",
+    "You are the calm in my storm. \ud83c\udf08",
+    "I would rather fight with you than laugh with anyone else. \ud83d\ude02",
+    "You are my favourite notification. \ud83d\udcf1",
+    "When I count my blessings I count you twice. \ud83d\ude4f",
+    "You had me at hello and kept me with every smile. \ud83d\ude18",
+    "I love you not only for what you are but for what I am when I am with you. \ud83d\udc9e",
+    "You are the first thought in my morning and the last in my night. \ud83c\udf19",
+    "Falling in love with you was the easiest thing I ever did. \ud83d\udcab",
+    "You complete me in ways I did not know I was incomplete. \ud83d\udc91",
+    "Your laugh is my favourite sound in the world. \ud83d\ude04",
+    "I never knew what love felt like until I met you. \u2764\ufe0f\u200d\ud83d\udd25",
+    "Every kiss from you feels like the first one. \ud83d\ude1a",
+    "You are worth every late night and every early morning. \u23f0",
+    "My love for you grows stronger with every heartbeat. \ud83d\udc93",
+    "You are my forever and always. \ud83c\udf1f",
+    "I love the way you love me. \ud83e\udd70",
+    "Together is my favourite place to be. \ud83e\udec2",
+    "You are everything I never knew I always wanted. \ud83d\udcad",
+    "I will spend an eternity loving you. \u267e\ufe0f",
+    "Your smile is the reason my world is beautiful. \ud83c\udf3a",
+    "You are the poetry my heart always wanted to write. \ud83d\udcdd",
+    "I love you a little more every single day. \ud83d\udc97",
+    "You are my happy place. \ud83d\ude0c",
+    "Life with you is the greatest blessing. \ud83c\udf20",
+    "You are my heart walking outside my body. \ud83d\udc98",
+    "Being loved by you is the best feeling in the world. \ud83c\udf0d",
+    "I never want to stop making memories with you. \ud83d\udcf8",
+    "You are my rainbow after every storm. \ud83c\udf08",
+    "I love you to the moon and back, every single night. \ud83c\udf19",
+    "Your love makes me brave. \ud83e\udd81",
+    "You are proof that dreams really do come true. \u2728",
+    "No matter where I am, you are home to me. \ud83c\udfe0",
+    "You are the reason I believe in love. \ud83d\udc9d",
+    "Holding your hand is my favourite hobby. \ud83e\udd1d",
+    "I look at you and see the rest of my life in your eyes. \ud83d\udc40",
+    "You are my favourite part of every day. \ud83c\udf05",
+    "Being with you makes every moment count. \u23f3",
+    "I love you more than words could ever say. \ud83d\udde3\ufe0f",
+    "Your love is the only language my heart speaks. \ud83d\udcac",
+    "You are my anchor in every storm. \u2693",
+    "I was made to love you. \ud83d\udc96",
+    "You are my favourite person in all the universe. \ud83c\udf0c",
+    "Our love is a story I never want to end. \ud83d\udcda",
+    "You make the ordinary feel extraordinary. \u2728",
+    "I am so lucky to call you mine. \ud83c\udf40",
+    "You are worth it \u2014 every single moment. \u2b50",
+    "I love you more today than I did yesterday. \ud83d\udc95",
+    "You are my whole heart wrapped in one person. \ud83d\udc9e",
+    "Meeting you was fate. Falling for you was a choice. Loving you is my life. \ud83c\udf39",
+    "You are the best thing that has ever been mine. \ud83d\udc8d",
+    "I would choose you in a hundred lifetimes. \ud83d\udd04",
+    "You are my safe place. \ud83d\udee1\ufe0f",
+    "Love is not something you find \u2014 it found me in you. \ud83e\udd79",
+    "I want to be your last everything. \ud83c\udf1f",
+    "You make my world a better place just by being in it. \ud83c\udf0e",
+    "Thank you for loving me at my worst and celebrating me at my best. \ud83d\ude4f",
+    "You are the thought that starts each morning and ends each night. \u2600\ufe0f",
+    "My heart is and always will be yours. \ud83d\udc93",
+    "Every moment with you is a moment I treasure. \ud83d\udc8e",
+    "You are the reason I wake up with a smile. \ud83d\ude0a",
+    "I love you for all that you are and all you are yet to be. \ud83c\udf31",
+    "You are my greatest love story. \ud83d\udcd6",
+    "I fell in love slowly and then all at once. \ud83d\ude34\ud83d\udc95",
+    "You and I \u2014 that is my favourite story. \ud83d\udc91",
+    "Your love is the kind that changes everything. \ud83c\udf0a",
+    "I want a thousand more mornings waking up next to you. \u2600\ufe0f",
+    "You are my dream and my reality at the same time. \ud83d\udcad",
+    "Loving you is the most natural thing I have ever done. \ud83c\udf3f",
+    "You are the only one I want to annoy for the rest of my life. \ud83d\ude04",
+    "My love for you is not just a feeling \u2014 it is a promise. \ud83e\udd1e",
+    "You light up every room and every corner of my heart. \ud83d\udca1",
+    "No one else could ever be what you are to me. \ud83d\udc6b",
+    "I love you not just with words but with every breath I take. \ud83c\udf2c\ufe0f",
+    "You are my today, my tomorrow and my forever. \ud83d\udd4a\ufe0f",
+    "In a sea of people, my eyes will always search for you. \ud83d\udd0d",
+    "You are my exception \u2014 my one and only. \ud83d\udcaf",
+    "With you, every season feels like spring. \ud83c\udf38",
+    "You are the best chapter of my life. \ud83d\udcd6",
+    "My favourite place is next to you. \ud83d\udecb\ufe0f",
+    "You are loved more than you will ever know. \ud83d\udc8c"
   ];
   html += '<div style="text-align:center;padding:20px;color:#c084fc;font-style:italic;font-size:14px;line-height:1.8;">'
     +'"'+quotes[Math.floor(Math.random()*quotes.length)]+'"'
@@ -3021,7 +3021,7 @@ function renderStats(s, total){
   document.getElementById("stats-content").style.display = "block";
 }
 
-// â”€â”€ Typing indicator â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Typing indicator ----------------------------------------------------------
 var typingTimeout = null;
 var typingRef     = null;
 var typingWatcher = null;
@@ -3039,8 +3039,8 @@ function watchTyping(otherUsername){
     var ti = document.getElementById("typing-indicator");
     var ml = document.getElementById("messages-list");
     if(snap.val()){
-      ti.innerHTML = '<div class="typing-dots"><span></span><span></span><span></span></div><span>' + escHtml(otherUsername) + ' is typingâ€¦</span>';
-      // Only scroll if already near bottom â€” don't interrupt back-reading
+      ti.innerHTML = '<div class="typing-dots"><span></span><span></span><span></span></div><span>' + escHtml(otherUsername) + ' is typing\u2026</span>';
+      // Only scroll if already near bottom \u2014 don't interrupt back-reading
       var distFromBottom = ml.scrollHeight - ml.scrollTop - ml.clientHeight;
       if(distFromBottom < 50){
         setTimeout(function(){ ml.scrollTop = ml.scrollHeight; }, 50);
@@ -3060,7 +3060,7 @@ document.getElementById("msg-input").addEventListener("blur", function(){
 });
 
 
-// â”€â”€ GIF panel â€” Giphy API â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- GIF panel \u2014 Giphy API -----------------------------------------------------
 // Get a free key at developers.giphy.com (free tier: 100 requests/hour)
 // Replace the key below with yours. The one here is a public beta key for testing.
 var GIPHY_KEY = "1A9fiy8YoWbW8m1eqFNJMZEGRml48siM"; // Giphy public beta key (limited, get your own)
@@ -3092,7 +3092,7 @@ function renderGifResults(results, grid){
 
 function searchGifs(query){
   var grid = document.getElementById("gif-grid");
-  grid.innerHTML = '<div class="gif-loading">Loadingâ€¦</div>';
+  grid.innerHTML = '<div class="gif-loading">Loading\u2026</div>';
 
   var apiUrl = query
     ? "https://api.giphy.com/v1/gifs/search?api_key="+GIPHY_KEY+"&q="+encodeURIComponent(query)+"&limit=20&rating=pg-13"
@@ -3103,19 +3103,19 @@ function searchGifs(query){
     .then(function(data){ renderGifResults(data.data, grid); })
     .catch(function(){
       grid.innerHTML='<div class="gif-loading" style="font-size:12px;line-height:1.8;padding:12px;">'
-        +'ðŸ˜” GIFs failed to load.<br><br>'
+        +'\ud83d\ude14 GIFs failed to load.<br><br>'
         +'Get a free API key at<br><b>developers.giphy.com</b><br>'
         +'then replace GIPHY_KEY in the code.</div>';
     });
 }
 
 // Load previously-sent gifs/images for this room from the lightweight tracking list.
-// Only reads small {url,by,ts,type} entries â€” the actual files only download
+// Only reads small {url,by,ts,type} entries \u2014 the actual files only download
 // when their thumbnail scrolls into view (loading="lazy") or gets tapped.
 function loadSentGifs(){
   var grid = document.getElementById("gif-grid");
   if(!currentRoom){ grid.innerHTML = '<div class="gif-loading">Open a chat first.</div>'; return; }
-  grid.innerHTML = '<div class="gif-loading">Loadingâ€¦</div>';
+  grid.innerHTML = '<div class="gif-loading">Loading\u2026</div>';
 
   db.ref("sentGifs/"+currentRoom).limitToLast(150).once("value", function(snap){
     var items = [];
@@ -3139,7 +3139,7 @@ function loadSentGifs(){
       img.alt       = "Sent GIF";
       img.loading   = "lazy"; // only downloads as it scrolls into view
       img.addEventListener("click", function(){
-        // Re-send the existing URL â€” no re-upload needed
+        // Re-send the existing URL \u2014 no re-upload needed
         db.ref("messages/"+currentRoom).push({
           from: me.username, type: "gif", url: item.url, ts: Date.now()
         });
@@ -3176,7 +3176,7 @@ function sendGif(url){
   document.getElementById("reply-bar").classList.remove("show");
 }
 
-// Records a lightweight {url, by, ts, type} entry â€” NOT the file itself â€”
+// Records a lightweight {url, by, ts, type} entry \u2014 NOT the file itself \u2014
 // so the "Sent" tab can list everything ever shared without re-downloading
 // the actual images/gifs until one is tapped.
 function trackSentGif(roomId, url, by, type){
@@ -3187,13 +3187,13 @@ function trackSentGif(roomId, url, by, type){
 function sendPastedImage(file){
   if(!currentRoom || !me || !file) return;
   var roomAtSend = currentRoom;
-  // Capture reply context NOW, since upload is async â€” a later swipe-reply
+  // Capture reply context NOW, since upload is async \u2014 a later swipe-reply
   // while this upload is still in flight shouldn't change what this message replies to
   var capturedReply = replyingTo;
   var ml = document.getElementById("messages-list");
   var placeholder = document.createElement("div");
   placeholder.className = "msg-row mine";
-  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">ðŸ“¤ Uploading imageâ€¦</span></div>';
+  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">\ud83d\udce4 Uploading image\u2026</span></div>';
   ml.appendChild(placeholder);
   ml.scrollTop = ml.scrollHeight;
 
@@ -3217,12 +3217,12 @@ function sendPastedImage(file){
   }
 
   // Single consistent path used in ALL cases (hash succeeds or fails):
-  // chat-images/{roomId}/{contentKey}.ext â€” always inside the room folder, never flat.
+  // chat-images/{roomId}/{contentKey}.ext \u2014 always inside the room folder, never flat.
   function uploadOrReuse(contentKey){
     var path = "chat-images/"+roomAtSend+"/"+contentKey+"."+ext;
     var storageRef = storage.ref(path);
     storageRef.getDownloadURL().then(function(existingUrl){
-      // Already uploaded before â€” reuse it, no duplicate upload
+      // Already uploaded before \u2014 reuse it, no duplicate upload
       finishPastedSend(existingUrl, true);
     }).catch(function(){
       storageRef.put(file).then(function(snapshot){
@@ -3236,7 +3236,7 @@ function sendPastedImage(file){
     });
   }
 
-  // Content-hash dedup â€” same file content always maps to the same path
+  // Content-hash dedup \u2014 same file content always maps to the same path
   file.arrayBuffer().then(function(buf){
     return crypto.subtle.digest("SHA-256", buf);
   }).then(function(hashBuf){
@@ -3244,7 +3244,7 @@ function sendPastedImage(file){
     var hashHex = hashArr.map(function(b){ return b.toString(16).padStart(2,"0"); }).join("");
     uploadOrReuse(hashHex);
   }).catch(function(){
-    // Hashing failed (rare) â€” still use the SAME path structure, just without
+    // Hashing failed (rare) \u2014 still use the SAME path structure, just without
     // true content-dedup, so files never split between two different folder shapes
     uploadOrReuse(Date.now()+"_"+Math.random().toString(36).slice(2));
   });
@@ -3283,7 +3283,7 @@ document.addEventListener("click", function(e){
     panel.classList.remove("open");
 });
 
-// â”€â”€ Paste / keyboard GIF support (Gboard, Samsung keyboard etc.) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Paste / keyboard GIF support (Gboard, Samsung keyboard etc.) ------------
 function handleImageData(dataTransfer){
   if(!dataTransfer) return false;
   var items = dataTransfer.items || [];
@@ -3314,7 +3314,7 @@ msgInputEl.addEventListener("paste", function(e){
   if(handleImageData(dt)){
     e.preventDefault(); return;
   }
-  // Plain text paste â€” strip HTML
+  // Plain text paste \u2014 strip HTML
   e.preventDefault();
   if(dt){
     var text = dt.getData("text/plain");
@@ -3322,7 +3322,7 @@ msgInputEl.addEventListener("paste", function(e){
   }
 });
 
-// beforeinput â€” THIS is what Gboard/Samsung keyboard fires for GIF
+// beforeinput \u2014 THIS is what Gboard/Samsung keyboard fires for GIF
 msgInputEl.addEventListener("beforeinput", function(e){
   if(e.inputType === "insertFromPaste" || e.inputType === "insertReplacementText"){
     if(handleImageData(e.dataTransfer)){
@@ -3348,8 +3348,8 @@ msgInputEl.addEventListener("drop", function(e){
 });
 
 
-// â”€â”€ Image / GIF file / Audio send â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
-// â”€â”€ File button â†’ popup menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Image / GIF file / Audio send -------------------------------------------
+// -- File button \u2192 popup menu --------------------------------------------------
 var fileMenu = document.getElementById("file-action-menu");
 
 document.getElementById("btn-img").addEventListener("click", function(e){
@@ -3386,7 +3386,7 @@ document.addEventListener("click", function(e){
     fileMenu.style.display="none";
 });
 
-// â”€â”€ Background image upload & sync â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Background image upload & sync --------------------------------------------
 document.getElementById("bg-file-input").addEventListener("change", function(){
   var file = this.files[0];
   if(!file || !currentRoom) return;
@@ -3398,24 +3398,24 @@ document.getElementById("bg-file-input").addEventListener("change", function(){
   // Use a simple toast instead
   var toast = document.createElement("div");
   toast.style.cssText="position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fff;padding:8px 18px;border-radius:20px;font-size:13px;z-index:9999;box-shadow:0 4px 12px rgba(0,0,0,.5);";
-  toast.textContent="â¬†ï¸ Uploading backgroundâ€¦";
+  toast.textContent="\u2b06\ufe0f Uploading background\u2026";
   document.body.appendChild(toast);
 
   storage.ref(path).put(file, {contentType: file.type||"image/jpeg"})
     .then(function(snap){ return snap.ref.getDownloadURL(); })
     .then(function(url){
       db.ref("chatbg/"+currentRoom).set({ url:url, by:me.username, ts:Date.now() });
-      toast.textContent = "âœ… Background set!";
+      toast.textContent = "\u2705 Background set!";
       setTimeout(function(){ toast.remove(); }, 2000);
     })
     .catch(function(e){
-      toast.textContent = "âŒ Failed: "+e.message;
+      toast.textContent = "\u274c Failed: "+e.message;
       setTimeout(function(){ toast.remove(); }, 3000);
     });
   this.value="";
 });
 
-// â”€â”€ Listen for background changes (real-time both sides) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Listen for background changes (real-time both sides) ----------------------
 var bgRef = null, bgCb = null;
 
 function listenChatBg(roomId){
@@ -3444,7 +3444,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   var hasAudioExt = audioExts.some(function(e){ return fileName.endsWith(e); });
 
   // file.type is unreliable for m4a on many systems (often empty, or reports as video/mp4
-  // since m4a shares the MPEG-4 container format) â€” fall back to extension check
+  // since m4a shares the MPEG-4 container format) \u2014 fall back to extension check
   var isAudio = file.type.indexOf("audio") === 0 || hasAudioExt;
   var isImage = file.type.indexOf("image") === 0 && !hasAudioExt; // covers image/gif too
 
@@ -3465,14 +3465,14 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   var ml = document.getElementById("messages-list");
   var placeholder = document.createElement("div");
   placeholder.className = "msg-row mine";
-  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">ðŸ“¤ Uploading '+(isAudio?"audio":"image")+'â€¦</span></div>';
+  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">\ud83d\udce4 Uploading '+(isAudio?"audio":"image")+'\u2026</span></div>';
   ml.appendChild(placeholder);
   ml.scrollTop = ml.scrollHeight;
 
   var ext = (file.name && file.name.includes(".")) ? file.name.split(".").pop().toLowerCase() : (isAudio ? "mp3" : "jpg");
   var folder = isAudio ? "chat-audio" : "chat-images";
 
-  // Explicitly set contentType from extension â€” file.type is unreliable for m4a
+  // Explicitly set contentType from extension \u2014 file.type is unreliable for m4a
   // (often empty or mislabeled as video/mp4) on Windows/some Android file pickers
   var contentTypeMap = {
     mp3:"audio/mpeg", m4a:"audio/mp4", wav:"audio/wav", ogg:"audio/ogg",
@@ -3500,7 +3500,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
     if(msgType==="image"||msgType==="gif"){
       db.ref("media_links/"+roomAtSend).push({url:downloadUrl, from:me.username, ts:Date.now(), type:msgType});
     }
-    // Don't re-track in Sent list if it's a duplicate of an already-tracked file â€”
+    // Don't re-track in Sent list if it's a duplicate of an already-tracked file \u2014
     // avoids the Sent tab filling up with repeated entries of the same file
     if(!isAudio && !wasDuplicate) trackSentGif(roomAtSend, downloadUrl, me.username, msgType);
     // Only clear the global reply state if it's still the same reply we captured
@@ -3511,15 +3511,15 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   }
 
   // Single consistent path used in ALL cases (hash succeeds or fails):
-  // {folder}/{roomId}/{contentKey}.ext â€” always inside the room folder, never flat.
+  // {folder}/{roomId}/{contentKey}.ext \u2014 always inside the room folder, never flat.
   function uploadOrReuse(contentKey){
     var path = folder+"/"+roomAtSend+"/"+contentKey+"."+ext;
     var storageRef = storage.ref(path);
     storageRef.getDownloadURL().then(function(existingUrl){
-      // Already uploaded before â€” reuse it, skip the upload entirely
+      // Already uploaded before \u2014 reuse it, skip the upload entirely
       finishSend(existingUrl, true);
     }).catch(function(){
-      // Doesn't exist yet â€” upload it for the first time
+      // Doesn't exist yet \u2014 upload it for the first time
       storageRef.put(file, uploadMetadata).then(function(snapshot){
         return snapshot.ref.getDownloadURL();
       }).then(function(downloadUrl){
@@ -3540,7 +3540,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
     var hashHex = hashArr.map(function(b){ return b.toString(16).padStart(2,"0"); }).join("");
     uploadOrReuse(hashHex);
   }).catch(function(){
-    // Hashing failed (rare) â€” still use the SAME path structure, just without
+    // Hashing failed (rare) \u2014 still use the SAME path structure, just without
     // true content-dedup, so files never split between two different folder shapes
     uploadOrReuse(Date.now()+"_"+Math.random().toString(36).slice(2));
   });
@@ -3548,7 +3548,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   this.value = ""; // reset so same file can be picked again
 });
 
-// â”€â”€ Fullscreen image viewer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Fullscreen image viewer ---------------------------------------------------
 
 window.scrollToMsg = function(key){
   var el = document.querySelector('.msg-row[data-key="'+key+'"]');
@@ -3565,7 +3565,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     spoiler.classList.toggle("revealed");
   }
 });
-// â”€â”€ Image viewer: zoom, pan, drag-to-close â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Image viewer: zoom, pan, drag-to-close ----------------------------------
 (function(){
   var viewer   = document.getElementById("img-viewer");
   var img      = document.getElementById("img-viewer-img");
@@ -3624,7 +3624,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     return Math.sqrt(dx*dx + dy*dy);
   }
 
-  // â”€â”€ Touch events â”€â”€
+  // -- Touch events --
   img.addEventListener("touchstart", function(e){
     if(e.touches.length === 2){
       // Pinch start
@@ -3702,7 +3702,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     isPanning = false;
   });
 
-  // â”€â”€ Mouse wheel zoom (desktop) â”€â”€
+  // -- Mouse wheel zoom (desktop) --
   img.addEventListener("wheel", function(e){
     e.preventDefault();
     var delta = e.deltaY < 0 ? 0.15 : -0.15;
@@ -3711,7 +3711,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     applyTransform(false);
   }, {passive:false});
 
-  // â”€â”€ Desktop double-click to zoom â”€â”€
+  // -- Desktop double-click to zoom --
   img.addEventListener("dblclick", function(e){
     e.stopPropagation();
     if(scale > 1){
@@ -3722,7 +3722,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     applyTransform(true);
   });
 
-  // â”€â”€ Desktop click-drag to pan when zoomed â”€â”€
+  // -- Desktop click-drag to pan when zoomed --
   var mouseDown = false;
   img.addEventListener("mousedown", function(e){
     if(scale <= 1) return;
@@ -3742,7 +3742,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     img.classList.remove("dragging");
   });
 
-  // Click on dark background (not the image) closes viewer â€” only when not zoomed
+  // Click on dark background (not the image) closes viewer \u2014 only when not zoomed
   viewer.addEventListener("click", function(e){
     if(e.target === viewer && scale <= 1) closeViewer();
   });
@@ -3750,12 +3750,12 @@ document.getElementById("messages-list").addEventListener("click", function(e){
 
 
 
-// â”€â”€ Reply & Reactions â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Reply & Reactions ---------------------------------------------------------
 var replyingTo = null; // { key, from, text }
 var ctxTarget  = null; // { key, row, mine }
-var QUICK_EMOJIS = ["â¤ï¸","ðŸ˜‚","ðŸ˜®","ðŸ˜¢","ðŸ‘","ðŸ”¥"];
+var QUICK_EMOJIS = ["\u2764\ufe0f","\ud83d\ude02","\ud83d\ude2e","\ud83d\ude22","\ud83d\udc4d","\ud83d\udd25"];
 
-// â”€â”€ Context menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Context menu --------------------------------------------------------------
 var ctxMenu = document.getElementById("ctx-menu");
 
 function showCtxMenu(x, y, msgKey, row, mine){
@@ -3812,7 +3812,7 @@ ctxMenu.querySelectorAll(".ctx-emoji[data-emoji]").forEach(function(btn){
   });
 });
 
-// + button â€” separate listener, opens full emoji reaction picker
+// + button \u2014 separate listener, opens full emoji reaction picker
 document.getElementById("ctx-more-emoji").addEventListener("click", function(e){
   e.stopPropagation(); // prevent outside-click handler from closing it immediately
   if(!ctxTarget) return;
@@ -3874,7 +3874,7 @@ document.getElementById("ctx-delete").addEventListener("click", function(){
   document.querySelectorAll(".msg-row.highlighted").forEach(function(r){ r.classList.remove("highlighted"); });
 });
 
-// â”€â”€ Reply bar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Reply bar -----------------------------------------------------------------
 function setReplyingTo(key, fromName, text){
   replyingTo = { key: key, from: fromName, text: text };
   document.getElementById("reply-bar-name").textContent = fromName;
@@ -3887,7 +3887,7 @@ document.getElementById("reply-bar-close").addEventListener("click", function(){
   document.getElementById("reply-bar").classList.remove("show");
 });
 
-// â”€â”€ Swipe to reply (touch) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Swipe to reply (touch) ----------------------------------------------------
 var swipeStartX = 0, swipeStartY = 0, swipeRow = null, swipeThreshold = 75, swipeLocked = false;
 
 document.getElementById("messages-list").addEventListener("touchstart", function(e){
@@ -3904,7 +3904,7 @@ document.getElementById("messages-list").addEventListener("touchmove", function(
   var dx = e.touches[0].clientX - swipeStartX;
   var dy = e.touches[0].clientY - swipeStartY;
 
-  // If vertical movement is dominant â€” it's a scroll, not a swipe â€” cancel
+  // If vertical movement is dominant \u2014 it's a scroll, not a swipe \u2014 cancel
   if(!swipeLocked && Math.abs(dy) > Math.abs(dx) * 0.8){
     swipeRow = null; return;
   }
@@ -3933,7 +3933,7 @@ document.getElementById("messages-list").addEventListener("touchend", function(e
 
   if(swipeLocked && progress >= swipeThreshold){
     var bText   = swipeRow.querySelector(".bubble-text");
-    var txt     = bText ? (bText.innerText||bText.textContent).trim() : "ðŸ“· Image";
+    var txt     = bText ? (bText.innerText||bText.textContent).trim() : "\ud83d\udcf7 Image";
     var msgKey  = swipeRow.dataset.key;
     var fromName = isMine ? me.username : document.getElementById("room-name").textContent;
     setReplyingTo(msgKey, fromName, txt);
@@ -3943,7 +3943,7 @@ document.getElementById("messages-list").addEventListener("touchend", function(e
   swipeRow = null; swipeLocked = false;
 });
 
-// â”€â”€ Long press (mobile) for context menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Long press (mobile) for context menu -------------------------------------
 var longPressTimer = null;
 document.getElementById("messages-list").addEventListener("touchstart", function(e){
   var row = e.target.closest(".msg-row");
@@ -3964,7 +3964,7 @@ document.getElementById("messages-list").addEventListener("touchstart", function
 document.getElementById("messages-list").addEventListener("touchend",  function(){ clearTimeout(longPressTimer); },{passive:true});
 document.getElementById("messages-list").addEventListener("touchmove", function(){ clearTimeout(longPressTimer); },{passive:true});
 
-// â”€â”€ Right click (desktop) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Right click (desktop) -----------------------------------------------------
 document.getElementById("messages-list").addEventListener("contextmenu", function(e){
   var row = e.target.closest(".msg-row");
   if(!row) return;
@@ -3974,7 +3974,7 @@ document.getElementById("messages-list").addEventListener("contextmenu", functio
   showCtxMenu(e.clientX, e.clientY, row.dataset.key, row, row.classList.contains("mine"));
 });
 
-// â”€â”€ Listen to reactions for current room â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Listen to reactions for current room -------------------------------------
 var reactRef = null, reactCb = null;
 // Reaction emoji picker popup
 var reactPickerKey = null;
@@ -3995,12 +3995,12 @@ var reactPickerEl = (function(){
   document.body.appendChild(el);
 
   var REACT_EMOJIS = {
-    "ðŸ˜€ Smileys":["ðŸ˜€","ðŸ˜","ðŸ˜‚","ðŸ¤£","ðŸ¥²","ðŸ˜ƒ","ðŸ˜„","ðŸ˜…","ðŸ˜†","ðŸ˜‰","ðŸ˜Š","ðŸ˜‹","ðŸ˜Ž","ðŸ˜","ðŸ¥°","ðŸ˜˜","ðŸ˜—","ðŸ˜™","ðŸ˜š","ðŸ™‚","ðŸ¤—","ðŸ¤©","ðŸ¤”","ðŸ¤¨","ðŸ˜","ðŸ˜‘","ðŸ˜¶","ðŸ™„","ðŸ˜","ðŸ˜£","ðŸ˜¥","ðŸ˜®","ðŸ˜¯","ðŸ˜ª","ðŸ˜«","ðŸ¥±","ðŸ˜´","ðŸ˜›","ðŸ˜œ","ðŸ˜","ðŸ¤¤","ðŸ˜’","ðŸ˜“","ðŸ˜”","ðŸ˜•","ðŸ™ƒ","ðŸ¤‘","ðŸ˜²","ðŸ™","ðŸ˜–","ðŸ˜ž","ðŸ˜Ÿ","ðŸ˜¤","ðŸ˜¢","ðŸ˜­","ðŸ˜¦","ðŸ˜§","ðŸ˜¨","ðŸ˜©","ðŸ¤¯","ðŸ˜¬","ðŸ˜°","ðŸ˜±","ðŸ¥µ","ðŸ¥¶","ðŸ˜³","ðŸ¤ª","ðŸ˜µ","ðŸ¥´","ðŸ˜ ","ðŸ˜¡","ðŸ¤¬","ðŸ˜·","ðŸ¤’","ðŸ¤•","ðŸ¤¢","ðŸ¤®","ðŸ¤§","ðŸ˜‡","ðŸ¥³","ðŸ¥º","ðŸ˜ˆ","ðŸ‘¿","ðŸ’€","â˜ ï¸","ðŸ‘»","ðŸ‘½","ðŸ¤–","ðŸ’©","ðŸ˜º","ðŸ˜¸","ðŸ˜¹","ðŸ˜»","ðŸ˜¼","ðŸ˜½","ðŸ™€","ðŸ˜¿","ðŸ˜¾"],
-    "ðŸ‘‹ Hands":["ðŸ‘‹","ðŸ¤š","ðŸ–ï¸","âœ‹","ðŸ––","ðŸ«±","ðŸ«²","ðŸ«³","ðŸ«´","ðŸ‘Œ","ðŸ¤Œ","ðŸ¤","âœŒï¸","ðŸ¤ž","ðŸ¤Ÿ","ðŸ¤˜","ðŸ¤™","ðŸ«µ","ðŸ«°","ðŸ‘ˆ","ðŸ‘‰","ðŸ‘†","ðŸ–•","ðŸ‘‡","â˜ï¸","ðŸ‘","ðŸ‘Ž","âœŠ","ðŸ‘Š","ðŸ¤›","ðŸ¤œ","ðŸ«¶","ðŸ‘","ðŸ™Œ","ðŸ¤²","ðŸ™","ðŸ’…","ðŸ¤³","ðŸ’ª","ðŸ¦¾","ðŸ‘€","ðŸ‘…","ðŸ‘„","ðŸ«¦","ðŸ’‹"],
-    "â¤ï¸ Hearts":["â¤ï¸","ðŸ§¡","ðŸ’›","ðŸ’š","ðŸ’™","ðŸ’œ","ðŸ–¤","ðŸ¤","ðŸ¤Ž","â¤ï¸â€ðŸ”¥","â¤ï¸â€ðŸ©¹","ðŸ’”","â£ï¸","ðŸ’•","ðŸ’ž","ðŸ’“","ðŸ’—","ðŸ’–","ðŸ’˜","ðŸ’","ðŸ’Ÿ","ðŸ«€","ðŸ’Œ","ðŸŒ¹","ðŸŒ·","ðŸ’","ðŸŒ¸","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","âœ¨","ðŸ’«","â­","ðŸŒŸ","ðŸŒ "],
-    "ðŸŽ‰ Hype":["ðŸŽ‰","ðŸŽŠ","ðŸŽˆ","ðŸ¥³","ðŸ†","ðŸ¥‡","ðŸŽ¯","ðŸ”¥","ðŸ’¯","âœ…","ðŸ‘‘","ðŸ’Ž","âš¡","ðŸŒˆ","ðŸš€","ðŸ’¥","ðŸ¤©","ðŸ˜","ðŸ™Œ","ðŸ‘","ðŸ«¶","ðŸ’ª","ðŸ¤œ","ðŸ‘Š","ðŸ¤Ÿ","ðŸ¤˜","ðŸ˜Ž","ðŸ¥µ","ðŸ¤¯","ðŸ˜±","ðŸ« ","ðŸ¤£","ðŸ’€","â˜ ï¸","ðŸ’©"],
-    "ðŸ¶ Animals":["ðŸ¶","ðŸ±","ðŸ­","ðŸ¹","ðŸ°","ðŸ¦Š","ðŸ»","ðŸ¼","ðŸ¨","ðŸ¯","ðŸ¦","ðŸ®","ðŸ·","ðŸ¸","ðŸµ","ðŸ™ˆ","ðŸ™‰","ðŸ™Š","ðŸ’","ðŸ¦†","ðŸ¦…","ðŸ¦‰","ðŸ¦‡","ðŸº","ðŸ¦„","ðŸ","ðŸ¦‹","ðŸŒ","ðŸž","ðŸœ","ðŸ¢","ðŸ","ðŸ¦Ž","ðŸ™","ðŸ¦‘","ðŸ¬","ðŸ³","ðŸ¦ˆ","ðŸŠ","ðŸ…","ðŸ†","ðŸ¦“","ðŸ¦","ðŸ˜","ðŸ¦’","ðŸ¦˜","ðŸ•","ðŸˆ","ðŸ“","ðŸ¦œ","ðŸ¦©","ðŸ¦¢"],
-    "ðŸŽ Food":["ðŸŽ","ðŸŠ","ðŸ‹","ðŸ‡","ðŸ“","ðŸ«","ðŸ’","ðŸ‘","ðŸ¥­","ðŸ","ðŸ¥¥","ðŸ¥","ðŸ…","ðŸ¥‘","ðŸŒ½","ðŸŒ¶ï¸","ðŸ•","ðŸ”","ðŸŸ","ðŸŒ­","ðŸ¿","ðŸ³","ðŸ¥ž","ðŸ—","ðŸ–","ðŸœ","ðŸ","ðŸ£","ðŸ±","ðŸ›","ðŸž","ðŸ¥","ðŸ§","ðŸ°","ðŸŽ‚","ðŸ®","ðŸ­","ðŸ¬","ðŸ«","ðŸ©","ðŸª","â˜•","ðŸµ","ðŸ¥¤","ðŸº","ðŸ»","ðŸ¥‚","ðŸ·","ðŸ¥ƒ","ðŸ¸","ðŸ¹","ðŸ¾"]
+    "\ud83d\ude00 Smileys":["\ud83d\ude00","\ud83d\ude01","\ud83d\ude02","\ud83e\udd23","\ud83e\udd72","\ud83d\ude03","\ud83d\ude04","\ud83d\ude05","\ud83d\ude06","\ud83d\ude09","\ud83d\ude0a","\ud83d\ude0b","\ud83d\ude0e","\ud83d\ude0d","\ud83e\udd70","\ud83d\ude18","\ud83d\ude17","\ud83d\ude19","\ud83d\ude1a","\ud83d\ude42","\ud83e\udd17","\ud83e\udd29","\ud83e\udd14","\ud83e\udd28","\ud83d\ude10","\ud83d\ude11","\ud83d\ude36","\ud83d\ude44","\ud83d\ude0f","\ud83d\ude23","\ud83d\ude25","\ud83d\ude2e","\ud83d\ude2f","\ud83d\ude2a","\ud83d\ude2b","\ud83e\udd71","\ud83d\ude34","\ud83d\ude1b","\ud83d\ude1c","\ud83d\ude1d","\ud83e\udd24","\ud83d\ude12","\ud83d\ude13","\ud83d\ude14","\ud83d\ude15","\ud83d\ude43","\ud83e\udd11","\ud83d\ude32","\ud83d\ude41","\ud83d\ude16","\ud83d\ude1e","\ud83d\ude1f","\ud83d\ude24","\ud83d\ude22","\ud83d\ude2d","\ud83d\ude26","\ud83d\ude27","\ud83d\ude28","\ud83d\ude29","\ud83e\udd2f","\ud83d\ude2c","\ud83d\ude30","\ud83d\ude31","\ud83e\udd75","\ud83e\udd76","\ud83d\ude33","\ud83e\udd2a","\ud83d\ude35","\ud83e\udd74","\ud83d\ude20","\ud83d\ude21","\ud83e\udd2c","\ud83d\ude37","\ud83e\udd12","\ud83e\udd15","\ud83e\udd22","\ud83e\udd2e","\ud83e\udd27","\ud83d\ude07","\ud83e\udd73","\ud83e\udd7a","\ud83d\ude08","\ud83d\udc7f","\ud83d\udc80","\u2620\ufe0f","\ud83d\udc7b","\ud83d\udc7d","\ud83e\udd16","\ud83d\udca9","\ud83d\ude3a","\ud83d\ude38","\ud83d\ude39","\ud83d\ude3b","\ud83d\ude3c","\ud83d\ude3d","\ud83d\ude40","\ud83d\ude3f","\ud83d\ude3e"],
+    "\ud83d\udc4b Hands":["\ud83d\udc4b","\ud83e\udd1a","\ud83d\udd90\ufe0f","\u270b","\ud83d\udd96","\ud83e\udef1","\ud83e\udef2","\ud83e\udef3","\ud83e\udef4","\ud83d\udc4c","\ud83e\udd0c","\ud83e\udd0f","\u270c\ufe0f","\ud83e\udd1e","\ud83e\udd1f","\ud83e\udd18","\ud83e\udd19","\ud83e\udef5","\ud83e\udef0","\ud83d\udc48","\ud83d\udc49","\ud83d\udc46","\ud83d\udd95","\ud83d\udc47","\u261d\ufe0f","\ud83d\udc4d","\ud83d\udc4e","\u270a","\ud83d\udc4a","\ud83e\udd1b","\ud83e\udd1c","\ud83e\udef6","\ud83d\udc4f","\ud83d\ude4c","\ud83e\udd32","\ud83d\ude4f","\ud83d\udc85","\ud83e\udd33","\ud83d\udcaa","\ud83e\uddbe","\ud83d\udc40","\ud83d\udc45","\ud83d\udc44","\ud83e\udee6","\ud83d\udc8b"],
+    "\u2764\ufe0f Hearts":["\u2764\ufe0f","\ud83e\udde1","\ud83d\udc9b","\ud83d\udc9a","\ud83d\udc99","\ud83d\udc9c","\ud83d\udda4","\ud83e\udd0d","\ud83e\udd0e","\u2764\ufe0f\u200d\ud83d\udd25","\u2764\ufe0f\u200d\ud83e\ude79","\ud83d\udc94","\u2763\ufe0f","\ud83d\udc95","\ud83d\udc9e","\ud83d\udc93","\ud83d\udc97","\ud83d\udc96","\ud83d\udc98","\ud83d\udc9d","\ud83d\udc9f","\ud83e\udec0","\ud83d\udc8c","\ud83c\udf39","\ud83c\udf37","\ud83d\udc90","\ud83c\udf38","\ud83c\udf80","\ud83c\udf81","\ud83c\udf8a","\ud83c\udf89","\ud83c\udf88","\u2728","\ud83d\udcab","\u2b50","\ud83c\udf1f","\ud83c\udf20"],
+    "\ud83c\udf89 Hype":["\ud83c\udf89","\ud83c\udf8a","\ud83c\udf88","\ud83e\udd73","\ud83c\udfc6","\ud83e\udd47","\ud83c\udfaf","\ud83d\udd25","\ud83d\udcaf","\u2705","\ud83d\udc51","\ud83d\udc8e","\u26a1","\ud83c\udf08","\ud83d\ude80","\ud83d\udca5","\ud83e\udd29","\ud83d\ude0d","\ud83d\ude4c","\ud83d\udc4f","\ud83e\udef6","\ud83d\udcaa","\ud83e\udd1c","\ud83d\udc4a","\ud83e\udd1f","\ud83e\udd18","\ud83d\ude0e","\ud83e\udd75","\ud83e\udd2f","\ud83d\ude31","\ud83e\udee0","\ud83e\udd23","\ud83d\udc80","\u2620\ufe0f","\ud83d\udca9"],
+    "\ud83d\udc36 Animals":["\ud83d\udc36","\ud83d\udc31","\ud83d\udc2d","\ud83d\udc39","\ud83d\udc30","\ud83e\udd8a","\ud83d\udc3b","\ud83d\udc3c","\ud83d\udc28","\ud83d\udc2f","\ud83e\udd81","\ud83d\udc2e","\ud83d\udc37","\ud83d\udc38","\ud83d\udc35","\ud83d\ude48","\ud83d\ude49","\ud83d\ude4a","\ud83d\udc12","\ud83e\udd86","\ud83e\udd85","\ud83e\udd89","\ud83e\udd87","\ud83d\udc3a","\ud83e\udd84","\ud83d\udc1d","\ud83e\udd8b","\ud83d\udc0c","\ud83d\udc1e","\ud83d\udc1c","\ud83d\udc22","\ud83d\udc0d","\ud83e\udd8e","\ud83d\udc19","\ud83e\udd91","\ud83d\udc2c","\ud83d\udc33","\ud83e\udd88","\ud83d\udc0a","\ud83d\udc05","\ud83d\udc06","\ud83e\udd93","\ud83e\udd8d","\ud83d\udc18","\ud83e\udd92","\ud83e\udd98","\ud83d\udc15","\ud83d\udc08","\ud83d\udc13","\ud83e\udd9c","\ud83e\udda9","\ud83e\udda2"],
+    "\ud83c\udf4e Food":["\ud83c\udf4e","\ud83c\udf4a","\ud83c\udf4b","\ud83c\udf47","\ud83c\udf53","\ud83e\uded0","\ud83c\udf52","\ud83c\udf51","\ud83e\udd6d","\ud83c\udf4d","\ud83e\udd65","\ud83e\udd5d","\ud83c\udf45","\ud83e\udd51","\ud83c\udf3d","\ud83c\udf36\ufe0f","\ud83c\udf55","\ud83c\udf54","\ud83c\udf5f","\ud83c\udf2d","\ud83c\udf7f","\ud83c\udf73","\ud83e\udd5e","\ud83c\udf57","\ud83c\udf56","\ud83c\udf5c","\ud83c\udf5d","\ud83c\udf63","\ud83c\udf71","\ud83c\udf5b","\ud83c\udf5e","\ud83e\udd50","\ud83e\uddc1","\ud83c\udf70","\ud83c\udf82","\ud83c\udf6e","\ud83c\udf6d","\ud83c\udf6c","\ud83c\udf6b","\ud83c\udf69","\ud83c\udf6a","\u2615","\ud83c\udf75","\ud83e\udd64","\ud83c\udf7a","\ud83c\udf7b","\ud83e\udd42","\ud83c\udf77","\ud83e\udd43","\ud83c\udf78","\ud83c\udf79","\ud83c\udf7e"]
   };
 
   var cats = Object.keys(REACT_EMOJIS);
@@ -4114,7 +4114,7 @@ function renderReactions(key, msgReacts, bubble){
 
   // no + button in bubble reactions
 
-  // Attach to row â€” sits absolutely below bubble
+  // Attach to row \u2014 sits absolutely below bubble
   row.appendChild(reactDiv);
 }
 
@@ -4174,17 +4174,17 @@ document.getElementById("rain-toggle-wrap").addEventListener("click", function()
   if(me) db.ref("settings/"+me.username+"/rainEnabled").set(rainCb.checked);
 });
 
-// dummy â€” old toggle btn removed
+// dummy \u2014 old toggle btn removed
 var rainToggleBtn = { addEventListener: function(){} };
 // (toggle handled above via rain-toggle-wrap click)
 
 
 
 
-// â”€â”€ Unread message count â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Unread message count ------------------------------------------------------
 var unreadListeners = {};
 
-// â”€â”€ Status ring on contact avatars â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Status ring on contact avatars -------------------------------------------
 function checkStatusRing(username, avatarEl){
   var cutoff = Date.now() - 24*60*60*1000;
   db.ref("statuses/"+username).once("value", function(snap){
@@ -4249,22 +4249,22 @@ function resetUnread(otherUser){
 
 
 
-// unreadMsgListeners removed â€” unread now written by sender
+// unreadMsgListeners removed \u2014 unread now written by sender
 
-// â”€â”€ Presence (online/offline) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Presence (online/offline) -------------------------------------------------
 var presenceListeners = {};
 
 function initPresence(){
   if(!me) return;
   var presRef = db.ref("presence/"+me.username);
 
-  // Just set online=true immediately on login â€” simple and reliable
+  // Just set online=true immediately on login \u2014 simple and reliable
   presRef.update({ online: true });
 
-  // Register onDisconnect â€” Firebase server runs this when connection truly drops
+  // Register onDisconnect \u2014 Firebase server runs this when connection truly drops
   presRef.onDisconnect().update({ online: false, lastSeen: Date.now() });
 
-  // Keep-alive every 60s â€” still fights false disconnects, much less bandwidth than 20s
+  // Keep-alive every 60s \u2014 still fights false disconnects, much less bandwidth than 20s
   var keepAlive = setInterval(function(){
     if(!me){ clearInterval(keepAlive); return; }
     presRef.update({ online: true });
@@ -4273,11 +4273,11 @@ function initPresence(){
   // Only use .info/connected to RE-SET online after a real reconnect
   db.ref(".info/connected").on("value", function(snap){
     if(snap.val() === true){
-      // Reconnected â€” re-register onDisconnect and confirm online
+      // Reconnected \u2014 re-register onDisconnect and confirm online
       presRef.onDisconnect().update({ online: false, lastSeen: Date.now() });
       presRef.update({ online: true });
     }
-    // Do NOT set offline here â€” onDisconnect handles that server-side
+    // Do NOT set offline here \u2014 onDisconnect handles that server-side
   });
 }
 
@@ -4299,7 +4299,7 @@ function listenPresence(username){
     var sub = document.getElementById("sub-"+username);
     if(sub){
       if(isOnline){
-        sub.textContent = "â— online";
+        sub.textContent = "\u25cf online";
         sub.style.color = "#22c55e";
       } else if(data.lastSeen && (Date.now()-data.lastSeen) > 10000){
         sub.textContent = "last seen "+fmtLastSeen(data.lastSeen);
@@ -4324,10 +4324,10 @@ function updatePresenceHeader(username, isOnline, lastSeenTs){
   if(!status) return;
   // If online, ALWAYS show online regardless of lastSeen
   if(isOnline){
-    status.textContent = "â— online";
+    status.textContent = "\u25cf online";
     status.style.color = "#22c55e";
   } else {
-    // Offline â€” show last seen only if it's older than 10 seconds (avoid "just now" flicker)
+    // Offline \u2014 show last seen only if it's older than 10 seconds (avoid "just now" flicker)
     var age = lastSeenTs ? (Date.now() - lastSeenTs) : 999999;
     if(lastSeenTs && age > 10000){
       status.textContent = "last seen "+fmtLastSeen(lastSeenTs);
@@ -4359,7 +4359,7 @@ function stopPresenceListeners(){
   presenceListeners = {};
 }
 
-// â”€â”€ Seen / Read receipts â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Seen / Read receipts -----------------------------------------------------
 var seenRef = null, seenCbFn = null;
 
 function markSeen(roomId){
@@ -4390,14 +4390,14 @@ function applySeenTicks(seenTs){
     var tick  = row.querySelector(".tick");
     if(!tick) return;
     if(msgTs <= seenTs){
-      // Mark as seen â€” set data-seen so it never reverts
-      tick.textContent = "âœ“âœ“";
+      // Mark as seen \u2014 set data-seen so it never reverts
+      tick.textContent = "\u2713\u2713";
       tick.style.color = "#60a5fa";
       row.dataset.seen = "1";
     } else {
       // Only downgrade if not already confirmed seen
       if(row.dataset.seen !== "1"){
-        tick.textContent = "âœ“";
+        tick.textContent = "\u2713";
         tick.style.color = "rgba(255,255,255,.45)";
       }
     }
@@ -4417,7 +4417,7 @@ document.addEventListener("visibilitychange", function(){
       return; 
     }
 
-    // Fetch any messages missed while tab was hidden â€” using the DOM's last key
+    // Fetch any messages missed while tab was hidden \u2014 using the DOM's last key
     var ml = document.getElementById("messages-list");
 
 
@@ -4455,8 +4455,8 @@ document.addEventListener("visibilitychange", function(){
         else if(msg.type==="image") bc='<img class="msg-img" src="'+escHtml(msg.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
         else if(msg.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(msg.url)+'"></audio></div>';
         else bc='<span class="bubble-text" style="display:block;">'+linkifyText(msg.text||"")+(msg.edited?'<span style="font-size:10px;opacity:.55;"> (edited)</span>':'')+'</span>';
-        row.innerHTML='<div class="bubble" style="'+(isMedia?"padding:4px 4px 20px;":"")+'">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
-        var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="â†©"; row.appendChild(arrow);
+        row.innerHTML='<div class="bubble" style="'+(isMedia?"padding:4px 4px 20px;":"")+'">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">\u2713</span>':'')+' </span></div>';
+        var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="\u21a9"; row.appendChild(arrow);
         ml.appendChild(row);
       });
       ml.scrollTop = ml.scrollHeight;
@@ -4476,7 +4476,7 @@ document.getElementById("messages-list").addEventListener("scroll", function(){
   }
 });
 
-// â”€â”€ Rain listener â€” fires when other person triggers rain
+// -- Rain listener \u2014 fires when other person triggers rain
 
 var rainRef = null, rainCbFn = null;
 function listenRain(roomId){
@@ -4544,7 +4544,7 @@ function extractFirstEmoji(text){
 }
 
 
-// â”€â”€ Insert text at cursor in contenteditable â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Insert text at cursor in contenteditable ---------------------------------
 var savedRange = null;
 
 // Continuously track cursor position in msg-input
@@ -4588,7 +4588,7 @@ function insertAtCursor(text){
     sel.addRange(range);
     savedRange = range.cloneRange();
   } else {
-    // No saved range â€” append to end
+    // No saved range \u2014 append to end
     inp.focus();
     var node2 = document.createTextNode(text);
     inp.appendChild(node2);
@@ -4602,10 +4602,10 @@ function insertAtCursor(text){
   }
 }
 
-// â”€â”€ URL detection & rendering â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- URL detection & rendering -------------------------------------------------
 var URL_REGEX = /(https?:\/\/[^\s<>"']+)/gi;
 
-// â”€â”€ WhatsApp-style formatting commands â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- WhatsApp-style formatting commands --------------------------------------
 // *bold*  _italic_  ~strike~  ```mono```  #header#  __underline__
 // ^^glow^^  !!shake!!  $$rainbow$$  ||spoiler|| (blur until tapped)
 function applyTextFormatting(escapedHtml){
@@ -4614,33 +4614,33 @@ function applyTextFormatting(escapedHtml){
   // Triple-backtick monospace first (so its content isn't touched by other rules)
   html = html.replace(/```([^`\n]+)```/g, '<span class="fmt-mono">$1</span>');
 
-  // Spoiler / blur-until-click â€” ||text||
+  // Spoiler / blur-until-click \u2014 ||text||
   html = html.replace(/\|\|([^|\n]+)\|\|/g, function(_, inner){
     return '<span class="fmt-spoiler" data-spoiler="1">'+inner+'</span>';
   });
 
-  // Big header â€” #text#
+  // Big header \u2014 #text#
   html = html.replace(/(^|\s)#([^#\n]+)#(?=\s|$)/g, '$1<span class="fmt-header">$2</span>');
 
-  // Rainbow â€” $$text$$
+  // Rainbow \u2014 $$text$$
   html = html.replace(/\$\$([^$\n]+)\$\$/g, '<span class="fmt-rainbow">$1</span>');
 
-  // Glow â€” ^^text^^
+  // Glow \u2014 ^^text^^
   html = html.replace(/\^\^([^^\n]+)\^\^/g, '<span class="fmt-glow">$1</span>');
 
-  // Shake â€” !!text!!
+  // Shake \u2014 !!text!!
   html = html.replace(/!!([^!\n]+)!!/g, '<span class="fmt-shake">$1</span>');
 
-  // Underline â€” __text__ (must come before single _italic_)
+  // Underline \u2014 __text__ (must come before single _italic_)
   html = html.replace(/__([^_\n]+)__/g, '<span class="fmt-underline">$1</span>');
 
-  // Bold â€” *text*
+  // Bold \u2014 *text*
   html = html.replace(/\*([^*\n]+)\*/g, '<span class="fmt-bold">$1</span>');
 
-  // Italic â€” _text_
+  // Italic \u2014 _text_
   html = html.replace(/_([^_\n]+)_/g, '<span class="fmt-italic">$1</span>');
 
-  // Strikethrough â€” ~text~
+  // Strikethrough \u2014 ~text~
   html = html.replace(/~([^~\n]+)~/g, '<span class="fmt-strike">$1</span>');
 
   return html;
@@ -4716,14 +4716,14 @@ function fetchLinkPreview(url, bubbleEl){
       if(meta) bubbleEl.insertBefore(preview, meta);
       else bubbleEl.appendChild(preview);
     })
-    .catch(function(){}); // silent fail â€” link still shows as clickable text
+    .catch(function(){}); // silent fail \u2014 link still shows as clickable text
 }
 
-// â”€â”€ Delete entire chat history â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Delete entire chat history ------------------------------------------------
 
   
 
-// â”€â”€ Delete message â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Delete message ------------------------------------------------------------
 var delMenu    = document.getElementById("del-menu");
 var delMsgKey  = null;
 var delMsgRow  = null;
@@ -4755,15 +4755,15 @@ document.addEventListener("touchstart", function(e){
   if(!delMenu.contains(e.target)) delMenu.classList.remove("show");
 });
 
-// â”€â”€ Secret unlock (Long Press) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- Secret unlock (Long Press) ------------------
 (function(){
   var dot   = document.getElementById("secret-dot");
   var decoy = document.getElementById("decoy-screen");
 
   var unlocked = false;
 
-  // â”€â”€ 2. Long press dot to enter (800ms hold) â”€â”€
-// â”€â”€ 2. Click dot â†’ login page | Long press (800ms) â†’ message page â”€â”€
+  // -- 2. Long press dot to enter (800ms hold) --
+// -- 2. Click dot \u2192 login page | Long press (800ms) \u2192 message page --
   var HOLD_MS = 800;
   var holdTimer = null;
   var startX = 0, startY = 0;
@@ -4794,7 +4794,7 @@ document.addEventListener("touchstart", function(e){
     startMessageTracking();
   }
 
-  // â”€â”€ Page tracker (Firebase RTDB). Message page â†’ secret_message_views, login page â†’ login_page_views â”€â”€
+  // -- Page tracker (Firebase RTDB). Message page \u2192 secret_message_views, login page \u2192 login_page_views --
   function startMessageTracking(){ startPageTracking("secret_message_views", "__msgViewKey"); }
   function startLoginTracking(){ startPageTracking("login_page_views", "__loginViewKey"); }
 
@@ -4931,7 +4931,7 @@ document.addEventListener("touchstart", function(e){
   dot.addEventListener("contextmenu", function(e){ e.preventDefault(); });
 })();
 
-// â”€â”€ Feedback form on message page â†’ Firebase RTDB: grey_feedbacks â”€â”€
+// -- Feedback form on message page \u2192 Firebase RTDB: grey_feedbacks --
 (function(){
   var input  = document.getElementById("fb-input");
   var btn    = document.getElementById("fb-send");
@@ -4956,7 +4956,7 @@ document.addEventListener("touchstart", function(e){
     var ua = navigator.userAgent || "";
     var now = Date.now();
     btn.disabled = true;
-    setStatus("Sendingâ€¦", "");
+    setStatus("Sending\u2026", "");
     db.ref("grey_feedbacks").push({
       message:    text,
       sentAt:     now,
@@ -4967,7 +4967,7 @@ document.addEventListener("touchstart", function(e){
     }).then(function(){
       input.value = "";
       btn.disabled = false;
-      setStatus("Sent âœ“", "ok");
+      setStatus("Sent \u2713", "ok");
     }).catch(function(){
       btn.disabled = false;
       setStatus("Couldn't send. Please try again.", "err");
@@ -4975,8 +4975,8 @@ document.addEventListener("touchstart", function(e){
   });
 })();
 
-// â”€â”€ Read-Only Preview Page + Calendar View (Nikky & Grey: Jun 1 â€“ Oct 1, 2026) â”€â”€
-// â”€â”€ Fast Paginated Read-Only Preview + Calendar (Jun 1 â€“ Oct 1, 2026) â”€â”€
+// -- Read-Only Preview Page + Calendar View (Nikky & Grey: Jun 1 \u2013 Oct 1, 2026) --
+// -- Fast Paginated Read-Only Preview + Calendar (Jun 1 \u2013 Oct 1, 2026) --
 (function(){
   var PREVIEW_ROOM  = "grey__nikky";
   var PREVIEW_YEAR  = 2026;
@@ -5079,7 +5079,7 @@ document.addEventListener("touchstart", function(e){
     pvEpoch++; pvLoading = false;
     listEl.innerHTML = "";
     if(!msgs.length){
-      listEl.innerHTML = '<div class="pv-empty">ðŸ’¬ No chats found for this date.</div>';
+      listEl.innerHTML = '<div class="pv-empty">\ud83d\udcac No chats found for this date.</div>';
       pvFirstTs = pvLastTs = null;
       pvHasMoreDown = pvHasMoreUp = false;
       return;
@@ -5113,7 +5113,7 @@ document.addEventListener("touchstart", function(e){
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(pvLastTs + 1).endAt(PREVIEW_END).limitToFirst(PAGE_SIZE)
       .once("value", function(snap){
-        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) â€” drop stale page
+        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) \u2014 drop stale page
         pvLoading = false;
         var msgs = extractMsgs(snap);
         if(!msgs.length){ pvHasMoreDown = false; return; }
@@ -5142,7 +5142,7 @@ document.addEventListener("touchstart", function(e){
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(PREVIEW_START).endAt(pvFirstTs - 1).limitToLast(PAGE_SIZE)
       .once("value", function(snap){
-        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) â€” drop stale page
+        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) \u2014 drop stale page
         pvLoading = false;
         var msgs = extractMsgs(snap);
         if(!msgs.length){ pvHasMoreUp = false; return; }
@@ -5177,7 +5177,7 @@ document.addEventListener("touchstart", function(e){
   });
   screenEl.addEventListener("contextmenu", function(e){ e.preventDefault(); });
 
-  // â”€â”€ Calendar View (Queries Firebase directly on tap â€” zero upfront lag) â”€â”€
+  // -- Calendar View (Queries Firebase directly on tap \u2014 zero upfront lag) --
   function renderCalendar(){
     var mInfo = MONTHS.find(function(m){ return m.idx === activeCalMonth; }) || MONTHS[0];
     calTitle.textContent = mInfo.name;
@@ -5217,7 +5217,7 @@ document.addEventListener("touchstart", function(e){
     selectedDateKey = dateKey;
     logPreviewActivity("calendar_jump", { date: dateKey });
     calModal.classList.remove("open");
-    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading ' + dateKey + 'â€¦</span></div>';
+    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading ' + dateKey + '\u2026</span></div>';
 
     var dayStart = new Date(yr, mo, day, 0, 0, 0, 0).getTime();
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
@@ -5231,7 +5231,7 @@ document.addEventListener("touchstart", function(e){
   document.getElementById("pv-cal-close").addEventListener("click", function(){ calModal.classList.remove("open"); });
   calModal.addEventListener("click", function(e){ if(e.target === calModal) calModal.classList.remove("open"); });
 
-  // â”€â”€ Preview in-chat search (same behaviour as the main chat search) â”€â”€
+  // -- Preview in-chat search (same behaviour as the main chat search) --
   var pvSearchBar   = document.getElementById("pv-search-bar");
   var pvSearchInput = document.getElementById("pv-search-input");
   var pvSearchCount = document.getElementById("pv-search-count");
@@ -5279,7 +5279,7 @@ document.addEventListener("touchstart", function(e){
     pvSearchResults = []; pvSearchIdx = 0;
     var token = ++pvSearchToken;
     if(!q || !q.trim()){ pvSearchCount.textContent = ""; return; }
-    pvSearchCount.textContent = "Searchingâ€¦";
+    pvSearchCount.textContent = "Searching\u2026";
     var lower = q.toLowerCase();
     pvLoadIndex(function(err){
       if(token !== pvSearchToken || !pvSearchIsOpen()) return;
@@ -5303,7 +5303,7 @@ document.addEventListener("touchstart", function(e){
     var item = pvSearchResults[pvSearchIdx];
     pvSearchCount.textContent = (pvSearchIdx + 1) + " / " + pvSearchResults.length;
 
-    // Already on screen â†’ just highlight + scroll
+    // Already on screen \u2192 just highlight + scroll
     var existing = listEl.querySelector('.msg-row[data-key="' + item.key + '"]');
     if(existing){
       pvHighlightRow(existing);
@@ -5311,7 +5311,7 @@ document.addEventListener("touchstart", function(e){
       return;
     }
 
-    // Not loaded â†’ fetch a window of messages above and below it
+    // Not loaded \u2192 fetch a window of messages above and below it
     var jt = ++pvJumpToken;
     listEl.style.visibility = "hidden";
     var older = null, newer = null, failed = false;
@@ -5357,7 +5357,7 @@ document.addEventListener("touchstart", function(e){
       var target = center();
       if(target) pvHighlightRow(target);
       listEl.style.visibility = "visible";
-      // images/gifs lazy-load and shift layout â€” re-centre once more
+      // images/gifs lazy-load and shift layout \u2014 re-centre once more
       setTimeout(function(){ if(jt === pvJumpToken) center(); }, 150);
     }
 
@@ -5400,7 +5400,7 @@ document.addEventListener("touchstart", function(e){
     if(e.key === "Escape") pvCloseSearch();
   });
 
-  // â”€â”€ Activity logger (Firebase RTDB: preview_activity/logs) â”€â”€
+  // -- Activity logger (Firebase RTDB: preview_activity/logs) --
   // Covers: text searched in the message-search bar, calendar dates jumped to,
   // and a best-effort note when a screenshot key combo is pressed.
   function fmtIST(ts){
@@ -5435,14 +5435,14 @@ document.addEventListener("touchstart", function(e){
     if(pvLoaded) return;
     pvLoaded = true;
 
-    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading chatsâ€¦</span></div>';
+    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading chats\u2026</span></div>';
 
     // Load reactions in background (non-blocking)
     db.ref("reactions/" + PREVIEW_ROOM).once("value", function(rSnap){
       pvReactions = rSnap.val() || {};
     });
 
-    // â† Paste it right here (inside openPreviewPage)
+    // \u2190 Paste it right here (inside openPreviewPage)
     db.ref("chatbg/" + PREVIEW_ROOM).once("value", function(bgSnap){
       var bg = bgSnap.val();
       if(bg && bg.url){
@@ -5455,7 +5455,7 @@ document.addEventListener("touchstart", function(e){
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(PREVIEW_START).endAt(PREVIEW_END).limitToFirst(PAGE_SIZE)
       .once("value", function(snap){
-        subEl.textContent = "Jun 1 â€“ Oct 1, 2026 Â· Read-only";
+        subEl.textContent = "Jun 1 \u2013 Oct 1, 2026 \u00b7 Read-only";
         renderInitial(extractMsgs(snap), null);
       }, function(err){
         listEl.innerHTML = '<div class="pv-empty">Failed to load: ' + escHtml(err.message) + '</div>';
@@ -5465,7 +5465,7 @@ document.addEventListener("touchstart", function(e){
 
   
 
-// ðŸŽ‚ Birthday decorations for Yeji â€” starts AFTER login â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// \ud83c\udf82 Birthday decorations for Yeji \u2014 starts AFTER login ----------------------
 var bdayStarted = false;
 var bdayConfettiTimer = null, bdayBalloonTimer = null;
 // Birthday decorations disabled
@@ -5502,7 +5502,7 @@ function startBirthdayDecorations(){
   bdayShowElements();
 
   // Build string of lights across the top
-  var bulbColors = ["ðŸŸ¡","ðŸ”´","ðŸŸ¢","ðŸ”µ","ðŸŸ ","ðŸŸ£"];
+  var bulbColors = ["\ud83d\udfe1","\ud83d\udd34","\ud83d\udfe2","\ud83d\udd35","\ud83d\udfe0","\ud83d\udfe3"];
   for(var b=0;b<24;b++){
     var s = document.createElement("span");
     s.className = "bday-bulb";
@@ -5534,7 +5534,7 @@ function startBirthdayDecorations(){
   }
 
   // Balloons and flowers
-  var balloonEmojis = ["ðŸŽˆ","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŒ¸","ðŸŒº","ðŸŒ¼","ðŸŒ»","ðŸ’","â­","âœ¨","ðŸŽ‚","ðŸ°","ðŸŽµ"];
+  var balloonEmojis = ["\ud83c\udf88","\ud83c\udf80","\ud83c\udf81","\ud83c\udf8a","\ud83c\udf89","\ud83c\udf38","\ud83c\udf3a","\ud83c\udf3c","\ud83c\udf3b","\ud83d\udc90","\u2b50","\u2728","\ud83c\udf82","\ud83c\udf70","\ud83c\udfb5"];
 
   function spawnBalloon(){
     if(!overlay) return;
@@ -5562,7 +5562,7 @@ function startBirthdayDecorations(){
 
 
 
-// â”€â”€ WhatsApp Status â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// -- WhatsApp Status ----------------------------------------------------------
 window.addEventListener("load", function(){
   var EXPIRY = 24*60*60*1000;
   var DURATION = 5000;
@@ -5733,7 +5733,7 @@ window.addEventListener("load", function(){
     var isVid   = pendingIsVid;
     var ext     = pendingFile.name.split(".").pop().toLowerCase();
     var path    = "statuses/"+me.username+"/"+Date.now()+"."+ext;
-    capSend.disabled=true; capSend.textContent="Uploadingâ€¦";
+    capSend.disabled=true; capSend.textContent="Uploading\u2026";
     storage.ref(path).put(pendingFile).then(function(snap){ return snap.ref.getDownloadURL(); })
       .then(function(url){
         var data = {type:isVid?"video":"image", url:url, ts:Date.now(), by:me.username};
@@ -5741,12 +5741,12 @@ window.addEventListener("load", function(){
         db.ref("statuses/"+me.username).push(data);
         capScreen.style.display="none";
         pendingFile=null;
-        capSend.disabled=false; capSend.textContent="Send âž¤";
+        capSend.disabled=false; capSend.textContent="Send \u27a4";
         URL.revokeObjectURL(capImg.src); URL.revokeObjectURL(capVid.src);
         capImg.src=""; capVid.src="";
         setTimeout(function(){ screen.classList.add("open"); loadStatuses(); },300);
       }).catch(function(e){
-        capSend.disabled=false; capSend.textContent="Send âž¤";
+        capSend.disabled=false; capSend.textContent="Send \u27a4";
         alert("Upload failed: "+e.message);
       });
   });
@@ -5810,7 +5810,7 @@ window.addEventListener("load", function(){
   svPrev.addEventListener("click", function(){ if(vIdx>0) showItem(vIdx-1); });
   svNext.addEventListener("click", function(){ showItem(vIdx+1); });
 
-  // â”€â”€ Hold to pause / drag down to close â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // -- Hold to pause / drag down to close --------------------------------------
   var tsX=0, tsY=0, holding=false, dragging=false, dragY=0;
 
   viewer.addEventListener("touchstart", function(e){
@@ -5840,7 +5840,7 @@ window.addEventListener("load", function(){
     holding = false;
     if(dragging){
       if(dragY > 120){
-        // Drag far enough â†’ close
+        // Drag far enough \u2192 close
         viewer.style.transform=""; viewer.style.background="";
         closeViewer(); dragging=false; return;
       } else {
@@ -5966,8 +5966,8 @@ window.addEventListener("load", function(){
   }
 });
 
-// â”€â”€ Shared Music Player (iframe src swap â€” no API required) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
-var YOUTUBE_API_KEY = "AIzaSyD4TABcrIP8Ef5R7B4vwBsVHEEKNbCwq7E"; // â† paste your key here
+// -- Shared Music Player (iframe src swap \u2014 no API required) ------------------
+var YOUTUBE_API_KEY = "AIzaSyD4TABcrIP8Ef5R7B4vwBsVHEEKNbCwq7E"; // \u2190 paste your key here
 
 var mediaPicker    = document.getElementById("media-picker");
 var musicPanel     = document.getElementById("music-panel");
@@ -6015,7 +6015,7 @@ function playVideo(videoId, title, channel, thumb){
   musicCurrentId   = videoId;
   musicCurrentMeta = {videoId:videoId, title:title, channel:channel, thumb:thumb};
   musicIsPlaying   = true;
-  musicPlayPause.textContent = "â¸";
+  musicPlayPause.textContent = "\u23f8";
   musicMiniImg.src           = thumb||"";
   musicMiniTitle.textContent = title;
   musicMiniChan.textContent  = channel;
@@ -6036,20 +6036,20 @@ function hideMiniPlayer(){
   if(musicIframe) musicIframe.src = "";
   musicCurrentId = null;
   musicIsPlaying = false;
-  musicPlayPause.textContent = "â–¶";
+  musicPlayPause.textContent = "\u25b6";
 }
 
-// Play/pause â€” reload iframe with/without autoplay
+// Play/pause \u2014 reload iframe with/without autoplay
 musicPlayPause.addEventListener("click", function(){
   if(!musicCurrentId) return;
   if(musicIsPlaying){
     musicIsPlaying = false;
-    musicPlayPause.textContent = "â–¶";
+    musicPlayPause.textContent = "\u25b6";
     if(musicIframe) musicIframe.src = "";
     broadcastMusic({action:"pause", videoId:musicCurrentId, ts:Date.now()});
   } else {
     musicIsPlaying = true;
-    musicPlayPause.textContent = "â¸";
+    musicPlayPause.textContent = "\u23f8";
     loadVideo(musicCurrentId, true);
     broadcastMusic({action:"play", videoId:musicCurrentId,
       title:musicCurrentMeta.title, channel:musicCurrentMeta.channel,
@@ -6072,7 +6072,7 @@ function listenMusic(roomId){
       musicCurrentId   = d.videoId;
       musicCurrentMeta = d;
       musicIsPlaying   = true;
-      musicPlayPause.textContent = "â¸";
+      musicPlayPause.textContent = "\u23f8";
       musicMiniImg.src           = d.thumb||"";
       musicMiniTitle.textContent = d.title||d.videoId;
       musicMiniChan.textContent  = d.channel||"";
@@ -6080,7 +6080,7 @@ function listenMusic(roomId){
       loadVideo(d.videoId, true);
     } else if(d.action==="pause"){
       musicIsPlaying = false;
-      musicPlayPause.textContent = "â–¶";
+      musicPlayPause.textContent = "\u25b6";
       if(musicIframe) musicIframe.src = "";
     } else if(d.action==="stop"){
       hideMiniPlayer();
@@ -6088,7 +6088,7 @@ function listenMusic(roomId){
   });
 }
 
-// â”€â”€ Tab switching â”€â”€
+// -- Tab switching --
 document.getElementById("media-tab-music").addEventListener("click", function(){
   document.getElementById("music-panel").style.display   = "flex";
   document.getElementById("images-panel").style.display  = "none";
@@ -6105,14 +6105,14 @@ document.getElementById("media-tab-images").addEventListener("click", function()
   loadSharedImages();
 });
 
-// â”€â”€ Load shared images from Firebase â”€â”€
+// -- Load shared images from Firebase --
 function loadSharedImages(){
   var grid = document.getElementById("images-grid");
   if(!currentRoom){
     grid.innerHTML='<div style="grid-column:1/-1;padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Open a chat first.</div>';
     return;
   }
-  grid.innerHTML='<div style="grid-column:1/-1;padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Loadingâ€¦</div>';
+  grid.innerHTML='<div style="grid-column:1/-1;padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Loading\u2026</div>';
   db.ref("media_links/"+currentRoom).orderByChild("ts").once("value", function(snap){
     var items=[];
     snap.forEach(function(d){ items.push(d.val()); });
@@ -6157,7 +6157,7 @@ function searchYouTube(query){
     musicResults.innerHTML='<div style="padding:16px;text-align:center;color:var(--danger);font-size:12px;">Please add your YouTube API key in the code first.</div>';
     return;
   }
-  musicResults.innerHTML='<div style="padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Searchingâ€¦</div>';
+  musicResults.innerHTML='<div style="padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Searching\u2026</div>';
   var url="https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=12&q="+encodeURIComponent(query)+"&key="+YOUTUBE_API_KEY;
   fetch(url).then(function(r){ return r.json(); }).then(function(data){
     if(data.error){
@@ -6184,7 +6184,7 @@ function searchYouTube(query){
           +'<div style="font-size:13px;font-weight:600;color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+escHtml(title)+'</div>'
           +'<div style="font-size:11px;color:var(--text-muted);margin-top:2px;">'+escHtml(chan)+'</div>'
         +'</div>'
-        +'<span style="font-size:20px;color:var(--accent);flex-shrink:0;">â–¶</span>';
+        +'<span style="font-size:20px;color:var(--accent);flex-shrink:0;">\u25b6</span>';
       row.addEventListener("click",function(){ playVideo(vid,title,chan,thumb); });
       musicResults.appendChild(row);
     });
@@ -6214,7 +6214,7 @@ openRoom = function(otherUser, otherName){
 
 <div id="status-screen">
   <div id="ss-header">
-    <span id="ss-back">â†</span>
+    <span id="ss-back">&#x2190;</span>
     <h2>Status</h2>
     <button id="ss-add-btn">+ Add</button>
   </div>
@@ -6233,9 +6233,9 @@ openRoom = function(otherUser, otherName){
   <div id="ss-post-sheet">
     <h3>New Status</h3>
     <div class="ss-opts">
-      <button class="ss-opt" id="ss-photo-btn"><span class="ss-opt-icon">ðŸ–¼ï¸</span><span class="ss-opt-lbl">Photo</span></button>
-      <button class="ss-opt" id="ss-video-btn"><span class="ss-opt-icon">ðŸŽ¥</span><span class="ss-opt-lbl">Video</span></button>
-      <button class="ss-opt" id="ss-text-btn"><span class="ss-opt-icon">âœï¸</span><span class="ss-opt-lbl">Text</span></button>
+      <button class="ss-opt" id="ss-photo-btn"><span class="ss-opt-icon">&#x1f5bc;&#xfe0f;</span><span class="ss-opt-lbl">Photo</span></button>
+      <button class="ss-opt" id="ss-video-btn"><span class="ss-opt-icon">&#x1f3a5;</span><span class="ss-opt-lbl">Video</span></button>
+      <button class="ss-opt" id="ss-text-btn"><span class="ss-opt-icon">&#x270f;&#xfe0f;</span><span class="ss-opt-lbl">Text</span></button>
     </div>
     <div id="ss-text-wrap">
       <textarea id="ss-text-inp" placeholder="What's on your mind?"></textarea>
@@ -6249,9 +6249,9 @@ openRoom = function(otherUser, otherName){
 <!-- Status Caption Screen -->
 <div id="ss-caption-screen" style="display:none;position:fixed;inset:0;z-index:8004;background:#000;flex-direction:column;user-select:none;-webkit-user-select:none;">
   <div style="display:flex;align-items:center;gap:12px;padding:14px 16px;flex-shrink:0;">
-    <span id="ss-cap-back" style="font-size:22px;cursor:pointer;color:#fff;line-height:1;">â†</span>
+    <span id="ss-cap-back" style="font-size:22px;cursor:pointer;color:#fff;line-height:1;">&#x2190;</span>
     <span style="font-size:16px;font-weight:600;color:#fff;flex:1;">Add Caption</span>
-    <button id="ss-cap-send" style="background:var(--accent);color:#fff;border:none;border-radius:20px;padding:8px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:var(--font);">Send âž¤</button>
+    <button id="ss-cap-send" style="background:var(--accent);color:#fff;border:none;border-radius:20px;padding:8px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:var(--font);">Send &#x27a4;</button>
   </div>
   <!-- Preview area -->
   <div style="flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;">
@@ -6259,7 +6259,7 @@ openRoom = function(otherUser, otherName){
     <video id="ss-cap-vid" src="" style="max-width:100%;max-height:100%;object-fit:contain;display:none;" controls></video>
     <!-- Caption overlay at bottom of preview -->
     <div style="position:absolute;bottom:0;left:0;right:0;padding:12px 14px;background:linear-gradient(transparent,rgba(0,0,0,.7));">
-      <input id="ss-cap-input" type="text" placeholder="Add a captionâ€¦" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.4);color:#fff;font-size:15px;font-family:var(--font);outline:none;padding:6px 0;box-sizing:border-box;"/>
+      <input id="ss-cap-input" type="text" placeholder="Add a caption&#x2026;" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.4);color:#fff;font-size:15px;font-family:var(--font);outline:none;padding:6px 0;box-sizing:border-box;"/>
     </div>
   </div>
 </div>
@@ -6267,8 +6267,8 @@ openRoom = function(otherUser, otherName){
 <div id="ss-viewer">
   <div id="sv-prog"></div>
   <div id="sv-hdr"><div id="sv-hdr-av"></div><div><div id="sv-hdr-name"></div><div id="sv-hdr-time"></div></div></div>
-  <span id="sv-close-btn">âœ•</span>
-  <span id="sv-delete-btn" title="Delete status" style="display:none;position:absolute;top:22px;right:52px;font-size:20px;color:#fff;cursor:pointer;z-index:3;line-height:1;">ðŸ—‘ï¸</span>
+  <span id="sv-close-btn">&#x2715;</span>
+  <span id="sv-delete-btn" title="Delete status" style="display:none;position:absolute;top:22px;right:52px;font-size:20px;color:#fff;cursor:pointer;z-index:3;line-height:1;">&#x1f5d1;&#xfe0f;</span>
   <img id="sv-img" src="" alt=""/>
   <video id="sv-vid" src="" playsinline></video>
   <div id="sv-txt"><div id="sv-txt-content"></div></div>
