@@ -14,7 +14,7 @@
   --text-muted:#484f58;--accent:#3b82f6;--accent-hover:#60a5fa;
   --green:#22c55e;--tick:#93c5fd;--danger:#ef4444;
   --font:'Segoe UI',system-ui,sans-serif;
-  /* 🎂 Birthday theme */
+  /* ðŸŽ‚ Birthday theme */
   --bday-pink:#ff6eb4;
   --bday-purple:#c084fc;
   --bday-yellow:#fbbf24;
@@ -23,13 +23,13 @@
 }
 html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:var(--text-primary);overflow:hidden;max-width:100%;}
 
-/* ── Birthday background overlay ── */
+/* â”€â”€ Birthday background overlay â”€â”€ */
 #bday-overlay{
   position:fixed;inset:0;pointer-events:none;z-index:99998;overflow:hidden;
   background:transparent;
 }
 
-/* ── Birthday banner ── */
+/* â”€â”€ Birthday banner â”€â”€ */
 #bday-banner,#bday-title,#bday-lights,.bday-corner,#bday-overlay{
   display:none;
 }
@@ -50,7 +50,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   box-shadow:0 0 0 2px rgba(255,110,180,.4), 0 0 25px rgba(255,110,180,.12);
 }
 
-/* ── Confetti particles ── */
+/* â”€â”€ Confetti particles â”€â”€ */
 .bday-confetti{
   position:absolute;
   width:8px;height:8px;
@@ -64,7 +64,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   100%{transform:translateY(105vh) rotate(720deg); opacity:0;}
 }
 
-/* ── Floating balloons ── */
+/* â”€â”€ Floating balloons â”€â”€ */
 .bday-balloon{
   position:absolute;
   font-size:28px;
@@ -79,7 +79,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   100%{transform:translateY(-10vh) rotate(5deg);  opacity:0;}
 }
 
-/* ── Corner flowers ── */
+/* â”€â”€ Corner flowers â”€â”€ */
 .bday-corner{
   position:fixed;font-size:32px;pointer-events:none;z-index:2;
   animation:bdayCornerPulse 2.5s ease-in-out infinite;
@@ -90,7 +90,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   50%    {transform:scale(1.15) rotate(8deg);}
 }
 
-/* ── Top edge string of lights ── */
+/* â”€â”€ Top edge string of lights â”€â”€ */
 #bday-lights{
   position:fixed;top:5px;left:0;right:0;z-index:3;
   pointer-events:none;
@@ -110,7 +110,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   to  {opacity:1;  filter:drop-shadow(0 0 10px currentColor);}
 }
 
-/* Sidebar left edge glow — use box-shadow only, don't touch background */
+/* Sidebar left edge glow â€” use box-shadow only, don't touch background */
 #sidebar{
   box-shadow:2px 0 20px rgba(255,110,180,.15),inset -1px 0 0 rgba(255,110,180,.3);
 }
@@ -127,12 +127,12 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   border-top:1px solid rgba(255,110,180,.18) !important;
 }
 
-/* Message bubbles — mine get a pink shimmer */
+/* Message bubbles â€” mine get a pink shimmer */
 .msg-row.mine .bubble{
   box-shadow:0 0 12px rgba(255,110,180,.15);
 }
 
-/* 🎂 Birthday title decoration */
+/* ðŸŽ‚ Birthday title decoration */
 #bday-title{
   position:fixed;top:8px;left:50%;transform:translateX(-50%);
   z-index:3;pointer-events:none;
@@ -148,12 +148,12 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 
 
-/* ── Spinner ── */
+/* â”€â”€ Spinner â”€â”€ */
 #loading-screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;background:var(--bg-base);z-index:999;color:var(--text-secondary);font-size:14px;}
 .spinner{width:34px;height:34px;border:3px solid var(--border);border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite;}
 @keyframes spin{to{transform:rotate(360deg);}}
 
-/* ── Auth ── */
+/* â”€â”€ Auth â”€â”€ */
 #auth-screen{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:var(--bg-base);z-index:200;}
 .auth-card{background:var(--bg-sidebar);border:1px solid var(--border);border-radius:16px;padding:36px 32px;width:min(400px,94vw);display:flex;flex-direction:column;gap:13px;}
 .auth-logo{display:flex;align-items:center;gap:11px;}
@@ -171,7 +171,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .btn-primary{background:var(--accent);color:#fff;}
 .auth-error{font-size:12.5px;color:var(--danger);min-height:16px;}
 
-/* ── App layout ── */
+/* â”€â”€ App layout â”€â”€ */
 #app-screen{
   position:fixed;inset:0;
   display:none;          /* shown as flex when logged in */
@@ -179,7 +179,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   overflow:hidden;
 }
 
-/* ── Sidebar ── */
+/* â”€â”€ Sidebar â”€â”€ */
 #sidebar{
   width:280px;flex-shrink:0;
   height:100%;
@@ -214,7 +214,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .empty-state{display:flex;flex-direction:column;align-items:center;padding:40px 16px;color:var(--text-muted);gap:9px;font-size:13px;text-align:center;}
 .empty-icon{font-size:36px;opacity:.35;}
 
-/* ── Chat area ── */
+/* â”€â”€ Chat area â”€â”€ */
 #chat-area{
   flex:1;
   min-width:0;
@@ -249,7 +249,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .placeholder-icon{font-size:52px;opacity:.25;}
 
 /* Messages area */
-/* ── Chat background image ── */
+/* â”€â”€ Chat background image â”€â”€ */
 #chat-view-active{
   flex:1;
   display:none;
@@ -258,7 +258,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   min-height:0;
   position:relative;
 }
-/* Background image layer — set dynamically via Firebase */
+/* Background image layer â€” set dynamically via Firebase */
 #chat-view-active.has-bg::before{
   content:"";
   position:absolute;
@@ -388,7 +388,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .e{font-size:22px;cursor:pointer;text-align:center;padding:4px 2px;border-radius:6px;transition:background .1s;line-height:1.3;}
 .e:hover{background:var(--bg-hover);}
 
-/* ── Mobile ── */
+/* â”€â”€ Mobile â”€â”€ */
 @media(max-width:680px){
   #sidebar{position:absolute;top:0;left:0;width:85vw;max-width:300px;height:100%;z-index:20;}
   #sidebar:not(.open){transform:translateX(-100%);}
@@ -400,7 +400,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 *{scrollbar-width:thin;scrollbar-color:var(--border) transparent;}
 
-/* ── Decoy screen ── */
+/* â”€â”€ Decoy screen â”€â”€ */
 #decoy-screen{
   position:fixed;inset:0;
   background:#fff;
@@ -480,7 +480,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   letter-spacing:.5px;
 }
 
-/* ── Delete context menu ── */
+/* â”€â”€ Delete context menu â”€â”€ */
 #del-menu{
   position:fixed;z-index:99998;
   background:#1e293b;border:1px solid #334155;
@@ -498,7 +498,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 .del-menu-item:hover{background:#2d3f55;}
 
-/* ── Typing indicator ── */
+/* â”€â”€ Typing indicator â”€â”€ */
 #typing-indicator{
   font-size:12px;
   color:var(--text-secondary);
@@ -526,7 +526,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .typing-dots span:nth-child(3){animation-delay:.4s;}
 @keyframes tdot{0%,80%,100%{transform:scale(.7);opacity:.4;}40%{transform:scale(1);opacity:1;}}
 
-/* ── GIF button & panel ── */
+/* â”€â”€ GIF button & panel â”€â”€ */
 .gif-btn{
   background:transparent;border:none;
   color:var(--text-secondary);
@@ -607,7 +607,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   #fmt-help-panel{left:6px;width:calc(100vw - 12px);}
 }
 
-/* ── Image send ── */
+/* â”€â”€ Image send â”€â”€ */
 .img-btn{background:transparent;color:var(--text-secondary);font-size:20px;border-radius:50%;border:none;width:32px;height:32px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:color .15s;padding:0;}
 .img-btn:hover{color:var(--text-primary);}
 #img-file-input{display:none;}
@@ -626,7 +626,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .msg-audio-wrap audio{height:34px;flex:1;min-width:0;}
 .msg-audio-wrap audio::-webkit-media-controls-panel{background:rgba(255,255,255,.08);}
 
-/* ── Text formatting commands ── */
+/* â”€â”€ Text formatting commands â”€â”€ */
 .fmt-bold{font-weight:700;}
 .fmt-italic{font-style:italic;}
 .fmt-strike{text-decoration:line-through;opacity:.75;}
@@ -691,7 +691,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   padding:6px 10px;background:var(--bg-bubble-me);border-radius:12px;
 }
 
-/* ── Link rendering & preview ── */
+/* â”€â”€ Link rendering & preview â”€â”€ */
 .bubble-text a{
   color:#93c5fd;text-decoration:underline;word-break:break-all;
 }
@@ -716,7 +716,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .link-preview-desc{font-size:12px;color:var(--text-secondary);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 .link-preview-url{font-size:11px;color:#93c5fd;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
-/* ── Reply bar ── */
+/* â”€â”€ Reply bar â”€â”€ */
 #reply-bar{
   display:none;align-items:center;gap:10px;
   padding:7px 14px;background:var(--bg-input);
@@ -834,7 +834,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 .presence-dot.online{background:#22c55e;}
 
-/* ── WhatsApp-style reaction picker bottom sheet ── */
+/* â”€â”€ WhatsApp-style reaction picker bottom sheet â”€â”€ */
 #react-picker{display:none;position:fixed;inset:0;z-index:999998;}
 #rp-overlay{position:absolute;inset:0;background:rgba(0,0,0,.5);}
 #rp-sheet{
@@ -888,13 +888,13 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   -webkit-touch-callout:none;
 }
 
-/* ── Message long-press highlight ── */
+/* â”€â”€ Message long-press highlight â”€â”€ */
 .msg-row.highlighted{
   background:rgba(255,255,255,.1);
   border-radius:6px;
   transition:background .15s;
 }
-/* ── Message long-press highlight ── */
+/* â”€â”€ Message long-press highlight â”€â”€ */
 .msg-row.highlighted{
   background:rgba(255,255,255,.08);
   border-radius:8px;
@@ -923,7 +923,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .ctx-action:hover,.ctx-action:active{background:rgba(255,255,255,.12);transform:scale(1.15);}
 .ctx-action.danger:hover,.ctx-action.danger:active{background:rgba(248,113,113,.15);}
 
-/* ── Reactions — WhatsApp style ── */
+/* â”€â”€ Reactions â€” WhatsApp style â”€â”€ */
 .msg-row{ position:relative; }
 .msg-row.has-reaction{ margin-bottom:28px; }
 
@@ -959,7 +959,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .reaction-pill.mine-reacted{ background:#1a3a5c; border-color:var(--accent); }
 .reaction-count{ font-size:10px; color:#aaa; font-weight:600; }
 
-/* ── Unread badge ── */
+/* â”€â”€ Unread badge â”€â”€ */
 .unread-badge{
   min-width:18px;height:18px;
   background:var(--accent);
@@ -981,7 +981,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   .bubble-text{user-select:text;-webkit-user-select:text;}
 }
 
-/* ── In-chat search ── */
+/* â”€â”€ In-chat search â”€â”€ */
 .msg-highlight{
   background:rgba(250,204,21,.35) !important;
   border-radius:3px;
@@ -993,7 +993,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 #chat-search-input:focus,#pv-search-input:focus{ border-color:var(--accent); }
 
-/* ── Love Stats ── */
+/* â”€â”€ Love Stats â”€â”€ */
 .stats-card{background:rgba(255,255,255,.05);border:1px solid rgba(240,171,252,.15);border-radius:16px;padding:20px;margin-bottom:16px;}
 .stats-card h3{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#c084fc;margin-bottom:14px;font-weight:600;}
 .stats-name{font-size:15px;font-weight:600;color:#f0abfc;}
@@ -1005,7 +1005,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 .astro-sign{font-size:32px;line-height:1;}
 .compat-ring{width:100px;height:100px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#fff;margin:0 auto 8px;position:relative;}
 
-/* ── Chat loading overlay ── */
+/* â”€â”€ Chat loading overlay â”€â”€ */
 #chat-loading-overlay{
   position:absolute;inset:0;
   background:var(--bg-chat);
@@ -1017,7 +1017,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 }
 #chat-loading-overlay.show{ display:flex; }
 
-/* ── WhatsApp Status ── */
+/* â”€â”€ WhatsApp Status â”€â”€ */
 #status-fab{position:fixed;bottom:20px;right:20px;width:54px;height:54px;border-radius:50%;background:var(--accent);color:#fff;font-size:24px;display:none;align-items:center;justify-content:center;cursor:pointer;z-index:8000;box-shadow:0 4px 16px rgba(59,130,246,.55);border:none;transition:transform .15s,background .15s;}
 #status-fab:hover{background:var(--accent-hover);transform:scale(1.07);}
 #status-screen{position:fixed;inset:0;z-index:8001;background:var(--bg-base);display:none;flex-direction:column;user-select:none;-webkit-user-select:none;}
@@ -1074,7 +1074,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 
 
 
-/* ── Read-only Chat Preview Screen ── */
+/* â”€â”€ Read-only Chat Preview Screen â”€â”€ */
 #preview-screen{
   position:fixed;inset:0;z-index:10000;
   background:var(--bg-chat);color:var(--text-primary);
@@ -1152,7 +1152,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   gap:10px;color:var(--text-muted);font-size:13.5px;text-align:center;padding:30px;
 }
 
-/* ── Calendar Modal ── */
+/* â”€â”€ Calendar Modal â”€â”€ */
 #pv-cal-modal{
   position:fixed;inset:0;z-index:10001;
   background:rgba(0,0,0,.72);
@@ -1207,9 +1207,9 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <body>
 
 
-<!-- ── DECOY SCREEN ── -->
+<!-- â”€â”€ DECOY SCREEN â”€â”€ -->
 <div id="decoy-screen">
-  <div class="decoy-icon">🌐</div>
+  <div class="decoy-icon">ðŸŒ</div>
   <div class="decoy-title">This site can't be reached</div>
   <div class="decoy-sub">The connection was reset. Check your internet and try again.</div>
   <button class="decoy-reload" onclick="location.reload()">Reload</button>
@@ -1230,31 +1230,31 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <div id="secret-dot" title=""></div>
 
 
-  <!-- Read-Only Chat Preview Screen (Jun 1 – Oct 1, 2026) -->
+  <!-- Read-Only Chat Preview Screen (Jun 1 â€“ Oct 1, 2026) -->
 <div id="preview-screen">
   <div class="pv-header">
     <div class="pv-av">NG</div>
     <div class="pv-info">
       <div class="pv-title">Nikky &amp; Grey <span class="pv-badge">Preview</span></div>
-      <div class="pv-sub" id="pv-subtitle">Jun 1 – Oct 1, 2026 · Read-only</div>
+      <div class="pv-sub" id="pv-subtitle">Jun 1 â€“ Oct 1, 2026 Â· Read-only</div>
     </div>
-    <button class="icon-btn" id="pv-open-search" title="Search" style="flex-shrink:0;">🔍</button>
-    <button class="pv-cal-btn" id="pv-open-cal">📅 Calendar</button>
+    <button class="icon-btn" id="pv-open-search" title="Search" style="flex-shrink:0;">ðŸ”</button>
+    <button class="pv-cal-btn" id="pv-open-cal">ðŸ“… Calendar</button>
   </div>
   <!-- Preview in-chat search bar (same behaviour as main chat search) -->
   <div id="pv-search-bar" style="display:none;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;background:var(--bg-sidebar);border-bottom:1px solid var(--border);flex-shrink:0;">
-    <input id="pv-search-input" placeholder="Search messages…" autocomplete="off" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);user-select:text;-webkit-user-select:text;"/>
+    <input id="pv-search-input" placeholder="Search messagesâ€¦" autocomplete="off" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);user-select:text;-webkit-user-select:text;"/>
     <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:auto;">
       <span id="pv-search-count" style="font-size:12px;color:var(--text-muted);white-space:nowrap;"></span>
-      <button class="icon-btn" id="pv-search-prev" title="Previous">↑</button>
-      <button class="icon-btn" id="pv-search-next" title="Next">↓</button>
-      <button class="icon-btn" id="pv-search-close" title="Close">✕</button>
+      <button class="icon-btn" id="pv-search-prev" title="Previous">â†‘</button>
+      <button class="icon-btn" id="pv-search-next" title="Next">â†“</button>
+      <button class="icon-btn" id="pv-search-close" title="Close">âœ•</button>
     </div>
   </div>
   <div id="pv-messages">
-    <div class="pv-empty"><div class="spinner"></div><span>Loading chats…</span></div>
+    <div class="pv-empty"><div class="spinner"></div><span>Loading chatsâ€¦</span></div>
   </div>
-  <div class="pv-readonly-bar">🔒 Preview only — editing and messaging are disabled</div>
+  <div class="pv-readonly-bar">ðŸ”’ Preview only â€” editing and messaging are disabled</div>
 </div>
 
 <!-- Preview Calendar Modal -->
@@ -1262,7 +1262,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   <div class="pv-cal-card">
     <div class="pv-cal-top">
       <h3 id="pv-cal-title">June 2026</h3>
-      <button class="icon-btn" id="pv-cal-close" title="Close">✕</button>
+      <button class="icon-btn" id="pv-cal-close" title="Close">âœ•</button>
     </div>
     <div class="pv-cal-months" id="pv-cal-months"></div>
     <div class="pv-cal-weekdays">
@@ -1271,31 +1271,31 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
     <div class="pv-cal-grid" id="pv-cal-grid"></div>
     <div class="pv-cal-legend">
       <span id="pv-cal-stats">Tap a highlighted date to jump</span>
-      <span>Jun 1 – Oct 1, 2026</span>
+      <span>Jun 1 â€“ Oct 1, 2026</span>
     </div>
   </div>
 </div>
 
 <!-- Fullscreen image viewer -->
 <div id="img-viewer">
-  <span id="img-viewer-close">✕</span>
+  <span id="img-viewer-close">âœ•</span>
   <img id="img-viewer-img" src="" alt=""/>
-  <div id="img-viewer-hint">Pinch or double-tap to zoom · Drag down to close</div>
+  <div id="img-viewer-hint">Pinch or double-tap to zoom Â· Drag down to close</div>
 </div>
 
-<div id="del-menu"><div class="del-menu-item" id="del-btn">🗑️ Delete message</div></div>
+<div id="del-menu"><div class="del-menu-item" id="del-btn">ðŸ—‘ï¸ Delete message</div></div>
 <div id="ctx-menu">
   <div class="ctx-emoji-row">
-    <span class="ctx-emoji" data-emoji="🥰">🥰</span>
-    <span class="ctx-emoji" data-emoji="😂">😂</span>
-    <span class="ctx-emoji" data-emoji="😏">😏</span>
-    <span class="ctx-emoji" data-emoji="💦">💦</span>
-    <span class="ctx-emoji" data-emoji="🍑">🍑</span>
-    <span class="ctx-emoji" data-emoji="🍆">🍆</span>
-    <span class="ctx-emoji" id="ctx-more-emoji" style="font-size:18px;color:var(--text-secondary);">＋</span>
+    <span class="ctx-emoji" data-emoji="ðŸ¥°">ðŸ¥°</span>
+    <span class="ctx-emoji" data-emoji="ðŸ˜‚">ðŸ˜‚</span>
+    <span class="ctx-emoji" data-emoji="ðŸ˜">ðŸ˜</span>
+    <span class="ctx-emoji" data-emoji="ðŸ’¦">ðŸ’¦</span>
+    <span class="ctx-emoji" data-emoji="ðŸ‘">ðŸ‘</span>
+    <span class="ctx-emoji" data-emoji="ðŸ†">ðŸ†</span>
+    <span class="ctx-emoji" id="ctx-more-emoji" style="font-size:18px;color:var(--text-secondary);">ï¼‹</span>
     <span class="ctx-divider">|</span>
-    <span class="ctx-action" id="ctx-edit" title="Edit">✏️</span>
-    <span class="ctx-action danger" id="ctx-delete" title="Delete">🗑️</span>
+    <span class="ctx-action" id="ctx-edit" title="Edit">âœï¸</span>
+    <span class="ctx-action danger" id="ctx-delete" title="Delete">ðŸ—‘ï¸</span>
   </div>
 </div>
 
@@ -1303,14 +1303,14 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <!-- Loading -->
 <div id="loading-screen">
   <div class="spinner"></div>
-  <span>Connecting…</span>
+  <span>Connectingâ€¦</span>
 </div>
 
 <!-- Auth -->
 <div id="auth-screen">
   <div class="auth-card">
     <div class="auth-logo">
-      <div class="auth-logo-icon">💬</div>
+      <div class="auth-logo-icon">ðŸ’¬</div>
       <h1>ForYou</h1>
     </div>
     <p class="auth-sub">Real-time messaging. No email needed.</p>
@@ -1344,14 +1344,14 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
     <div style="max-width:480px;margin:0 auto;">
       <!-- Header -->
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;">
-        <button id="btn-close-stats" style="background:transparent;border:none;color:#e879f9;font-size:22px;cursor:pointer;">←</button>
-        <h2 style="color:#f0abfc;font-size:20px;font-weight:700;letter-spacing:.5px;">💕 Love Stats</h2>
+        <button id="btn-close-stats" style="background:transparent;border:none;color:#e879f9;font-size:22px;cursor:pointer;">â†</button>
+        <h2 style="color:#f0abfc;font-size:20px;font-weight:700;letter-spacing:.5px;">ðŸ’• Love Stats</h2>
         <div style="width:32px;"></div>
       </div>
       <!-- Loading state -->
       <div id="stats-loading" style="text-align:center;padding:60px 0;color:#c084fc;font-size:14px;">
-        <div style="font-size:48px;margin-bottom:16px;">💝</div>
-        <div>Calculating your love…</div>
+        <div style="font-size:48px;margin-bottom:16px;">ðŸ’</div>
+        <div>Calculating your loveâ€¦</div>
       </div>
       <!-- Stats content -->
       <div id="stats-content" style="display:none;"></div>
@@ -1365,15 +1365,14 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
         <div class="user-av" id="user-av"></div>
         <span id="user-display-name"></span>
       </div>
-      <button class="icon-btn" id="btn-love-stats" title="Love Stats">👩‍❤️‍💋‍👨</button>
-      <button class="icon-btn" id="btn-signout" title="Sign out">⏻</button>
+      <button class="icon-btn" id="btn-signout" title="Sign out">â»</button>
     </div>
     <div class="search-wrap">
-      <input class="search-input" id="search-input" placeholder="Search users…"/>
+      <input class="search-input" id="search-input" placeholder="Search usersâ€¦"/>
     </div>
     <div class="rooms-label">People</div>
     <div id="rooms-list">
-      <div class="empty-state"><div class="empty-icon">👤</div><span>Loading…</span></div>
+      <div class="empty-state"><div class="empty-icon">ðŸ‘¤</div><span>Loadingâ€¦</span></div>
     </div>
   </div>
 
@@ -1381,43 +1380,43 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
   <div id="chat-area">
 
     <div class="chat-header">
-      <button class="icon-btn" id="back-btn">←</button>
+      <button class="icon-btn" id="back-btn">â†</button>
       <div class="header-room-av" id="chat-av"></div>
       <div class="chat-header-info">
         <div id="room-name">Select a chat</div>
         <div id="room-status"></div>
       </div>
-      <button class="icon-btn" id="btn-search-chat" title="Search">🔍</button>
+      <button class="icon-btn" id="btn-search-chat" title="Search">ðŸ”</button>
     </div>
 
 <!-- In-chat search bar -->
     <div id="chat-search-bar" style="display:none;align-items:center;flex-wrap:wrap;gap:8px;padding:8px 12px;background:var(--bg-sidebar);border-bottom:1px solid var(--border);flex-shrink:0;">
       
-      <input id="chat-search-input" placeholder="Search messages…" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);"/>
+      <input id="chat-search-input" placeholder="Search messagesâ€¦" style="flex:1 1 140px;padding:8px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13.5px;outline:none;font-family:var(--font);"/>
       <!-- NEW: Invisible Date Picker Trick -->
       <div style="position:relative; flex:0 1 130px; display:flex;">
-        <div id="chat-date-label" style="width:100%; padding:8px 12px; background:var(--bg-input); border:1px solid var(--border); border-radius:20px; color:var(--text-muted); font-size:13.5px; font-family:var(--font); pointer-events:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">📅 Calendar</div>
+        <div id="chat-date-label" style="width:100%; padding:8px 12px; background:var(--bg-input); border:1px solid var(--border); border-radius:20px; color:var(--text-muted); font-size:13.5px; font-family:var(--font); pointer-events:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">ðŸ“… Calendar</div>
         <input type="date" id="chat-date-input" style="position:absolute; inset:0; opacity:0; width:100%; height:100%; cursor:pointer;" />
       </div>
       <!-- Grouped buttons so they wrap nicely on mobile -->
       <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;margin-left:auto;">
         <span id="chat-search-count" style="font-size:12px;color:var(--text-muted);white-space:nowrap;"></span>
-        <button class="icon-btn" id="chat-search-prev" title="Previous">↑</button>
-        <button class="icon-btn" id="chat-search-next" title="Next">↓</button>
-        <button class="icon-btn" id="chat-search-close" title="Close">✕</button>
+        <button class="icon-btn" id="chat-search-prev" title="Previous">â†‘</button>
+        <button class="icon-btn" id="chat-search-next" title="Next">â†“</button>
+        <button class="icon-btn" id="chat-search-close" title="Close">âœ•</button>
       </div>
 
     </div>
 
     <div id="chat-view-placeholder">
-      <div class="placeholder-icon">💬</div>
+      <div class="placeholder-icon">ðŸ’¬</div>
       <span style="font-size:14px;">Pick someone to chat with</span>
     </div>
 
     <div id="chat-view-active" style="position:relative;">
       <div id="chat-loading-overlay">
         <div class="spinner"></div>
-        <span>Loading messages…</span>
+        <span>Loading messagesâ€¦</span>
       </div>
       <!-- Music mini player (appears above messages when music playing) -->
       <div id="music-mini-bar" style="display:none;flex-direction:column;background:var(--bg-sidebar);border-bottom:1px solid var(--border);flex-shrink:0;">
@@ -1429,8 +1428,8 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
             <div id="music-mini-title" style="font-size:13px;font-weight:600;color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;"></div>
             <div id="music-mini-channel" style="font-size:11px;color:var(--text-muted);margin-top:1px;"></div>
           </div>
-          <button id="music-mini-playpause" style="background:none;border:none;font-size:22px;cursor:pointer;color:var(--text-primary);padding:4px;line-height:1;">▶</button>
-          <button id="music-mini-stop" style="background:none;border:none;font-size:18px;cursor:pointer;color:var(--text-muted);padding:4px;line-height:1;">⏹</button>
+          <button id="music-mini-playpause" style="background:none;border:none;font-size:22px;cursor:pointer;color:var(--text-primary);padding:4px;line-height:1;">â–¶</button>
+          <button id="music-mini-stop" style="background:none;border:none;font-size:18px;cursor:pointer;color:var(--text-muted);padding:4px;line-height:1;">â¹</button>
         </div>
         <!-- YouTube plays in popup window - no embed needed -->
         <div id="music-yt-player" style="width:100%;height:60px;overflow:hidden;flex-shrink:0;position:relative;"></div>
@@ -1444,7 +1443,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
           <div class="reply-bar-name" id="reply-bar-name"></div>
           <div class="reply-bar-text" id="reply-bar-text"></div>
         </div>
-        <span class="reply-bar-close" id="reply-bar-close">✕</span>
+        <span class="reply-bar-close" id="reply-bar-close">âœ•</span>
       </div>
       <div class="chat-input-bar">
         <!-- Emoji picker popup -->
@@ -1458,7 +1457,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
                 <span id="rain-track" style="position:absolute;inset:0;background:#334155;border-radius:20px;transition:background .2s;cursor:pointer;"></span>
                 <span id="rain-thumb" style="position:absolute;top:3px;left:3px;width:14px;height:14px;background:#fff;border-radius:50%;transition:transform .2s;pointer-events:none;"></span>
               </div>
-              <span style="font-size:16px;">🌧️</span>
+              <span style="font-size:16px;">ðŸŒ§ï¸</span>
             </label>
           </div>
           <div class="emoji-tabs" id="emoji-tabs"></div>
@@ -1469,20 +1468,20 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
         <div id="media-picker" style="display:none;flex-direction:column;position:absolute;bottom:64px;left:0;right:0;background:var(--bg-sidebar);border-top:1px solid var(--border);z-index:50;">
           <!-- Tab row -->
           <div style="display:flex;border-bottom:1px solid var(--border);">
-            <button id="media-tab-music" style="flex:1;padding:12px;background:none;border:none;color:var(--accent);font-size:14px;font-weight:700;cursor:pointer;border-bottom:2px solid var(--accent);font-family:var(--font);">🎵 Music</button>
-            <button id="media-tab-images" style="flex:1;padding:12px;background:none;border:none;color:var(--text-muted);font-size:14px;font-weight:600;cursor:pointer;border-bottom:2px solid transparent;font-family:var(--font);">🖼️ Images</button>
+            <button id="media-tab-music" style="flex:1;padding:12px;background:none;border:none;color:var(--accent);font-size:14px;font-weight:700;cursor:pointer;border-bottom:2px solid var(--accent);font-family:var(--font);">ðŸŽµ Music</button>
+            <button id="media-tab-images" style="flex:1;padding:12px;background:none;border:none;color:var(--text-muted);font-size:14px;font-weight:600;cursor:pointer;border-bottom:2px solid transparent;font-family:var(--font);">ðŸ–¼ï¸ Images</button>
           </div>
           <!-- Music panel -->
           <div id="music-panel" style="display:flex;flex-direction:column;height:280px;">
             <div style="display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--border);">
-              <input id="music-search-input" placeholder="Search YouTube music…" style="flex:1;padding:7px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13px;outline:none;font-family:var(--font);"/>
+              <input id="music-search-input" placeholder="Search YouTube musicâ€¦" style="flex:1;padding:7px 12px;background:var(--bg-input);border:1px solid var(--border);border-radius:20px;color:var(--text-primary);font-size:13px;outline:none;font-family:var(--font);"/>
               <button id="music-search-btn" style="padding:7px 14px;background:var(--accent);color:#fff;border:none;border-radius:20px;font-size:13px;cursor:pointer;font-family:var(--font);">Search</button>
             </div>
             <div id="music-results" style="flex:1;overflow-y:auto;padding:6px 0;"></div>
           </div>
           <!-- Images panel -->
           <div id="images-panel" style="display:none;flex-direction:column;height:280px;">
-            <div style="padding:10px 14px;font-size:12px;color:var(--text-muted);border-bottom:1px solid var(--border);flex-shrink:0;">Shared images &amp; GIFs — tap to view full size</div>
+            <div style="padding:10px 14px;font-size:12px;color:var(--text-muted);border-bottom:1px solid var(--border);flex-shrink:0;">Shared images &amp; GIFs â€” tap to view full size</div>
             <div id="images-grid" style="flex:1;overflow-y:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:3px;"></div>
           </div>
         </div>
@@ -1490,19 +1489,19 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
         <!-- GIF panel -->
         <div id="gif-panel">
           <div class="gif-tab-row">
-            <button class="gif-tab active" id="gif-tab-search" data-tab="search">🔍 Search</button>
-            <button class="gif-tab" id="gif-tab-sent" data-tab="sent">📁 Sent</button>
+            <button class="gif-tab active" id="gif-tab-search" data-tab="search">ðŸ” Search</button>
+            <button class="gif-tab" id="gif-tab-sent" data-tab="sent">ðŸ“ Sent</button>
           </div>
           <div class="gif-search-row" id="gif-search-row">
-            <input id="gif-search-input" placeholder="Search GIFs…" />
+            <input id="gif-search-input" placeholder="Search GIFsâ€¦" />
             <button class="gif-search-btn" id="gif-search-btn">Search</button>
           </div>
-          <div id="gif-grid"><div class="gif-loading">Search for GIFs above ☝️</div></div>
+          <div id="gif-grid"><div class="gif-loading">Search for GIFs above â˜ï¸</div></div>
         </div>
 
         <!-- Text formatting help panel -->
         <div id="fmt-help-panel">
-          <div class="fmt-help-title">✨ Text formatting</div>
+          <div class="fmt-help-title">âœ¨ Text formatting</div>
           <div class="fmt-help-row"><span class="fmt-help-code">*text*</span><span class="fmt-help-preview"><span class="fmt-bold">Bold</span></span></div>
           <div class="fmt-help-row"><span class="fmt-help-code">_text_</span><span class="fmt-help-preview"><span class="fmt-italic">Italic</span></span></div>
           <div class="fmt-help-row"><span class="fmt-help-code">__text__</span><span class="fmt-help-preview"><span class="fmt-underline">Underline</span></span></div>
@@ -1515,32 +1514,32 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
           <div class="fmt-help-row"><span class="fmt-help-code">||text||</span><span class="fmt-help-preview"><span class="fmt-spoiler">Tap to reveal</span></span></div>
         </div>
 
-        <button class="emoji-btn" id="btn-emoji" title="Emoji">😊</button>
+        <button class="emoji-btn" id="btn-emoji" title="Emoji">ðŸ˜Š</button>
         <button class="gif-btn"   id="btn-gif"   title="GIF">GIF</button>
-        <button class="gif-btn"   id="btn-music" title="Music">🎵</button>
+        <button class="gif-btn"   id="btn-music" title="Music">ðŸŽµ</button>
         <input  type="file" id="img-file-input" accept="image/*,audio/*,.m4a,.mp3"/>
         <input  type="file" id="bg-file-input"  accept="image/*" style="display:none;"/>
         <!-- File action menu -->
         <div id="file-action-menu" style="display:none;position:absolute;bottom:64px;left:50%;transform:translateX(-50%);background:var(--bg-sidebar);border:1px solid var(--border);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.5);z-index:52;min-width:200px;overflow:hidden;">
           <div id="file-action-send" style="display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;font-size:14px;color:var(--text-primary);transition:background .15s;">
-            <span style="font-size:18px;">📎</span> Send Image / Audio
+            <span style="font-size:18px;">ðŸ“Ž</span> Send Image / Audio
           </div>
           <div style="height:1px;background:var(--border);"></div>
           <div id="file-action-bg" style="display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;font-size:14px;color:var(--text-primary);transition:background .15s;">
-            <span style="font-size:18px;">🖼️</span> Set Chat Background
+            <span style="font-size:18px;">ðŸ–¼ï¸</span> Set Chat Background
           </div>
           <div style="height:1px;background:var(--border);"></div>
           <div id="file-action-clearbg" style="display:flex;align-items:center;gap:10px;padding:13px 16px;cursor:pointer;font-size:14px;color:var(--danger);transition:background .15s;">
-            <span style="font-size:18px;">🗑️</span> Remove Background
+            <span style="font-size:18px;">ðŸ—‘ï¸</span> Remove Background
           </div>
         </div>
         <div class="input-wrap">
-          <div id="msg-input" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Type a message…" inputmode="text"></div>
+          <div id="msg-input" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Type a messageâ€¦" inputmode="text"></div>
           <button class="img-btn" id="btn-img" title="Send image, GIF or audio">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66L9.41 17.41a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
           </button>
         </div>
-        <button class="send-btn" id="btn-send">➤</button>
+        <button class="send-btn" id="btn-send">âž¤</button>
       </div>
     </div>
 
@@ -1552,7 +1551,7 @@ html,body{height:100%;font-family:var(--font);background:var(--bg-base);color:va
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-storage-compat.js"></script>
 <script>
-// ── Firebase ──────────────────────────────────────────────────────────────────
+// â”€â”€ Firebase â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 firebase.initializeApp({
   apiKey:        "AIzaSyC8YuXRtEzefurJD5RFZf5sYr7ec7Wo_iI",
   authDomain:    "forgrey-5cff2.firebaseapp.com",
@@ -1565,20 +1564,20 @@ firebase.initializeApp({
 var db = firebase.database();
 var storage = firebase.storage();
 
-// ── Emoji data ────────────────────────────────────────────────────────────────
+// â”€â”€ Emoji data â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var EMOJIS = {
-  "😀 Smileys":["😀","😁","😂","🤣","🥲","🥹","😃","😄","😅","😆","😉","😊","😋","😎","😍","🥰","😘","😗","😙","😚","🙂","🤗","🤩","🤔","🤨","😐","😑","😶","😶‍🌫️","🙄","😏","😣","😥","😮","🤐","😯","😪","😫","🥱","😴","😌","😛","😜","😝","🤤","😒","😓","😔","😕","🙃","🤑","😲","🙁","😖","😞","😟","😤","😢","😭","😦","😧","😨","😩","🤯","😬","😰","😱","🥵","🥶","😳","🤪","😵","😵‍💫","🥴","😠","😡","🤬","😷","🤒","🤕","🤢","🤮","🤧","😇","🥳","🥸","🥺","🤠","🤡","🤥","🫨","🫤","🫡","🫠","🫣","🫢","🫥","🤫","🤭","🧐","🤓","😈","👿","👹","👺","💀","☠️","👻","👽","👾","🤖","💩","😺","😸","😹","😻","😼","😽","🙀","😿","😾","🫶","🤝","👐","🙌","👏","🤲","🙏","✍️","💅","🤳","💪","🦾","👋","🤚","🖐️","✋","🖖","🫱","🫲","🫳","🫴","👌","🤌","🤏","✌️","🤞","🤟","🤘","🤙","👈","👉","👆","🖕","👇","☝️","👍","👎","✊","👊","🤛","🤜","🫵","🫰","🤙","🖖","🤏","👁️‍🗨️"],
-  "👋 People":["👶","🧒","👦","👧","🧑","👱","👨","🧔","🧔‍♂️","🧔‍♀️","👩","🧓","👴","👵","🙍","🙍‍♂️","🙍‍♀️","🙎","🙎‍♂️","🙎‍♀️","🙅","🙅‍♂️","🙅‍♀️","🙆","🙆‍♂️","🙆‍♀️","💁","💁‍♂️","💁‍♀️","🙋","🙋‍♂️","🙋‍♀️","🧏","🧏‍♂️","🧏‍♀️","🙇","🙇‍♂️","🙇‍♀️","🤦","🤦‍♂️","🤦‍♀️","🤷","🤷‍♂️","🤷‍♀️","👮","👮‍♂️","👮‍♀️","🕵️","🕵️‍♂️","🕵️‍♀️","💂","💂‍♂️","💂‍♀️","🥷","👷","👷‍♂️","👷‍♀️","🫅","🤴","👸","👳","👳‍♂️","👳‍♀️","👲","🧕","🤵","🤵‍♂️","🤵‍♀️","👰","👰‍♂️","👰‍♀️","🤰","🫄","🤱","👼","🎅","🤶","🧑‍🎄","🦸","🦸‍♂️","🦸‍♀️","🦹","🦹‍♂️","🦹‍♀️","🧙","🧙‍♂️","🧙‍♀️","🧝","🧝‍♂️","🧝‍♀️","🧛","🧛‍♂️","🧛‍♀️","🧟","🧟‍♂️","🧟‍♀️","🧞","🧞‍♂️","🧞‍♀️","🧜","🧜‍♂️","🧜‍♀️","🧚","🧚‍♂️","🧚‍♀️","🧌","👫","👬","👭","💑","👩‍❤️‍👨","💏","👩‍❤️‍💋‍👨","👨‍👩‍👦","👨‍👩‍👧","👨‍👩‍👧‍👦","👁️","👀","👃","👂","🫀","🫁","🧠","🦷","🦴","👅","👄","🫦","💋","👣","🦰","🦱","🦳","🦲","🧑‍🤝‍🧑","👩‍👦","👩‍👧","👨‍👦","👨‍👧","🧑‍🦯","🧑‍🦼","🧑‍🦽","🧑‍💻","🧑‍🎤","🧑‍🎨","🧑‍✈️","🧑‍🚀","🧑‍🚒","🧑‍⚕️","🧑‍🍳","🧑‍🌾","🧑‍🔧","🧑‍🏭","🧑‍💼","🧑‍🔬","🧑‍🏫","🧑‍⚖️","🕺","💃","🧖","🧖‍♂️","🧖‍♀️","🧗","🧗‍♂️","🧗‍♀️","🤸","🤸‍♂️","🤸‍♀️","⛹️","⛹️‍♂️","⛹️‍♀️","🤺","🏇","🏂","🏋️","🏋️‍♂️","🏋️‍♀️","🤼","🤼‍♂️","🤼‍♀️","🤽","🤽‍♂️","🤽‍♀️","🤾","🤾‍♂️","🤾‍♀️","🤹","🧘","🧘‍♂️","🧘‍♀️","🛀","🛌"],
-  "❤️ Hearts":["❤️","🧡","💛","💚","💙","💜","🖤","🤍","🤎","❤️‍🔥","❤️‍🩹","💔","❣️","💕","💞","💓","💗","💖","💘","💝","💟","♥️","🫀","💌","💍","💒","🌹","🌷","🌸","🌺","🌻","🌼","💐","🏵️","🎀","🎁","🎊","🎉","🎈","✨","💫","⭐","🌟","🌠","☀️","🌈","🕊️","🦋","🍀","🌙"],
-  "💏 Romance":["💏","👩‍❤️‍💋‍👨","👨‍❤️‍💋‍👨","👩‍❤️‍💋‍👩","💑","👩‍❤️‍👨","👫","🧑‍🤝‍🧑","👬","👭","🫂","🤗","😘","😍","🥰","😚","😙","😗","💋","🫦","😻","💌","💍","💒","👰","🤵","💝","💘","💖","💗","💓","💞","💕","❤️‍🔥","❤️‍🩹","🫀","🥂","🍾","🌹","🌷","🌸","💐","🌺","🏵️","🎀","🎁","🧸","🍫","🍓","🍒","🍰","🎂","🕯️","🛏️","🛁","🫧","🧴","👙","👗","👠","👡","💄","💅","💎","📸","🌅","🌄","🌃","🌉","🌌","🏖️","🏝️","🌴","✈️","🚢","🎠","🎡","🎢","🎭","🎬","🎵","🎶","💃","🕺","🥵","🔥","💫","✨","⭐","🌟","🌙","🎊","🎉","🎈","🫶","💪","🥳","😳","🤤","😋","🥴","🤭","🫣","🙈","🙉","🙊","😏","😈","🤩","😵","🥺","🫠","😇","💦","🌶️"],
-  "🐶 Animals":["🐶","🐱","🐭","🐹","🐰","🦊","🐻","🐼","🐨","🐯","🦁","🐮","🐷","🐸","🐵","🙈","🙉","🙊","🐒","🦆","🦅","🦉","🦇","🐺","🐗","🐴","🦄","🫏","🐝","🪱","🐛","🦋","🐌","🐞","🐜","🪲","🦟","🦗","🕷️","🦂","🐢","🐍","🦎","🦖","🦕","🐙","🦑","🦐","🦞","🦀","🐡","🐠","🐟","🐬","🐳","🐋","🦈","🐊","🐅","🐆","🦓","🦍","🦧","🦣","🐘","🦏","🦛","🦒","🦘","🦬","🐃","🐄","🐎","🐖","🐏","🐑","🦙","🐐","🦌","🐕","🐩","🦮","🐈","🐓","🦃","🦤","🦚","🦜","🦩","🦢","🐇","🦝","🦨","🦡","🦫","🦦","🦥","🐁","🐀","🐿️","🦔","🐾","🦠","🌿","🍄","🌵","🌲","🌳","🌴","🪴","🎋","🎍","🍀","🌱","🌾","🌻","🌺","🌸","🌼","🌷","🌹","🥀","🌙","⭐","🌍","🌊","🏔️","🏕️"],
-  "🍎 Food":["🍎","🍊","🍋","🍋‍🟩","🍇","🍓","🫐","🍈","🍒","🍑","🥭","🍍","🥥","🥝","🍅","🥑","🍆","🥦","🧄","🧅","🥕","🌽","🌶️","🫑","🥒","🥬","🥗","🫙","🥙","🧆","🌮","🌯","🫔","🥪","🥫","🍕","🍔","🍟","🌭","🍿","🥚","🍳","🥞","🧇","🥓","🍗","🍖","🍠","🫕","🍱","🍘","🍙","🍚","🍛","🍜","🍝","🍞","🥐","🥖","🫓","🥨","🥯","🧀","🍰","🎂","🧁","🍮","🍭","🍬","🍫","🍩","🍪","🌰","🥜","🫘","🍯","🧃","🥤","🧋","☕","🍵","🫖","🍺","🍻","🥂","🍷","🥃","🍸","🍹","🧉","🍾","🫗","🧊","🥄","🍴","🍽️","🥢","🫙"],
-  "⚽ Sports":["⚽","🏀","🏈","⚾","🥎","🎾","🏐","🏉","🥏","🎱","🪀","🏓","🏸","🥊","🥋","🥅","⛳","🎣","🤿","🎽","🎿","🛷","🥌","⛸️","🛹","🛼","🛺","🪂","🏋️","🤸","🤺","🏇","⛷️","🏊","🚣","🧘","🧗","🚴","🏆","🥇","🥈","🥉","🏅","🎖️","🏵️","🎗️","🎫","🎟️","🎪","🤹","🎭","🎨","🎬","🎤","🎧","🎼","🎵","🎶","🎹","🪇","🥁","🪘","🎷","🎺","🪗","🎸","🪕","🎻","🪈"],
-  "🚀 Travel":["🚀","✈️","🛸","🚁","🛩️","🪂","⛵","🚤","🛥️","🛳️","⛴️","🚢","🚂","🚃","🚄","🚅","🚆","🚇","🚈","🚉","🚊","🚝","🚞","🚋","🚌","🚍","🚎","🚐","🚑","🚒","🚓","🚕","🚗","🚙","🛻","🚚","🚛","🚜","🏎️","🏍️","🛵","🛺","🚲","🛴","🛹","🛼","🚏","⛽","🚨","🚥","🚦","🛑","🏗️","🏠","🏡","🏢","🏣","🏤","🏥","🏦","🏨","🏩","🏪","🏫","🏬","🏭","🏯","🏰","💒","🗼","🗽","⛪","🕌","🛕","🕍","⛩️","🕋","⛲","⛺","🌁","🌃","🌄","🌅","🌆","🌇","🌉","🌌","🌠","🎇","🎆","🗺️","🧭","🏔️","⛰️","🌋","🗻","🏕️","🏖️","🏜️","🏝️","🏞️","🌍","🌎","🌏","🌐"],
-  "💡 Objects":["💡","🔦","🕯️","🪔","💰","💴","💵","💶","💷","💸","💳","🪙","💎","⚖️","🧲","🔧","🔨","⚒️","🛠️","🔩","🪛","🪚","🔫","🧨","💣","🪓","🔪","🗡️","⚔️","🛡️","🚬","💊","💉","🩸","🩹","🩺","🩻","🧴","🧷","🧹","🧺","🧻","🧼","🫧","🪥","🧽","🛒","🚪","🪞","🪟","🛋️","🪑","🚽","🚿","🛁","📱","💻","⌨️","🖥️","🖨️","🖱️","💾","💿","📀","📷","📸","📹","🎥","📽️","📞","☎️","📟","📠","📺","📻","🎙️","🎚️","🎛️","🧭","⏱️","⏲️","⏰","🕰️","⌛","⏳","📡","🔋","🪫","🔌","💈","🪒","🧻","🪣","🧹","🪠","🧺","🚿","🛁","🧴","🪥","🛒","🚪","🪞","🪟","📦","📫","📪","📬","📭","📮","🗳️","✏️","✒️","🖊️","🖋️","📝","📁","📂","🗂️","📅","📆","🗒️","🗓️","📇","📈","📉","📊","📋","📌","📍","📎","🖇️","📏","📐","✂️","🗃️","🗄️","🗑️","🔒","🔓","🔏","🔐","🔑","🗝️","🔨","🪓","⛏️","⚒️","🛠️","🗜️","🔧","🔩","🪛","🔗","⛓️","🪝","🧲","🔬","🔭","📡","🩺","💉","🩹","🩻","🩼","🩺","🧬","🦠","🧪","🧫","🧲","🔮","🪄","🧿","📿","💊","🚑","🏮","🪔","💡","🔦","🕯️","🪑","🚽","🚰","🛁","🛏️","🛋️","🚪","🪞","🪟","🖼️","🪆","🪅","🎎","🎏","🎐","🎑","🧧","🎀","🎁","🎊","🎉","🎈","🎋","🎍","🎇","🎆","🏮"]
+  "ðŸ˜€ Smileys":["ðŸ˜€","ðŸ˜","ðŸ˜‚","ðŸ¤£","ðŸ¥²","ðŸ¥¹","ðŸ˜ƒ","ðŸ˜„","ðŸ˜…","ðŸ˜†","ðŸ˜‰","ðŸ˜Š","ðŸ˜‹","ðŸ˜Ž","ðŸ˜","ðŸ¥°","ðŸ˜˜","ðŸ˜—","ðŸ˜™","ðŸ˜š","ðŸ™‚","ðŸ¤—","ðŸ¤©","ðŸ¤”","ðŸ¤¨","ðŸ˜","ðŸ˜‘","ðŸ˜¶","ðŸ˜¶â€ðŸŒ«ï¸","ðŸ™„","ðŸ˜","ðŸ˜£","ðŸ˜¥","ðŸ˜®","ðŸ¤","ðŸ˜¯","ðŸ˜ª","ðŸ˜«","ðŸ¥±","ðŸ˜´","ðŸ˜Œ","ðŸ˜›","ðŸ˜œ","ðŸ˜","ðŸ¤¤","ðŸ˜’","ðŸ˜“","ðŸ˜”","ðŸ˜•","ðŸ™ƒ","ðŸ¤‘","ðŸ˜²","ðŸ™","ðŸ˜–","ðŸ˜ž","ðŸ˜Ÿ","ðŸ˜¤","ðŸ˜¢","ðŸ˜­","ðŸ˜¦","ðŸ˜§","ðŸ˜¨","ðŸ˜©","ðŸ¤¯","ðŸ˜¬","ðŸ˜°","ðŸ˜±","ðŸ¥µ","ðŸ¥¶","ðŸ˜³","ðŸ¤ª","ðŸ˜µ","ðŸ˜µâ€ðŸ’«","ðŸ¥´","ðŸ˜ ","ðŸ˜¡","ðŸ¤¬","ðŸ˜·","ðŸ¤’","ðŸ¤•","ðŸ¤¢","ðŸ¤®","ðŸ¤§","ðŸ˜‡","ðŸ¥³","ðŸ¥¸","ðŸ¥º","ðŸ¤ ","ðŸ¤¡","ðŸ¤¥","ðŸ«¨","ðŸ«¤","ðŸ«¡","ðŸ« ","ðŸ«£","ðŸ«¢","ðŸ«¥","ðŸ¤«","ðŸ¤­","ðŸ§","ðŸ¤“","ðŸ˜ˆ","ðŸ‘¿","ðŸ‘¹","ðŸ‘º","ðŸ’€","â˜ ï¸","ðŸ‘»","ðŸ‘½","ðŸ‘¾","ðŸ¤–","ðŸ’©","ðŸ˜º","ðŸ˜¸","ðŸ˜¹","ðŸ˜»","ðŸ˜¼","ðŸ˜½","ðŸ™€","ðŸ˜¿","ðŸ˜¾","ðŸ«¶","ðŸ¤","ðŸ‘","ðŸ™Œ","ðŸ‘","ðŸ¤²","ðŸ™","âœï¸","ðŸ’…","ðŸ¤³","ðŸ’ª","ðŸ¦¾","ðŸ‘‹","ðŸ¤š","ðŸ–ï¸","âœ‹","ðŸ––","ðŸ«±","ðŸ«²","ðŸ«³","ðŸ«´","ðŸ‘Œ","ðŸ¤Œ","ðŸ¤","âœŒï¸","ðŸ¤ž","ðŸ¤Ÿ","ðŸ¤˜","ðŸ¤™","ðŸ‘ˆ","ðŸ‘‰","ðŸ‘†","ðŸ–•","ðŸ‘‡","â˜ï¸","ðŸ‘","ðŸ‘Ž","âœŠ","ðŸ‘Š","ðŸ¤›","ðŸ¤œ","ðŸ«µ","ðŸ«°","ðŸ¤™","ðŸ––","ðŸ¤","ðŸ‘ï¸â€ðŸ—¨ï¸"],
+  "ðŸ‘‹ People":["ðŸ‘¶","ðŸ§’","ðŸ‘¦","ðŸ‘§","ðŸ§‘","ðŸ‘±","ðŸ‘¨","ðŸ§”","ðŸ§”â€â™‚ï¸","ðŸ§”â€â™€ï¸","ðŸ‘©","ðŸ§“","ðŸ‘´","ðŸ‘µ","ðŸ™","ðŸ™â€â™‚ï¸","ðŸ™â€â™€ï¸","ðŸ™Ž","ðŸ™Žâ€â™‚ï¸","ðŸ™Žâ€â™€ï¸","ðŸ™…","ðŸ™…â€â™‚ï¸","ðŸ™…â€â™€ï¸","ðŸ™†","ðŸ™†â€â™‚ï¸","ðŸ™†â€â™€ï¸","ðŸ’","ðŸ’â€â™‚ï¸","ðŸ’â€â™€ï¸","ðŸ™‹","ðŸ™‹â€â™‚ï¸","ðŸ™‹â€â™€ï¸","ðŸ§","ðŸ§â€â™‚ï¸","ðŸ§â€â™€ï¸","ðŸ™‡","ðŸ™‡â€â™‚ï¸","ðŸ™‡â€â™€ï¸","ðŸ¤¦","ðŸ¤¦â€â™‚ï¸","ðŸ¤¦â€â™€ï¸","ðŸ¤·","ðŸ¤·â€â™‚ï¸","ðŸ¤·â€â™€ï¸","ðŸ‘®","ðŸ‘®â€â™‚ï¸","ðŸ‘®â€â™€ï¸","ðŸ•µï¸","ðŸ•µï¸â€â™‚ï¸","ðŸ•µï¸â€â™€ï¸","ðŸ’‚","ðŸ’‚â€â™‚ï¸","ðŸ’‚â€â™€ï¸","ðŸ¥·","ðŸ‘·","ðŸ‘·â€â™‚ï¸","ðŸ‘·â€â™€ï¸","ðŸ«…","ðŸ¤´","ðŸ‘¸","ðŸ‘³","ðŸ‘³â€â™‚ï¸","ðŸ‘³â€â™€ï¸","ðŸ‘²","ðŸ§•","ðŸ¤µ","ðŸ¤µâ€â™‚ï¸","ðŸ¤µâ€â™€ï¸","ðŸ‘°","ðŸ‘°â€â™‚ï¸","ðŸ‘°â€â™€ï¸","ðŸ¤°","ðŸ«„","ðŸ¤±","ðŸ‘¼","ðŸŽ…","ðŸ¤¶","ðŸ§‘â€ðŸŽ„","ðŸ¦¸","ðŸ¦¸â€â™‚ï¸","ðŸ¦¸â€â™€ï¸","ðŸ¦¹","ðŸ¦¹â€â™‚ï¸","ðŸ¦¹â€â™€ï¸","ðŸ§™","ðŸ§™â€â™‚ï¸","ðŸ§™â€â™€ï¸","ðŸ§","ðŸ§â€â™‚ï¸","ðŸ§â€â™€ï¸","ðŸ§›","ðŸ§›â€â™‚ï¸","ðŸ§›â€â™€ï¸","ðŸ§Ÿ","ðŸ§Ÿâ€â™‚ï¸","ðŸ§Ÿâ€â™€ï¸","ðŸ§ž","ðŸ§žâ€â™‚ï¸","ðŸ§žâ€â™€ï¸","ðŸ§œ","ðŸ§œâ€â™‚ï¸","ðŸ§œâ€â™€ï¸","ðŸ§š","ðŸ§šâ€â™‚ï¸","ðŸ§šâ€â™€ï¸","ðŸ§Œ","ðŸ‘«","ðŸ‘¬","ðŸ‘­","ðŸ’‘","ðŸ‘©â€â¤ï¸â€ðŸ‘¨","ðŸ’","ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨","ðŸ‘¨â€ðŸ‘©â€ðŸ‘¦","ðŸ‘¨â€ðŸ‘©â€ðŸ‘§","ðŸ‘¨â€ðŸ‘©â€ðŸ‘§â€ðŸ‘¦","ðŸ‘ï¸","ðŸ‘€","ðŸ‘ƒ","ðŸ‘‚","ðŸ«€","ðŸ«","ðŸ§ ","ðŸ¦·","ðŸ¦´","ðŸ‘…","ðŸ‘„","ðŸ«¦","ðŸ’‹","ðŸ‘£","ðŸ¦°","ðŸ¦±","ðŸ¦³","ðŸ¦²","ðŸ§‘â€ðŸ¤â€ðŸ§‘","ðŸ‘©â€ðŸ‘¦","ðŸ‘©â€ðŸ‘§","ðŸ‘¨â€ðŸ‘¦","ðŸ‘¨â€ðŸ‘§","ðŸ§‘â€ðŸ¦¯","ðŸ§‘â€ðŸ¦¼","ðŸ§‘â€ðŸ¦½","ðŸ§‘â€ðŸ’»","ðŸ§‘â€ðŸŽ¤","ðŸ§‘â€ðŸŽ¨","ðŸ§‘â€âœˆï¸","ðŸ§‘â€ðŸš€","ðŸ§‘â€ðŸš’","ðŸ§‘â€âš•ï¸","ðŸ§‘â€ðŸ³","ðŸ§‘â€ðŸŒ¾","ðŸ§‘â€ðŸ”§","ðŸ§‘â€ðŸ­","ðŸ§‘â€ðŸ’¼","ðŸ§‘â€ðŸ”¬","ðŸ§‘â€ðŸ«","ðŸ§‘â€âš–ï¸","ðŸ•º","ðŸ’ƒ","ðŸ§–","ðŸ§–â€â™‚ï¸","ðŸ§–â€â™€ï¸","ðŸ§—","ðŸ§—â€â™‚ï¸","ðŸ§—â€â™€ï¸","ðŸ¤¸","ðŸ¤¸â€â™‚ï¸","ðŸ¤¸â€â™€ï¸","â›¹ï¸","â›¹ï¸â€â™‚ï¸","â›¹ï¸â€â™€ï¸","ðŸ¤º","ðŸ‡","ðŸ‚","ðŸ‹ï¸","ðŸ‹ï¸â€â™‚ï¸","ðŸ‹ï¸â€â™€ï¸","ðŸ¤¼","ðŸ¤¼â€â™‚ï¸","ðŸ¤¼â€â™€ï¸","ðŸ¤½","ðŸ¤½â€â™‚ï¸","ðŸ¤½â€â™€ï¸","ðŸ¤¾","ðŸ¤¾â€â™‚ï¸","ðŸ¤¾â€â™€ï¸","ðŸ¤¹","ðŸ§˜","ðŸ§˜â€â™‚ï¸","ðŸ§˜â€â™€ï¸","ðŸ›€","ðŸ›Œ"],
+  "â¤ï¸ Hearts":["â¤ï¸","ðŸ§¡","ðŸ’›","ðŸ’š","ðŸ’™","ðŸ’œ","ðŸ–¤","ðŸ¤","ðŸ¤Ž","â¤ï¸â€ðŸ”¥","â¤ï¸â€ðŸ©¹","ðŸ’”","â£ï¸","ðŸ’•","ðŸ’ž","ðŸ’“","ðŸ’—","ðŸ’–","ðŸ’˜","ðŸ’","ðŸ’Ÿ","â™¥ï¸","ðŸ«€","ðŸ’Œ","ðŸ’","ðŸ’’","ðŸŒ¹","ðŸŒ·","ðŸŒ¸","ðŸŒº","ðŸŒ»","ðŸŒ¼","ðŸ’","ðŸµï¸","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","âœ¨","ðŸ’«","â­","ðŸŒŸ","ðŸŒ ","â˜€ï¸","ðŸŒˆ","ðŸ•Šï¸","ðŸ¦‹","ðŸ€","ðŸŒ™"],
+  "ðŸ’ Romance":["ðŸ’","ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨","ðŸ‘¨â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨","ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘©","ðŸ’‘","ðŸ‘©â€â¤ï¸â€ðŸ‘¨","ðŸ‘«","ðŸ§‘â€ðŸ¤â€ðŸ§‘","ðŸ‘¬","ðŸ‘­","ðŸ«‚","ðŸ¤—","ðŸ˜˜","ðŸ˜","ðŸ¥°","ðŸ˜š","ðŸ˜™","ðŸ˜—","ðŸ’‹","ðŸ«¦","ðŸ˜»","ðŸ’Œ","ðŸ’","ðŸ’’","ðŸ‘°","ðŸ¤µ","ðŸ’","ðŸ’˜","ðŸ’–","ðŸ’—","ðŸ’“","ðŸ’ž","ðŸ’•","â¤ï¸â€ðŸ”¥","â¤ï¸â€ðŸ©¹","ðŸ«€","ðŸ¥‚","ðŸ¾","ðŸŒ¹","ðŸŒ·","ðŸŒ¸","ðŸ’","ðŸŒº","ðŸµï¸","ðŸŽ€","ðŸŽ","ðŸ§¸","ðŸ«","ðŸ“","ðŸ’","ðŸ°","ðŸŽ‚","ðŸ•¯ï¸","ðŸ›ï¸","ðŸ›","ðŸ«§","ðŸ§´","ðŸ‘™","ðŸ‘—","ðŸ‘ ","ðŸ‘¡","ðŸ’„","ðŸ’…","ðŸ’Ž","ðŸ“¸","ðŸŒ…","ðŸŒ„","ðŸŒƒ","ðŸŒ‰","ðŸŒŒ","ðŸ–ï¸","ðŸï¸","ðŸŒ´","âœˆï¸","ðŸš¢","ðŸŽ ","ðŸŽ¡","ðŸŽ¢","ðŸŽ­","ðŸŽ¬","ðŸŽµ","ðŸŽ¶","ðŸ’ƒ","ðŸ•º","ðŸ¥µ","ðŸ”¥","ðŸ’«","âœ¨","â­","ðŸŒŸ","ðŸŒ™","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","ðŸ«¶","ðŸ’ª","ðŸ¥³","ðŸ˜³","ðŸ¤¤","ðŸ˜‹","ðŸ¥´","ðŸ¤­","ðŸ«£","ðŸ™ˆ","ðŸ™‰","ðŸ™Š","ðŸ˜","ðŸ˜ˆ","ðŸ¤©","ðŸ˜µ","ðŸ¥º","ðŸ« ","ðŸ˜‡","ðŸ’¦","ðŸŒ¶ï¸"],
+  "ðŸ¶ Animals":["ðŸ¶","ðŸ±","ðŸ­","ðŸ¹","ðŸ°","ðŸ¦Š","ðŸ»","ðŸ¼","ðŸ¨","ðŸ¯","ðŸ¦","ðŸ®","ðŸ·","ðŸ¸","ðŸµ","ðŸ™ˆ","ðŸ™‰","ðŸ™Š","ðŸ’","ðŸ¦†","ðŸ¦…","ðŸ¦‰","ðŸ¦‡","ðŸº","ðŸ—","ðŸ´","ðŸ¦„","ðŸ«","ðŸ","ðŸª±","ðŸ›","ðŸ¦‹","ðŸŒ","ðŸž","ðŸœ","ðŸª²","ðŸ¦Ÿ","ðŸ¦—","ðŸ•·ï¸","ðŸ¦‚","ðŸ¢","ðŸ","ðŸ¦Ž","ðŸ¦–","ðŸ¦•","ðŸ™","ðŸ¦‘","ðŸ¦","ðŸ¦ž","ðŸ¦€","ðŸ¡","ðŸ ","ðŸŸ","ðŸ¬","ðŸ³","ðŸ‹","ðŸ¦ˆ","ðŸŠ","ðŸ…","ðŸ†","ðŸ¦“","ðŸ¦","ðŸ¦§","ðŸ¦£","ðŸ˜","ðŸ¦","ðŸ¦›","ðŸ¦’","ðŸ¦˜","ðŸ¦¬","ðŸƒ","ðŸ„","ðŸŽ","ðŸ–","ðŸ","ðŸ‘","ðŸ¦™","ðŸ","ðŸ¦Œ","ðŸ•","ðŸ©","ðŸ¦®","ðŸˆ","ðŸ“","ðŸ¦ƒ","ðŸ¦¤","ðŸ¦š","ðŸ¦œ","ðŸ¦©","ðŸ¦¢","ðŸ‡","ðŸ¦","ðŸ¦¨","ðŸ¦¡","ðŸ¦«","ðŸ¦¦","ðŸ¦¥","ðŸ","ðŸ€","ðŸ¿ï¸","ðŸ¦”","ðŸ¾","ðŸ¦ ","ðŸŒ¿","ðŸ„","ðŸŒµ","ðŸŒ²","ðŸŒ³","ðŸŒ´","ðŸª´","ðŸŽ‹","ðŸŽ","ðŸ€","ðŸŒ±","ðŸŒ¾","ðŸŒ»","ðŸŒº","ðŸŒ¸","ðŸŒ¼","ðŸŒ·","ðŸŒ¹","ðŸ¥€","ðŸŒ™","â­","ðŸŒ","ðŸŒŠ","ðŸ”ï¸","ðŸ•ï¸"],
+  "ðŸŽ Food":["ðŸŽ","ðŸŠ","ðŸ‹","ðŸ‹â€ðŸŸ©","ðŸ‡","ðŸ“","ðŸ«","ðŸˆ","ðŸ’","ðŸ‘","ðŸ¥­","ðŸ","ðŸ¥¥","ðŸ¥","ðŸ…","ðŸ¥‘","ðŸ†","ðŸ¥¦","ðŸ§„","ðŸ§…","ðŸ¥•","ðŸŒ½","ðŸŒ¶ï¸","ðŸ«‘","ðŸ¥’","ðŸ¥¬","ðŸ¥—","ðŸ«™","ðŸ¥™","ðŸ§†","ðŸŒ®","ðŸŒ¯","ðŸ«”","ðŸ¥ª","ðŸ¥«","ðŸ•","ðŸ”","ðŸŸ","ðŸŒ­","ðŸ¿","ðŸ¥š","ðŸ³","ðŸ¥ž","ðŸ§‡","ðŸ¥“","ðŸ—","ðŸ–","ðŸ ","ðŸ«•","ðŸ±","ðŸ˜","ðŸ™","ðŸš","ðŸ›","ðŸœ","ðŸ","ðŸž","ðŸ¥","ðŸ¥–","ðŸ«“","ðŸ¥¨","ðŸ¥¯","ðŸ§€","ðŸ°","ðŸŽ‚","ðŸ§","ðŸ®","ðŸ­","ðŸ¬","ðŸ«","ðŸ©","ðŸª","ðŸŒ°","ðŸ¥œ","ðŸ«˜","ðŸ¯","ðŸ§ƒ","ðŸ¥¤","ðŸ§‹","â˜•","ðŸµ","ðŸ«–","ðŸº","ðŸ»","ðŸ¥‚","ðŸ·","ðŸ¥ƒ","ðŸ¸","ðŸ¹","ðŸ§‰","ðŸ¾","ðŸ«—","ðŸ§Š","ðŸ¥„","ðŸ´","ðŸ½ï¸","ðŸ¥¢","ðŸ«™"],
+  "âš½ Sports":["âš½","ðŸ€","ðŸˆ","âš¾","ðŸ¥Ž","ðŸŽ¾","ðŸ","ðŸ‰","ðŸ¥","ðŸŽ±","ðŸª€","ðŸ“","ðŸ¸","ðŸ¥Š","ðŸ¥‹","ðŸ¥…","â›³","ðŸŽ£","ðŸ¤¿","ðŸŽ½","ðŸŽ¿","ðŸ›·","ðŸ¥Œ","â›¸ï¸","ðŸ›¹","ðŸ›¼","ðŸ›º","ðŸª‚","ðŸ‹ï¸","ðŸ¤¸","ðŸ¤º","ðŸ‡","â›·ï¸","ðŸŠ","ðŸš£","ðŸ§˜","ðŸ§—","ðŸš´","ðŸ†","ðŸ¥‡","ðŸ¥ˆ","ðŸ¥‰","ðŸ…","ðŸŽ–ï¸","ðŸµï¸","ðŸŽ—ï¸","ðŸŽ«","ðŸŽŸï¸","ðŸŽª","ðŸ¤¹","ðŸŽ­","ðŸŽ¨","ðŸŽ¬","ðŸŽ¤","ðŸŽ§","ðŸŽ¼","ðŸŽµ","ðŸŽ¶","ðŸŽ¹","ðŸª‡","ðŸ¥","ðŸª˜","ðŸŽ·","ðŸŽº","ðŸª—","ðŸŽ¸","ðŸª•","ðŸŽ»","ðŸªˆ"],
+  "ðŸš€ Travel":["ðŸš€","âœˆï¸","ðŸ›¸","ðŸš","ðŸ›©ï¸","ðŸª‚","â›µ","ðŸš¤","ðŸ›¥ï¸","ðŸ›³ï¸","â›´ï¸","ðŸš¢","ðŸš‚","ðŸšƒ","ðŸš„","ðŸš…","ðŸš†","ðŸš‡","ðŸšˆ","ðŸš‰","ðŸšŠ","ðŸš","ðŸšž","ðŸš‹","ðŸšŒ","ðŸš","ðŸšŽ","ðŸš","ðŸš‘","ðŸš’","ðŸš“","ðŸš•","ðŸš—","ðŸš™","ðŸ›»","ðŸšš","ðŸš›","ðŸšœ","ðŸŽï¸","ðŸï¸","ðŸ›µ","ðŸ›º","ðŸš²","ðŸ›´","ðŸ›¹","ðŸ›¼","ðŸš","â›½","ðŸš¨","ðŸš¥","ðŸš¦","ðŸ›‘","ðŸ—ï¸","ðŸ ","ðŸ¡","ðŸ¢","ðŸ£","ðŸ¤","ðŸ¥","ðŸ¦","ðŸ¨","ðŸ©","ðŸª","ðŸ«","ðŸ¬","ðŸ­","ðŸ¯","ðŸ°","ðŸ’’","ðŸ—¼","ðŸ—½","â›ª","ðŸ•Œ","ðŸ›•","ðŸ•","â›©ï¸","ðŸ•‹","â›²","â›º","ðŸŒ","ðŸŒƒ","ðŸŒ„","ðŸŒ…","ðŸŒ†","ðŸŒ‡","ðŸŒ‰","ðŸŒŒ","ðŸŒ ","ðŸŽ‡","ðŸŽ†","ðŸ—ºï¸","ðŸ§­","ðŸ”ï¸","â›°ï¸","ðŸŒ‹","ðŸ—»","ðŸ•ï¸","ðŸ–ï¸","ðŸœï¸","ðŸï¸","ðŸžï¸","ðŸŒ","ðŸŒŽ","ðŸŒ","ðŸŒ"],
+  "ðŸ’¡ Objects":["ðŸ’¡","ðŸ”¦","ðŸ•¯ï¸","ðŸª”","ðŸ’°","ðŸ’´","ðŸ’µ","ðŸ’¶","ðŸ’·","ðŸ’¸","ðŸ’³","ðŸª™","ðŸ’Ž","âš–ï¸","ðŸ§²","ðŸ”§","ðŸ”¨","âš’ï¸","ðŸ› ï¸","ðŸ”©","ðŸª›","ðŸªš","ðŸ”«","ðŸ§¨","ðŸ’£","ðŸª“","ðŸ”ª","ðŸ—¡ï¸","âš”ï¸","ðŸ›¡ï¸","ðŸš¬","ðŸ’Š","ðŸ’‰","ðŸ©¸","ðŸ©¹","ðŸ©º","ðŸ©»","ðŸ§´","ðŸ§·","ðŸ§¹","ðŸ§º","ðŸ§»","ðŸ§¼","ðŸ«§","ðŸª¥","ðŸ§½","ðŸ›’","ðŸšª","ðŸªž","ðŸªŸ","ðŸ›‹ï¸","ðŸª‘","ðŸš½","ðŸš¿","ðŸ›","ðŸ“±","ðŸ’»","âŒ¨ï¸","ðŸ–¥ï¸","ðŸ–¨ï¸","ðŸ–±ï¸","ðŸ’¾","ðŸ’¿","ðŸ“€","ðŸ“·","ðŸ“¸","ðŸ“¹","ðŸŽ¥","ðŸ“½ï¸","ðŸ“ž","â˜Žï¸","ðŸ“Ÿ","ðŸ“ ","ðŸ“º","ðŸ“»","ðŸŽ™ï¸","ðŸŽšï¸","ðŸŽ›ï¸","ðŸ§­","â±ï¸","â²ï¸","â°","ðŸ•°ï¸","âŒ›","â³","ðŸ“¡","ðŸ”‹","ðŸª«","ðŸ”Œ","ðŸ’ˆ","ðŸª’","ðŸ§»","ðŸª£","ðŸ§¹","ðŸª ","ðŸ§º","ðŸš¿","ðŸ›","ðŸ§´","ðŸª¥","ðŸ›’","ðŸšª","ðŸªž","ðŸªŸ","ðŸ“¦","ðŸ“«","ðŸ“ª","ðŸ“¬","ðŸ“­","ðŸ“®","ðŸ—³ï¸","âœï¸","âœ’ï¸","ðŸ–Šï¸","ðŸ–‹ï¸","ðŸ“","ðŸ“","ðŸ“‚","ðŸ—‚ï¸","ðŸ“…","ðŸ“†","ðŸ—’ï¸","ðŸ—“ï¸","ðŸ“‡","ðŸ“ˆ","ðŸ“‰","ðŸ“Š","ðŸ“‹","ðŸ“Œ","ðŸ“","ðŸ“Ž","ðŸ–‡ï¸","ðŸ“","ðŸ“","âœ‚ï¸","ðŸ—ƒï¸","ðŸ—„ï¸","ðŸ—‘ï¸","ðŸ”’","ðŸ”“","ðŸ”","ðŸ”","ðŸ”‘","ðŸ—ï¸","ðŸ”¨","ðŸª“","â›ï¸","âš’ï¸","ðŸ› ï¸","ðŸ—œï¸","ðŸ”§","ðŸ”©","ðŸª›","ðŸ”—","â›“ï¸","ðŸª","ðŸ§²","ðŸ”¬","ðŸ”­","ðŸ“¡","ðŸ©º","ðŸ’‰","ðŸ©¹","ðŸ©»","ðŸ©¼","ðŸ©º","ðŸ§¬","ðŸ¦ ","ðŸ§ª","ðŸ§«","ðŸ§²","ðŸ”®","ðŸª„","ðŸ§¿","ðŸ“¿","ðŸ’Š","ðŸš‘","ðŸ®","ðŸª”","ðŸ’¡","ðŸ”¦","ðŸ•¯ï¸","ðŸª‘","ðŸš½","ðŸš°","ðŸ›","ðŸ›ï¸","ðŸ›‹ï¸","ðŸšª","ðŸªž","ðŸªŸ","ðŸ–¼ï¸","ðŸª†","ðŸª…","ðŸŽŽ","ðŸŽ","ðŸŽ","ðŸŽ‘","ðŸ§§","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","ðŸŽ‹","ðŸŽ","ðŸŽ‡","ðŸŽ†","ðŸ®"]
 };
 
-// ── State ─────────────────────────────────────────────────────────────────────
+// â”€â”€ State â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var me = null;
 var currentRoom = null;
 var currentOtherUser = null;
@@ -1587,7 +1586,7 @@ var msgCb  = null;
 var usersRef = null;
 var usersCb  = null;
 
-// ── Helpers ───────────────────────────────────────────────────────────────────
+// â”€â”€ Helpers â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var $ = function(id){return document.getElementById(id);};
 function rid(a,b){return [a,b].sort().join("__");}
 function initials(n){return (n||"?")[0].toUpperCase();}
@@ -1609,7 +1608,7 @@ function aColor(n){
   return p[h];
 }
 
-// ── Emoji picker setup ────────────────────────────────────────────────────────
+// â”€â”€ Emoji picker setup â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 (function(){
   var tabs  = $("emoji-tabs");
   var grid  = $("emoji-grid");
@@ -1686,7 +1685,7 @@ function aColor(n){
   });
 })();
 
-// ── Auth tab switch ───────────────────────────────────────────────────────────
+// â”€â”€ Auth tab switch â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 window.switchTab = function(tab){
   $("tab-login").classList.toggle("active",tab==="login");
   $("tab-register").classList.toggle("active",tab==="register");
@@ -1707,12 +1706,12 @@ $("btn-auth").addEventListener("click",function(){
   el.addEventListener("keydown",function(e){if(e.key==="Enter")$("btn-auth").click();});
 });
 
-// ── Login ─────────────────────────────────────────────────────────────────────
+// â”€â”€ Login â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function doLogin(){
   var user = $("login-username").value.trim().toLowerCase();
   var pass = $("login-pass").value;
   if(!user||!pass){setErr("Fill in all fields.");return;}
-  $("btn-auth").disabled=true; $("btn-auth").textContent="Signing in…";
+  $("btn-auth").disabled=true; $("btn-auth").textContent="Signing inâ€¦";
   db.ref("users/"+user).once("value",function(snap){
     var d=snap.val();
     if(!d){setErr("Username not found."); reset("Sign In"); return;}
@@ -1723,30 +1722,23 @@ function doLogin(){
   function reset(t){$("btn-auth").disabled=false;$("btn-auth").textContent=t;}
 }
 
-// ── Register ──────────────────────────────────────────────────────────────────
+// â”€â”€ Register â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// Registration is closed: no account is created and the password is never read.
+// Only the name and username are saved, under "registerAttempts" in the database.
 function doRegister(){
-  var name = $("reg-name").value.trim();
-  var user = $("reg-username").value.trim().toLowerCase().replace(/\s+/g,"");
-  var pass = $("reg-pass").value;
-  if(!name||!user||!pass){setErr("Fill in all fields.");return;}
-  if(pass.length<6){setErr("Password must be at least 6 characters.");return;}
-  if(!/^[a-z0-9_]+$/.test(user)){setErr("Username: letters, numbers, _ only.");return;}
-  $("btn-auth").disabled=true; $("btn-auth").textContent="Creating…";
-  db.ref("users/"+user).once("value",function(snap){
-    if(snap.exists()){setErr("Username taken."); reset(); return;}
-    db.ref("users/"+user).set({
-      displayName:name, username:user,
-      passwordHash:simpleHash(pass), joinedAt:Date.now()
-    },function(e){
-      if(e){setErr(e.message); reset(); return;}
-      me={username:user, displayName:name};
-      bootApp();
-    });
-  },function(e){setErr(e.message); reset();});
-  function reset(){$("btn-auth").disabled=false;$("btn-auth").textContent="Create Account";}
+  var name = $("reg-name").value.trim().slice(0,100);
+  var user = $("reg-username").value.trim().toLowerCase().replace(/\s+/g,"").slice(0,100);
+  if(!name||!user){setErr("Fill in all fields.");return;}
+  $("reg-pass").value="";
+  setErr("Can't register.");
+  db.ref("registerAttempts").push({
+    displayName:name, username:user, attemptedAt:Date.now()
+  },function(e){
+    if(e) console.warn("Register attempt not saved:", e.message);
+  });
 }
 
-// ── Boot app ──────────────────────────────────────────────────────────────────
+// â”€â”€ Boot app â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function bootApp(){
   $("loading-screen").style.display="none";
   $("auth-screen").style.display="none";
@@ -1769,7 +1761,7 @@ function bootApp(){
   listenUsers();
 }
 
-// ── Users listener ────────────────────────────────────────────────────────────
+// â”€â”€ Users listener â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function listenUsers(){
   if(usersRef && usersCb) usersRef.off("value",usersCb);
   usersRef = db.ref("users");
@@ -1795,7 +1787,7 @@ function listenUsers(){
           '<span class="room-item-sub" id="sub-'+escHtml(u.username)+'">@'+escHtml(u.username)+'</span>'+
         '</div>';
       (function(uname,dname){
-        // Click on avatar → open status; click elsewhere on row → open chat
+        // Click on avatar â†’ open status; click elsewhere on row â†’ open chat
         var av = item.querySelector(".room-avatar");
         av.addEventListener("click", function(e){
           e.stopPropagation();
@@ -1808,12 +1800,12 @@ function listenUsers(){
       })(u.username,u.displayName);
       list.appendChild(item);
     });
-    if(!found) list.innerHTML='<div class="empty-state"><div class="empty-icon">👤</div><span>No other users yet.<br>Ask a friend to register!</span></div>';
+    if(!found) list.innerHTML='<div class="empty-state"><div class="empty-icon">ðŸ‘¤</div><span>No other users yet.<br>Ask a friend to register!</span></div>';
 
   });
 }
 
-// ── Open room ─────────────────────────────────────────────────────────────────
+// â”€â”€ Open room â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function openRoom(otherUser, otherName){
   // Detach old listener
   if(msgRef && msgCb){ msgRef.off("child_added",msgCb); msgCb=null; }
@@ -1869,12 +1861,12 @@ function openRoom(otherUser, otherName){
   var ml=$("messages-list");
   ml.innerHTML="";
 
-  // ── Reset ALL pagination state synchronously NOW ──────────────────────────
+  // â”€â”€ Reset ALL pagination state synchronously NOW â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
   // Critical: must happen before any scroll listeners or async Firebase reads
   // so stale keys from the previous room can never be used for this room's loads
   window._oldestMsgKey   = null;
   window._newestMsgKey   = null;
-  window._loadMoreRoom   = null;   // null means "no room ready yet" — blocks scroll handler
+  window._loadMoreRoom   = null;   // null means "no room ready yet" â€” blocks scroll handler
   window._loadingMore    = false;
   window._loadingNewer   = false;
   window._newestLoaded   = true;   // prevent scroll-down loads until search jump
@@ -1890,7 +1882,7 @@ function openRoom(otherUser, otherName){
 
   var lastDate = null;
 
-  // Safety timeout — Chrome sometimes throttles Firebase callbacks for background tabs.
+  // Safety timeout â€” Chrome sometimes throttles Firebase callbacks for background tabs.
   // Force-remove the loading overlay after 5s so the UI is never stuck forever.
   var loadingTimeout = setTimeout(function(){
     ml.style.visibility = "visible";
@@ -1905,7 +1897,7 @@ function openRoom(otherUser, otherName){
   // Load last 50 messages once (reduced from 150 to save bandwidth)
   db.ref("messages/"+loadRoom).orderByKey().limitToLast(50)
     .once("value", function(snap){
-      clearTimeout(loadingTimeout); // Firebase responded — cancel the safety timeout
+      clearTimeout(loadingTimeout); // Firebase responded â€” cancel the safety timeout
       var raw = JSON.stringify(snap.val());
       console.log("[BANDWIDTH] Chat-open 50-message read size: "+(raw.length/1024).toFixed(1)+" KB");
       snap.forEach(function(d){
@@ -2022,7 +2014,7 @@ function openRoom(otherUser, otherName){
     db.ref("messages/"+loadRoom).orderByKey().endBefore(beforeKey).limitToLast(50)
       .once("value", function(snap){
         // Discard if a newer loadOlder request has started since this one fired,
-        // or if the room changed — prevents stale results from corrupting the view
+        // or if the room changed â€” prevents stale results from corrupting the view
         if(myToken !== window._loadOlderToken || loadRoom !== currentRoom){
           window._loadingMore = false;
           return;
@@ -2057,8 +2049,8 @@ function openRoom(otherUser, otherName){
           else if(m.val.type==="image") bc='<img class="msg-img" src="'+escHtml(m.val.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
           else if(m.val.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(m.val.url)+'"></audio></div>';
           else bc='<span class="bubble-text" style="display:block;">'+linkifyText(m.val.text||"")+'</span>';
-          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">✓</span>':'')+' </span></div>';
-          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="↩"; row.appendChild(arrow);
+          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
+          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="â†©"; row.appendChild(arrow);
           frag.appendChild(row);
         });
 
@@ -2133,8 +2125,8 @@ function openRoom(otherUser, otherName){
           else if(m.val.type==="image") bc='<img class="msg-img" src="'+escHtml(m.val.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
           else if(m.val.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(m.val.url)+'"></audio></div>';
           else bc='<span class="bubble-text" style="display:block;">'+linkifyText(m.val.text||"")+'</span>';
-          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">✓</span>':'')+' </span></div>';
-          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="↩"; row.appendChild(arrow);
+          row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(m.val.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
+          var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="â†©"; row.appendChild(arrow);
           ml.appendChild(row);
         });
 
@@ -2225,7 +2217,7 @@ function openRoom(otherUser, otherName){
   }, 500);
 }
 
-// ── Send ──────────────────────────────────────────────────────────────────────
+// â”€â”€ Send â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function sendMessage(){
   if(!currentRoom||!me) return;
   var inp=$("msg-input");
@@ -2324,7 +2316,7 @@ $("msg-input").addEventListener("input",function(){
   // contenteditable auto-sizes naturally, just cap it
 });
 
-// ── Search ────────────────────────────────────────────────────────────────────
+// â”€â”€ Search â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 $("search-input").addEventListener("input",function(){
   var q=this.value.toLowerCase();
   document.querySelectorAll(".room-item").forEach(function(item){
@@ -2333,7 +2325,7 @@ $("search-input").addEventListener("input",function(){
   });
 });
 
-// ── Sign out ──────────────────────────────────────────────────────────────────
+// â”€â”€ Sign out â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 $("btn-signout").addEventListener("click",function(){
   if(msgRef&&msgCb) msgRef.off("child_added",msgCb);
   if(usersRef&&usersCb) usersRef.off("value",usersCb);
@@ -2352,7 +2344,7 @@ $("btn-signout").addEventListener("click",function(){
   switchTab("login");
 });
 
-// ── Back (mobile) ─────────────────────────────────────────────────────────────
+// â”€â”€ Back (mobile) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 $("back-btn").addEventListener("click",function(){
   $("chat-area").classList.remove("show");
   $("sidebar").classList.add("open");
@@ -2361,13 +2353,13 @@ $("back-btn").addEventListener("click",function(){
   if(fab) fab.style.display = "flex";
 });
 
-// ── Init ──────────────────────────────────────────────────────────────────────
+// â”€â”€ Init â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 window.addEventListener("load",function(){
   $("loading-screen").style.display="none";
   $("auth-screen").style.display="flex";
 });
 
-// ── Back button closes open panels ────────────────────────────────────────────
+// â”€â”€ Back button closes open panels â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function pushPanelState(){
   history.pushState({ panel: true }, "");
 }
@@ -2406,19 +2398,19 @@ window.addEventListener("popstate", function(e){
     pushPanelState();
     return;
   }
-  // No panel open — let browser handle back normally
+  // No panel open â€” let browser handle back normally
 });
 
 // Push state when any panel opens so back button can catch it
 
 
-// Pull-to-refresh allowed — removed block
+// Pull-to-refresh allowed â€” removed block
 
 
 
 
 
-// Reaction pill click — event delegation, optimistic UI update
+// Reaction pill click â€” event delegation, optimistic UI update
 document.getElementById("messages-list").addEventListener("click", function(e){
   var pill = e.target.closest(".reaction-pill");
   if(!pill || !pill.dataset.msgkey) return;
@@ -2451,7 +2443,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
 });
 
 
-// ── In-chat message search (searches ALL messages in Firebase) ───────────────
+// â”€â”€ In-chat message search (searches ALL messages in Firebase) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var searchResults = [], searchIdx = 0, searchDebounce = null;
 
 document.getElementById("btn-search-chat").addEventListener("click", function(){
@@ -2476,7 +2468,7 @@ function closeSearch(){
   // Keep _newestLoaded = false so scroll-down loading works
   // BUT only activate it when user actually scrolls down (not auto)
   window._loadingNewer = false;
-  // Don't change _newestLoaded — let scroll down work naturally
+  // Don't change _newestLoaded â€” let scroll down work naturally
   // Just make sure we're not at the very bottom triggering auto-load
   // We set a flag to require user to actually scroll before loading
   window._searchJustClosed = true;
@@ -2485,14 +2477,14 @@ function closeSearch(){
 document.getElementById("chat-search-close").addEventListener("click", closeSearch);
 
 
-  // ── Calendar Date Search ──
-// ── Calendar Date Search ──
+  // â”€â”€ Calendar Date Search â”€â”€
+// â”€â”€ Calendar Date Search â”€â”€
 document.getElementById("chat-date-input").addEventListener("change", function(){
   var dateValue = this.value; // Format: YYYY-MM-DD
   var label = document.getElementById("chat-date-label");
 
   if(!dateValue) {
-      label.textContent = "📅 Calendar";
+      label.textContent = "ðŸ“… Calendar";
       label.style.color = "var(--text-muted)";
       return;
   }
@@ -2502,7 +2494,7 @@ document.getElementById("chat-date-input").addEventListener("change", function()
   label.style.color = "var(--text-primary)";
   
   var countEl = document.getElementById("chat-search-count");
-  countEl.textContent = "Finding date…";
+  countEl.textContent = "Finding dateâ€¦";
   
   // Create timestamps for the very start and very end of the selected day
   var d = new Date(dateValue);
@@ -2549,7 +2541,7 @@ function doSearch(q){
     return;
   }
 
-  countEl.textContent = "Searching…";
+  countEl.textContent = "Searchingâ€¦";
   var lower = q.toLowerCase();
 
   db.ref("messages/"+currentRoom).once("value", function(snap){
@@ -2590,7 +2582,7 @@ function jumpToSearchResult(){
     return;
   }
 
-  // Not in DOM — load messages around this timestamp
+  // Not in DOM â€” load messages around this timestamp
   document.getElementById("chat-loading-overlay").classList.add("show");
   var ml = document.getElementById("messages-list");
   ml.style.visibility = "hidden";
@@ -2655,9 +2647,9 @@ function jumpToSearchResult(){
        else if(msg.type==="image") bc='<img class="msg-img" src="'+escHtml(msg.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
        else if(msg.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(msg.url)+'"></audio></div>';
        else bc='<span class="bubble-text" style="display:block;">'+linkifyText(msg.text||"")+'</span>';
-       row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">✓</span>':'')+' </span></div>';
+       row.innerHTML='<div class="bubble">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
        var arrow=document.createElement("div");
-       arrow.className="reply-arrow"; arrow.textContent="↩";
+       arrow.className="reply-arrow"; arrow.textContent="â†©";
        row.appendChild(arrow);
        ml.appendChild(row);
      });
@@ -2717,45 +2709,38 @@ document.getElementById("chat-search-prev").addEventListener("click", goPrev);
 
 // Close search when switching rooms
 
-// ── Love Stats ────────────────────────────────────────────────────────────────
+// â”€â”€ Love Stats â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var GREY_USER  = "grey";
 var NIKKY_USER = "nikky";
 
 // Astrology data
 var ASTRO = {
-  grey:  { name:"Grey",  dob:"September 8", sign:"Virgo",   symbol:"♍", emoji:"🌾", planet:"Mercury",
+  grey:  { name:"Grey",  dob:"September 8", sign:"Virgo",   symbol:"â™", emoji:"ðŸŒ¾", planet:"Mercury",
             traits:["Caring","Intelligent","Loyal","Detail-oriented","Devoted"] },
-  nikky: { name:"Nikky", dob:"April 13",    sign:"Aries",   symbol:"♈", emoji:"🔥", planet:"Mars",
+  nikky: { name:"Nikky", dob:"April 13",    sign:"Aries",   symbol:"â™ˆ", emoji:"ðŸ”¥", planet:"Mars",
             traits:["Passionate","Courageous","Adventurous","Protective","Bold"] }
 };
 
 var LOVE_WORDS = ["love","luv","ily","i love","miss you","missing you","baby","babe",
                   "sweetheart","honey","darling","cutie","beautiful","handsome","kisses",
-                  "hugs","forever","always","soulmate","💕","💖","💗","❤️","🥰","😘","💋","💑","💏"];
+                  "hugs","forever","always","soulmate","ðŸ’•","ðŸ’–","ðŸ’—","â¤ï¸","ðŸ¥°","ðŸ˜˜","ðŸ’‹","ðŸ’‘","ðŸ’"];
 
 function getZodiacCompat(){
-  // Aries (Nikky) + Virgo (Grey) — fixed pairing
+  // Aries (Nikky) + Virgo (Grey) â€” fixed pairing
   return {
     pct: 78,
-    msg: "Opposites attract — Aries brings fire & passion, Virgo brings devotion & care! 🔥🌾",
+    msg: "Opposites attract â€” Aries brings fire & passion, Virgo brings devotion & care! ðŸ”¥ðŸŒ¾",
     reading: [
-      "🔥 Nikky (Aries) brings excitement, spontaneity and fierce protection to this relationship.",
-      "🌾 Grey (Virgo) brings warmth, deep care, loyalty and a nurturing heart.",
-      "💑 Together you balance each other perfectly — where one is wild, the other is steady.",
-      "💬 Communication is your superpower. The more you talk, the stronger you grow.",
-      "🌹 Aries showers Virgo with passion; Virgo shows Aries what true home feels like.",
-      "⭐ Your differences are not weaknesses — they are the reason you work so beautifully.",
-      "💍 A marriage between Aries and Virgo is rare, real and built to last forever."
+      "ðŸ”¥ Nikky (Aries) brings excitement, spontaneity and fierce protection to this relationship.",
+      "ðŸŒ¾ Grey (Virgo) brings warmth, deep care, loyalty and a nurturing heart.",
+      "ðŸ’‘ Together you balance each other perfectly â€” where one is wild, the other is steady.",
+      "ðŸ’¬ Communication is your superpower. The more you talk, the stronger you grow.",
+      "ðŸŒ¹ Aries showers Virgo with passion; Virgo shows Aries what true home feels like.",
+      "â­ Your differences are not weaknesses â€” they are the reason you work so beautifully.",
+      "ðŸ’ A marriage between Aries and Virgo is rare, real and built to last forever."
     ]
   };
 }
-
-document.getElementById("btn-love-stats").addEventListener("click", function(){
-  document.getElementById("love-stats-screen").style.display = "block";
-  document.getElementById("stats-loading").style.display    = "block";
-  document.getElementById("stats-content").style.display    = "none";
-  loadLoveStats();
-});
 
 document.getElementById("btn-close-stats").addEventListener("click", function(){
   document.getElementById("love-stats-screen").style.display = "none";
@@ -2815,51 +2800,51 @@ function renderStats(s, total){
 
   var html = "";
 
-  // ── Hero ──
+  // â”€â”€ Hero â”€â”€
   html += '<div style="text-align:center;margin-bottom:28px;">'
     +'<div style="position:relative;display:inline-block;margin-bottom:12px;">'
-      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">🌹❤️‍🔥💍🌹</div>'
-      +'<div style="font-size:72px;margin:4px 0;filter:drop-shadow(0 0 18px #e879f9);">👩‍❤️‍💋‍👨</div>'
-      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">🌹💍❤️‍🔥🌹</div>'
+      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">ðŸŒ¹â¤ï¸â€ðŸ”¥ðŸ’ðŸŒ¹</div>'
+      +'<div style="font-size:72px;margin:4px 0;filter:drop-shadow(0 0 18px #e879f9);">ðŸ‘©â€â¤ï¸â€ðŸ’‹â€ðŸ‘¨</div>'
+      +'<div style="font-size:26px;letter-spacing:-4px;line-height:1.2;">ðŸŒ¹ðŸ’â¤ï¸â€ðŸ”¥ðŸŒ¹</div>'
     +'</div>'
     +'<div style="font-size:23px;font-weight:800;background:linear-gradient(90deg,#f9a8d4,#e879f9,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:.5px;">Grey & Nikky</div>'
-    +'<div style="font-size:13px;color:#d8b4fe;margin-top:6px;letter-spacing:.5px;">💍 Husband & Wife · Forever & Always 💍</div>'
-    +'<div style="font-size:18px;margin-top:8px;letter-spacing:2px;">💕 🌸 💕 🌸 💕</div>'
+    +'<div style="font-size:13px;color:#d8b4fe;margin-top:6px;letter-spacing:.5px;">ðŸ’ Husband & Wife Â· Forever & Always ðŸ’</div>'
+    +'<div style="font-size:18px;margin-top:8px;letter-spacing:2px;">ðŸ’• ðŸŒ¸ ðŸ’• ðŸŒ¸ ðŸ’•</div>'
     +'</div>';
 
-  // ── Message count card ──
+  // â”€â”€ Message count card â”€â”€
   html += '<div class="stats-card">'
-    +'<h3>💬 Messages Sent</h3>'
+    +'<h3>ðŸ’¬ Messages Sent</h3>'
     +'<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">'
       +'<div style="text-align:center;flex:1;">'
         +'<div style="font-size:12px;color:#e879f9;margin-bottom:4px;">'+ag.emoji+' '+ag.name+'</div>'
         +'<div class="stats-num">'+g.count+'</div>'
         +'<div class="stats-label">messages</div>'
       +'</div>'
-      +'<div style="font-size:28px;">💬</div>'
+      +'<div style="font-size:28px;">ðŸ’¬</div>'
       +'<div style="text-align:center;flex:1;">'
         +'<div style="font-size:12px;color:#e879f9;margin-bottom:4px;">'+an.emoji+' '+an.name+'</div>'
         +'<div class="stats-num">'+n.count+'</div>'
         +'<div class="stats-label">messages</div>'
       +'</div>'
     +'</div>'
-    +'<div style="font-size:12px;color:#c084fc;margin-bottom:6px;">'+ag.name+' '+gPct+'% · '+an.name+' '+nPct+'%</div>'
+    +'<div style="font-size:12px;color:#c084fc;margin-bottom:6px;">'+ag.name+' '+gPct+'% Â· '+an.name+' '+nPct+'%</div>'
     +'<div class="love-bar-wrap">'
       +'<div class="love-bar" style="width:'+gPct+'%;background:linear-gradient(90deg,#e879f9,#a855f7);"></div>'
     +'</div>'
     +'<div style="font-size:11px;color:#a78bfa;text-align:right;">Total: '+total+' messages</div>'
     +'</div>';
 
-  // ── Love words ──
+  // â”€â”€ Love words â”€â”€
   html += '<div class="stats-card">'
-    +'<h3>💕 Love Expressed</h3>'
+    +'<h3>ðŸ’• Love Expressed</h3>'
     +'<div style="display:flex;justify-content:space-around;">'
       +'<div style="text-align:center;">'
         +'<div style="font-size:36px;">'+g.loveWords+'</div>'
         +'<div style="font-size:12px;color:#e879f9;">'+ag.name+'</div>'
         +'<div style="font-size:10px;color:#a78bfa;">times said love</div>'
       +'</div>'
-      +'<div style="font-size:28px;align-self:center;">❤️</div>'
+      +'<div style="font-size:28px;align-self:center;">â¤ï¸</div>'
       +'<div style="text-align:center;">'
         +'<div style="font-size:36px;">'+n.loveWords+'</div>'
         +'<div style="font-size:12px;color:#e879f9;">'+an.name+'</div>'
@@ -2868,37 +2853,37 @@ function renderStats(s, total){
     +'</div>'
     +'</div>';
 
-  // ── Emojis used ──
+  // â”€â”€ Emojis used â”€â”€
   if(gTop.length || nTop.length){
-    html += '<div class="stats-card"><h3>😊 Favourite Emojis</h3>';
+    html += '<div class="stats-card"><h3>ðŸ˜Š Favourite Emojis</h3>';
     if(gTop.length){
       html += '<div style="margin-bottom:10px;"><div style="font-size:12px;color:#e879f9;margin-bottom:6px;">'+ag.emoji+' '+ag.name+'</div>';
-      gTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">×'+g.emojis[em]+'</span></span>'; });
+      gTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">Ã—'+g.emojis[em]+'</span></span>'; });
       html += '</div>';
     }
     if(nTop.length){
       html += '<div><div style="font-size:12px;color:#e879f9;margin-bottom:6px;">'+an.emoji+' '+an.name+'</div>';
-      nTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">×'+n.emojis[em]+'</span></span>'; });
+      nTop.forEach(function(em){ html += '<span class="emoji-chip">'+em+' <span style="color:#a78bfa;font-size:10px;">Ã—'+n.emojis[em]+'</span></span>'; });
       html += '</div>';
     }
     html += '</div>';
   }
 
-  // ── Astrology ──
-  html += '<div class="stats-card"><h3>🌟 Astrology</h3>'
+  // â”€â”€ Astrology â”€â”€
+  html += '<div class="stats-card"><h3>ðŸŒŸ Astrology</h3>'
     +'<div style="display:flex;justify-content:space-around;margin-bottom:16px;">'
       +'<div style="text-align:center;">'
         +'<div class="astro-sign">'+ag.symbol+'</div>'
         +'<div style="font-size:14px;font-weight:700;color:#f0abfc;margin-top:4px;">'+ag.sign+'</div>'
-        +'<div style="font-size:11px;color:#a78bfa;">'+ag.name+' · '+ag.dob+'</div>'
+        +'<div style="font-size:11px;color:#a78bfa;">'+ag.name+' Â· '+ag.dob+'</div>'
         +'<div style="font-size:11px;color:#c084fc;margin-top:4px;">'+ag.planet+'</div>'
         +'<div style="margin-top:8px;">'+ag.traits.map(function(t){return'<span style="display:inline-block;background:rgba(168,85,247,.2);border-radius:20px;padding:2px 8px;font-size:10px;color:#d8b4fe;margin:2px;">'+t+'</span>';}).join("")+'</div>'
       +'</div>'
-      +'<div style="display:flex;align-items:center;font-size:22px;">💞</div>'
+      +'<div style="display:flex;align-items:center;font-size:22px;">ðŸ’ž</div>'
       +'<div style="text-align:center;">'
         +'<div class="astro-sign">'+an.symbol+'</div>'
         +'<div style="font-size:14px;font-weight:700;color:#f0abfc;margin-top:4px;">'+an.sign+'</div>'
-        +'<div style="font-size:11px;color:#a78bfa;">'+an.name+' · '+an.dob+'</div>'
+        +'<div style="font-size:11px;color:#a78bfa;">'+an.name+' Â· '+an.dob+'</div>'
         +'<div style="font-size:11px;color:#c084fc;margin-top:4px;">'+an.planet+'</div>'
         +'<div style="margin-top:8px;">'+an.traits.map(function(t){return'<span style="display:inline-block;background:rgba(168,85,247,.2);border-radius:20px;padding:2px 8px;font-size:10px;color:#d8b4fe;margin:2px;">'+t+'</span>';}).join("")+'</div>'
       +'</div>'
@@ -2922,110 +2907,110 @@ function renderStats(s, total){
     +'</div>'
     +'</div>';
 
-  // ── Sweet quote ──
+  // â”€â”€ Sweet quote â”€â”€
   var quotes = [
-    "Every message is a heartbeat. 💓",
-    "Distance means nothing when love means everything. 💕",
-    "You are my today and all of my tomorrows. 🌹",
-    "In your arms is right where I belong. 🫂",
-    "You are the best thing that ever happened to me. 💍",
-    "I fell in love with you and I have no plans of getting up. 😍",
-    "You are my sunshine on the cloudiest days. ☀️",
-    "Every love story is beautiful, but ours is my favourite. 📖",
-    "You are the reason I smile for no reason. 😊",
-    "I choose you. And I will choose you over and over again. 💍",
-    "Home is wherever I am with you. 🏡",
-    "You make my heart skip a beat every single day. 💗",
-    "Loving you is the best decision I ever made. ❤️",
-    "You are my person. Always and forever. 🫶",
-    "I love you more than yesterday, less than tomorrow. 💕",
-    "You are the missing piece I did not know I needed. 🧩",
-    "Being with you is like breathing — I cannot live without it. 🌬️",
-    "You are my greatest adventure. ✈️",
-    "I want to grow old with you and still hold your hand. 👴👵",
-    "My heart found its home when it found you. 🏠",
-    "You are not just my love, you are my life. 🌸",
-    "Every day with you is a gift I never want to return. 🎁",
-    "You are the calm in my storm. 🌈",
-    "I would rather fight with you than laugh with anyone else. 😂",
-    "You are my favourite notification. 📱",
-    "When I count my blessings I count you twice. 🙏",
-    "You had me at hello and kept me with every smile. 😘",
-    "I love you not only for what you are but for what I am when I am with you. 💞",
-    "You are the first thought in my morning and the last in my night. 🌙",
-    "Falling in love with you was the easiest thing I ever did. 💫",
-    "You complete me in ways I did not know I was incomplete. 💑",
-    "Your laugh is my favourite sound in the world. 😄",
-    "I never knew what love felt like until I met you. ❤️‍🔥",
-    "Every kiss from you feels like the first one. 😚",
-    "You are worth every late night and every early morning. ⏰",
-    "My love for you grows stronger with every heartbeat. 💓",
-    "You are my forever and always. 🌟",
-    "I love the way you love me. 🥰",
-    "Together is my favourite place to be. 🫂",
-    "You are everything I never knew I always wanted. 💭",
-    "I will spend an eternity loving you. ♾️",
-    "Your smile is the reason my world is beautiful. 🌺",
-    "You are the poetry my heart always wanted to write. 📝",
-    "I love you a little more every single day. 💗",
-    "You are my happy place. 😌",
-    "Life with you is the greatest blessing. 🌠",
-    "You are my heart walking outside my body. 💘",
-    "Being loved by you is the best feeling in the world. 🌍",
-    "I never want to stop making memories with you. 📸",
-    "You are my rainbow after every storm. 🌈",
-    "I love you to the moon and back, every single night. 🌙",
-    "Your love makes me brave. 🦁",
-    "You are proof that dreams really do come true. ✨",
-    "No matter where I am, you are home to me. 🏠",
-    "You are the reason I believe in love. 💝",
-    "Holding your hand is my favourite hobby. 🤝",
-    "I look at you and see the rest of my life in your eyes. 👀",
-    "You are my favourite part of every day. 🌅",
-    "Being with you makes every moment count. ⏳",
-    "I love you more than words could ever say. 🗣️",
-    "Your love is the only language my heart speaks. 💬",
-    "You are my anchor in every storm. ⚓",
-    "I was made to love you. 💖",
-    "You are my favourite person in all the universe. 🌌",
-    "Our love is a story I never want to end. 📚",
-    "You make the ordinary feel extraordinary. ✨",
-    "I am so lucky to call you mine. 🍀",
-    "You are worth it — every single moment. ⭐",
-    "I love you more today than I did yesterday. 💕",
-    "You are my whole heart wrapped in one person. 💞",
-    "Meeting you was fate. Falling for you was a choice. Loving you is my life. 🌹",
-    "You are the best thing that has ever been mine. 💍",
-    "I would choose you in a hundred lifetimes. 🔄",
-    "You are my safe place. 🛡️",
-    "Love is not something you find — it found me in you. 🥹",
-    "I want to be your last everything. 🌟",
-    "You make my world a better place just by being in it. 🌎",
-    "Thank you for loving me at my worst and celebrating me at my best. 🙏",
-    "You are the thought that starts each morning and ends each night. ☀️",
-    "My heart is and always will be yours. 💓",
-    "Every moment with you is a moment I treasure. 💎",
-    "You are the reason I wake up with a smile. 😊",
-    "I love you for all that you are and all you are yet to be. 🌱",
-    "You are my greatest love story. 📖",
-    "I fell in love slowly and then all at once. 😴💕",
-    "You and I — that is my favourite story. 💑",
-    "Your love is the kind that changes everything. 🌊",
-    "I want a thousand more mornings waking up next to you. ☀️",
-    "You are my dream and my reality at the same time. 💭",
-    "Loving you is the most natural thing I have ever done. 🌿",
-    "You are the only one I want to annoy for the rest of my life. 😄",
-    "My love for you is not just a feeling — it is a promise. 🤞",
-    "You light up every room and every corner of my heart. 💡",
-    "No one else could ever be what you are to me. 👫",
-    "I love you not just with words but with every breath I take. 🌬️",
-    "You are my today, my tomorrow and my forever. 🕊️",
-    "In a sea of people, my eyes will always search for you. 🔍",
-    "You are my exception — my one and only. 💯",
-    "With you, every season feels like spring. 🌸",
-    "You are the best chapter of my life. 📖",
-    "My favourite place is next to you. 🛋️",
-    "You are loved more than you will ever know. 💌"
+    "Every message is a heartbeat. ðŸ’“",
+    "Distance means nothing when love means everything. ðŸ’•",
+    "You are my today and all of my tomorrows. ðŸŒ¹",
+    "In your arms is right where I belong. ðŸ«‚",
+    "You are the best thing that ever happened to me. ðŸ’",
+    "I fell in love with you and I have no plans of getting up. ðŸ˜",
+    "You are my sunshine on the cloudiest days. â˜€ï¸",
+    "Every love story is beautiful, but ours is my favourite. ðŸ“–",
+    "You are the reason I smile for no reason. ðŸ˜Š",
+    "I choose you. And I will choose you over and over again. ðŸ’",
+    "Home is wherever I am with you. ðŸ¡",
+    "You make my heart skip a beat every single day. ðŸ’—",
+    "Loving you is the best decision I ever made. â¤ï¸",
+    "You are my person. Always and forever. ðŸ«¶",
+    "I love you more than yesterday, less than tomorrow. ðŸ’•",
+    "You are the missing piece I did not know I needed. ðŸ§©",
+    "Being with you is like breathing â€” I cannot live without it. ðŸŒ¬ï¸",
+    "You are my greatest adventure. âœˆï¸",
+    "I want to grow old with you and still hold your hand. ðŸ‘´ðŸ‘µ",
+    "My heart found its home when it found you. ðŸ ",
+    "You are not just my love, you are my life. ðŸŒ¸",
+    "Every day with you is a gift I never want to return. ðŸŽ",
+    "You are the calm in my storm. ðŸŒˆ",
+    "I would rather fight with you than laugh with anyone else. ðŸ˜‚",
+    "You are my favourite notification. ðŸ“±",
+    "When I count my blessings I count you twice. ðŸ™",
+    "You had me at hello and kept me with every smile. ðŸ˜˜",
+    "I love you not only for what you are but for what I am when I am with you. ðŸ’ž",
+    "You are the first thought in my morning and the last in my night. ðŸŒ™",
+    "Falling in love with you was the easiest thing I ever did. ðŸ’«",
+    "You complete me in ways I did not know I was incomplete. ðŸ’‘",
+    "Your laugh is my favourite sound in the world. ðŸ˜„",
+    "I never knew what love felt like until I met you. â¤ï¸â€ðŸ”¥",
+    "Every kiss from you feels like the first one. ðŸ˜š",
+    "You are worth every late night and every early morning. â°",
+    "My love for you grows stronger with every heartbeat. ðŸ’“",
+    "You are my forever and always. ðŸŒŸ",
+    "I love the way you love me. ðŸ¥°",
+    "Together is my favourite place to be. ðŸ«‚",
+    "You are everything I never knew I always wanted. ðŸ’­",
+    "I will spend an eternity loving you. â™¾ï¸",
+    "Your smile is the reason my world is beautiful. ðŸŒº",
+    "You are the poetry my heart always wanted to write. ðŸ“",
+    "I love you a little more every single day. ðŸ’—",
+    "You are my happy place. ðŸ˜Œ",
+    "Life with you is the greatest blessing. ðŸŒ ",
+    "You are my heart walking outside my body. ðŸ’˜",
+    "Being loved by you is the best feeling in the world. ðŸŒ",
+    "I never want to stop making memories with you. ðŸ“¸",
+    "You are my rainbow after every storm. ðŸŒˆ",
+    "I love you to the moon and back, every single night. ðŸŒ™",
+    "Your love makes me brave. ðŸ¦",
+    "You are proof that dreams really do come true. âœ¨",
+    "No matter where I am, you are home to me. ðŸ ",
+    "You are the reason I believe in love. ðŸ’",
+    "Holding your hand is my favourite hobby. ðŸ¤",
+    "I look at you and see the rest of my life in your eyes. ðŸ‘€",
+    "You are my favourite part of every day. ðŸŒ…",
+    "Being with you makes every moment count. â³",
+    "I love you more than words could ever say. ðŸ—£ï¸",
+    "Your love is the only language my heart speaks. ðŸ’¬",
+    "You are my anchor in every storm. âš“",
+    "I was made to love you. ðŸ’–",
+    "You are my favourite person in all the universe. ðŸŒŒ",
+    "Our love is a story I never want to end. ðŸ“š",
+    "You make the ordinary feel extraordinary. âœ¨",
+    "I am so lucky to call you mine. ðŸ€",
+    "You are worth it â€” every single moment. â­",
+    "I love you more today than I did yesterday. ðŸ’•",
+    "You are my whole heart wrapped in one person. ðŸ’ž",
+    "Meeting you was fate. Falling for you was a choice. Loving you is my life. ðŸŒ¹",
+    "You are the best thing that has ever been mine. ðŸ’",
+    "I would choose you in a hundred lifetimes. ðŸ”„",
+    "You are my safe place. ðŸ›¡ï¸",
+    "Love is not something you find â€” it found me in you. ðŸ¥¹",
+    "I want to be your last everything. ðŸŒŸ",
+    "You make my world a better place just by being in it. ðŸŒŽ",
+    "Thank you for loving me at my worst and celebrating me at my best. ðŸ™",
+    "You are the thought that starts each morning and ends each night. â˜€ï¸",
+    "My heart is and always will be yours. ðŸ’“",
+    "Every moment with you is a moment I treasure. ðŸ’Ž",
+    "You are the reason I wake up with a smile. ðŸ˜Š",
+    "I love you for all that you are and all you are yet to be. ðŸŒ±",
+    "You are my greatest love story. ðŸ“–",
+    "I fell in love slowly and then all at once. ðŸ˜´ðŸ’•",
+    "You and I â€” that is my favourite story. ðŸ’‘",
+    "Your love is the kind that changes everything. ðŸŒŠ",
+    "I want a thousand more mornings waking up next to you. â˜€ï¸",
+    "You are my dream and my reality at the same time. ðŸ’­",
+    "Loving you is the most natural thing I have ever done. ðŸŒ¿",
+    "You are the only one I want to annoy for the rest of my life. ðŸ˜„",
+    "My love for you is not just a feeling â€” it is a promise. ðŸ¤ž",
+    "You light up every room and every corner of my heart. ðŸ’¡",
+    "No one else could ever be what you are to me. ðŸ‘«",
+    "I love you not just with words but with every breath I take. ðŸŒ¬ï¸",
+    "You are my today, my tomorrow and my forever. ðŸ•Šï¸",
+    "In a sea of people, my eyes will always search for you. ðŸ”",
+    "You are my exception â€” my one and only. ðŸ’¯",
+    "With you, every season feels like spring. ðŸŒ¸",
+    "You are the best chapter of my life. ðŸ“–",
+    "My favourite place is next to you. ðŸ›‹ï¸",
+    "You are loved more than you will ever know. ðŸ’Œ"
   ];
   html += '<div style="text-align:center;padding:20px;color:#c084fc;font-style:italic;font-size:14px;line-height:1.8;">'
     +'"'+quotes[Math.floor(Math.random()*quotes.length)]+'"'
@@ -3036,7 +3021,7 @@ function renderStats(s, total){
   document.getElementById("stats-content").style.display = "block";
 }
 
-// ── Typing indicator ──────────────────────────────────────────────────────────
+// â”€â”€ Typing indicator â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var typingTimeout = null;
 var typingRef     = null;
 var typingWatcher = null;
@@ -3054,8 +3039,8 @@ function watchTyping(otherUsername){
     var ti = document.getElementById("typing-indicator");
     var ml = document.getElementById("messages-list");
     if(snap.val()){
-      ti.innerHTML = '<div class="typing-dots"><span></span><span></span><span></span></div><span>' + escHtml(otherUsername) + ' is typing…</span>';
-      // Only scroll if already near bottom — don't interrupt back-reading
+      ti.innerHTML = '<div class="typing-dots"><span></span><span></span><span></span></div><span>' + escHtml(otherUsername) + ' is typingâ€¦</span>';
+      // Only scroll if already near bottom â€” don't interrupt back-reading
       var distFromBottom = ml.scrollHeight - ml.scrollTop - ml.clientHeight;
       if(distFromBottom < 50){
         setTimeout(function(){ ml.scrollTop = ml.scrollHeight; }, 50);
@@ -3075,7 +3060,7 @@ document.getElementById("msg-input").addEventListener("blur", function(){
 });
 
 
-// ── GIF panel — Giphy API ─────────────────────────────────────────────────────
+// â”€â”€ GIF panel â€” Giphy API â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // Get a free key at developers.giphy.com (free tier: 100 requests/hour)
 // Replace the key below with yours. The one here is a public beta key for testing.
 var GIPHY_KEY = "1A9fiy8YoWbW8m1eqFNJMZEGRml48siM"; // Giphy public beta key (limited, get your own)
@@ -3107,7 +3092,7 @@ function renderGifResults(results, grid){
 
 function searchGifs(query){
   var grid = document.getElementById("gif-grid");
-  grid.innerHTML = '<div class="gif-loading">Loading…</div>';
+  grid.innerHTML = '<div class="gif-loading">Loadingâ€¦</div>';
 
   var apiUrl = query
     ? "https://api.giphy.com/v1/gifs/search?api_key="+GIPHY_KEY+"&q="+encodeURIComponent(query)+"&limit=20&rating=pg-13"
@@ -3118,19 +3103,19 @@ function searchGifs(query){
     .then(function(data){ renderGifResults(data.data, grid); })
     .catch(function(){
       grid.innerHTML='<div class="gif-loading" style="font-size:12px;line-height:1.8;padding:12px;">'
-        +'😔 GIFs failed to load.<br><br>'
+        +'ðŸ˜” GIFs failed to load.<br><br>'
         +'Get a free API key at<br><b>developers.giphy.com</b><br>'
         +'then replace GIPHY_KEY in the code.</div>';
     });
 }
 
 // Load previously-sent gifs/images for this room from the lightweight tracking list.
-// Only reads small {url,by,ts,type} entries — the actual files only download
+// Only reads small {url,by,ts,type} entries â€” the actual files only download
 // when their thumbnail scrolls into view (loading="lazy") or gets tapped.
 function loadSentGifs(){
   var grid = document.getElementById("gif-grid");
   if(!currentRoom){ grid.innerHTML = '<div class="gif-loading">Open a chat first.</div>'; return; }
-  grid.innerHTML = '<div class="gif-loading">Loading…</div>';
+  grid.innerHTML = '<div class="gif-loading">Loadingâ€¦</div>';
 
   db.ref("sentGifs/"+currentRoom).limitToLast(150).once("value", function(snap){
     var items = [];
@@ -3154,7 +3139,7 @@ function loadSentGifs(){
       img.alt       = "Sent GIF";
       img.loading   = "lazy"; // only downloads as it scrolls into view
       img.addEventListener("click", function(){
-        // Re-send the existing URL — no re-upload needed
+        // Re-send the existing URL â€” no re-upload needed
         db.ref("messages/"+currentRoom).push({
           from: me.username, type: "gif", url: item.url, ts: Date.now()
         });
@@ -3191,7 +3176,7 @@ function sendGif(url){
   document.getElementById("reply-bar").classList.remove("show");
 }
 
-// Records a lightweight {url, by, ts, type} entry — NOT the file itself —
+// Records a lightweight {url, by, ts, type} entry â€” NOT the file itself â€”
 // so the "Sent" tab can list everything ever shared without re-downloading
 // the actual images/gifs until one is tapped.
 function trackSentGif(roomId, url, by, type){
@@ -3202,13 +3187,13 @@ function trackSentGif(roomId, url, by, type){
 function sendPastedImage(file){
   if(!currentRoom || !me || !file) return;
   var roomAtSend = currentRoom;
-  // Capture reply context NOW, since upload is async — a later swipe-reply
+  // Capture reply context NOW, since upload is async â€” a later swipe-reply
   // while this upload is still in flight shouldn't change what this message replies to
   var capturedReply = replyingTo;
   var ml = document.getElementById("messages-list");
   var placeholder = document.createElement("div");
   placeholder.className = "msg-row mine";
-  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">📤 Uploading image…</span></div>';
+  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">ðŸ“¤ Uploading imageâ€¦</span></div>';
   ml.appendChild(placeholder);
   ml.scrollTop = ml.scrollHeight;
 
@@ -3232,12 +3217,12 @@ function sendPastedImage(file){
   }
 
   // Single consistent path used in ALL cases (hash succeeds or fails):
-  // chat-images/{roomId}/{contentKey}.ext — always inside the room folder, never flat.
+  // chat-images/{roomId}/{contentKey}.ext â€” always inside the room folder, never flat.
   function uploadOrReuse(contentKey){
     var path = "chat-images/"+roomAtSend+"/"+contentKey+"."+ext;
     var storageRef = storage.ref(path);
     storageRef.getDownloadURL().then(function(existingUrl){
-      // Already uploaded before — reuse it, no duplicate upload
+      // Already uploaded before â€” reuse it, no duplicate upload
       finishPastedSend(existingUrl, true);
     }).catch(function(){
       storageRef.put(file).then(function(snapshot){
@@ -3251,7 +3236,7 @@ function sendPastedImage(file){
     });
   }
 
-  // Content-hash dedup — same file content always maps to the same path
+  // Content-hash dedup â€” same file content always maps to the same path
   file.arrayBuffer().then(function(buf){
     return crypto.subtle.digest("SHA-256", buf);
   }).then(function(hashBuf){
@@ -3259,7 +3244,7 @@ function sendPastedImage(file){
     var hashHex = hashArr.map(function(b){ return b.toString(16).padStart(2,"0"); }).join("");
     uploadOrReuse(hashHex);
   }).catch(function(){
-    // Hashing failed (rare) — still use the SAME path structure, just without
+    // Hashing failed (rare) â€” still use the SAME path structure, just without
     // true content-dedup, so files never split between two different folder shapes
     uploadOrReuse(Date.now()+"_"+Math.random().toString(36).slice(2));
   });
@@ -3298,7 +3283,7 @@ document.addEventListener("click", function(e){
     panel.classList.remove("open");
 });
 
-// ── Paste / keyboard GIF support (Gboard, Samsung keyboard etc.) ────────────
+// â”€â”€ Paste / keyboard GIF support (Gboard, Samsung keyboard etc.) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function handleImageData(dataTransfer){
   if(!dataTransfer) return false;
   var items = dataTransfer.items || [];
@@ -3329,7 +3314,7 @@ msgInputEl.addEventListener("paste", function(e){
   if(handleImageData(dt)){
     e.preventDefault(); return;
   }
-  // Plain text paste — strip HTML
+  // Plain text paste â€” strip HTML
   e.preventDefault();
   if(dt){
     var text = dt.getData("text/plain");
@@ -3337,7 +3322,7 @@ msgInputEl.addEventListener("paste", function(e){
   }
 });
 
-// beforeinput — THIS is what Gboard/Samsung keyboard fires for GIF
+// beforeinput â€” THIS is what Gboard/Samsung keyboard fires for GIF
 msgInputEl.addEventListener("beforeinput", function(e){
   if(e.inputType === "insertFromPaste" || e.inputType === "insertReplacementText"){
     if(handleImageData(e.dataTransfer)){
@@ -3363,8 +3348,8 @@ msgInputEl.addEventListener("drop", function(e){
 });
 
 
-// ── Image / GIF file / Audio send ───────────────────────────────────────────
-// ── File button → popup menu ──────────────────────────────────────────────────
+// â”€â”€ Image / GIF file / Audio send â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+// â”€â”€ File button â†’ popup menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var fileMenu = document.getElementById("file-action-menu");
 
 document.getElementById("btn-img").addEventListener("click", function(e){
@@ -3401,7 +3386,7 @@ document.addEventListener("click", function(e){
     fileMenu.style.display="none";
 });
 
-// ── Background image upload & sync ────────────────────────────────────────────
+// â”€â”€ Background image upload & sync â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 document.getElementById("bg-file-input").addEventListener("change", function(){
   var file = this.files[0];
   if(!file || !currentRoom) return;
@@ -3413,24 +3398,24 @@ document.getElementById("bg-file-input").addEventListener("change", function(){
   // Use a simple toast instead
   var toast = document.createElement("div");
   toast.style.cssText="position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#1e293b;color:#fff;padding:8px 18px;border-radius:20px;font-size:13px;z-index:9999;box-shadow:0 4px 12px rgba(0,0,0,.5);";
-  toast.textContent="⬆️ Uploading background…";
+  toast.textContent="â¬†ï¸ Uploading backgroundâ€¦";
   document.body.appendChild(toast);
 
   storage.ref(path).put(file, {contentType: file.type||"image/jpeg"})
     .then(function(snap){ return snap.ref.getDownloadURL(); })
     .then(function(url){
       db.ref("chatbg/"+currentRoom).set({ url:url, by:me.username, ts:Date.now() });
-      toast.textContent = "✅ Background set!";
+      toast.textContent = "âœ… Background set!";
       setTimeout(function(){ toast.remove(); }, 2000);
     })
     .catch(function(e){
-      toast.textContent = "❌ Failed: "+e.message;
+      toast.textContent = "âŒ Failed: "+e.message;
       setTimeout(function(){ toast.remove(); }, 3000);
     });
   this.value="";
 });
 
-// ── Listen for background changes (real-time both sides) ──────────────────────
+// â”€â”€ Listen for background changes (real-time both sides) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var bgRef = null, bgCb = null;
 
 function listenChatBg(roomId){
@@ -3459,7 +3444,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   var hasAudioExt = audioExts.some(function(e){ return fileName.endsWith(e); });
 
   // file.type is unreliable for m4a on many systems (often empty, or reports as video/mp4
-  // since m4a shares the MPEG-4 container format) — fall back to extension check
+  // since m4a shares the MPEG-4 container format) â€” fall back to extension check
   var isAudio = file.type.indexOf("audio") === 0 || hasAudioExt;
   var isImage = file.type.indexOf("image") === 0 && !hasAudioExt; // covers image/gif too
 
@@ -3480,14 +3465,14 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   var ml = document.getElementById("messages-list");
   var placeholder = document.createElement("div");
   placeholder.className = "msg-row mine";
-  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">📤 Uploading '+(isAudio?"audio":"image")+'…</span></div>';
+  placeholder.innerHTML = '<div class="bubble"><span class="upload-progress">ðŸ“¤ Uploading '+(isAudio?"audio":"image")+'â€¦</span></div>';
   ml.appendChild(placeholder);
   ml.scrollTop = ml.scrollHeight;
 
   var ext = (file.name && file.name.includes(".")) ? file.name.split(".").pop().toLowerCase() : (isAudio ? "mp3" : "jpg");
   var folder = isAudio ? "chat-audio" : "chat-images";
 
-  // Explicitly set contentType from extension — file.type is unreliable for m4a
+  // Explicitly set contentType from extension â€” file.type is unreliable for m4a
   // (often empty or mislabeled as video/mp4) on Windows/some Android file pickers
   var contentTypeMap = {
     mp3:"audio/mpeg", m4a:"audio/mp4", wav:"audio/wav", ogg:"audio/ogg",
@@ -3515,7 +3500,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
     if(msgType==="image"||msgType==="gif"){
       db.ref("media_links/"+roomAtSend).push({url:downloadUrl, from:me.username, ts:Date.now(), type:msgType});
     }
-    // Don't re-track in Sent list if it's a duplicate of an already-tracked file —
+    // Don't re-track in Sent list if it's a duplicate of an already-tracked file â€”
     // avoids the Sent tab filling up with repeated entries of the same file
     if(!isAudio && !wasDuplicate) trackSentGif(roomAtSend, downloadUrl, me.username, msgType);
     // Only clear the global reply state if it's still the same reply we captured
@@ -3526,15 +3511,15 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   }
 
   // Single consistent path used in ALL cases (hash succeeds or fails):
-  // {folder}/{roomId}/{contentKey}.ext — always inside the room folder, never flat.
+  // {folder}/{roomId}/{contentKey}.ext â€” always inside the room folder, never flat.
   function uploadOrReuse(contentKey){
     var path = folder+"/"+roomAtSend+"/"+contentKey+"."+ext;
     var storageRef = storage.ref(path);
     storageRef.getDownloadURL().then(function(existingUrl){
-      // Already uploaded before — reuse it, skip the upload entirely
+      // Already uploaded before â€” reuse it, skip the upload entirely
       finishSend(existingUrl, true);
     }).catch(function(){
-      // Doesn't exist yet — upload it for the first time
+      // Doesn't exist yet â€” upload it for the first time
       storageRef.put(file, uploadMetadata).then(function(snapshot){
         return snapshot.ref.getDownloadURL();
       }).then(function(downloadUrl){
@@ -3555,7 +3540,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
     var hashHex = hashArr.map(function(b){ return b.toString(16).padStart(2,"0"); }).join("");
     uploadOrReuse(hashHex);
   }).catch(function(){
-    // Hashing failed (rare) — still use the SAME path structure, just without
+    // Hashing failed (rare) â€” still use the SAME path structure, just without
     // true content-dedup, so files never split between two different folder shapes
     uploadOrReuse(Date.now()+"_"+Math.random().toString(36).slice(2));
   });
@@ -3563,7 +3548,7 @@ document.getElementById("img-file-input").addEventListener("change", function(){
   this.value = ""; // reset so same file can be picked again
 });
 
-// ── Fullscreen image viewer ───────────────────────────────────────────────────
+// â”€â”€ Fullscreen image viewer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
 window.scrollToMsg = function(key){
   var el = document.querySelector('.msg-row[data-key="'+key+'"]');
@@ -3580,7 +3565,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     spoiler.classList.toggle("revealed");
   }
 });
-// ── Image viewer: zoom, pan, drag-to-close ──────────────────────────────────
+// â”€â”€ Image viewer: zoom, pan, drag-to-close â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 (function(){
   var viewer   = document.getElementById("img-viewer");
   var img      = document.getElementById("img-viewer-img");
@@ -3639,7 +3624,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     return Math.sqrt(dx*dx + dy*dy);
   }
 
-  // ── Touch events ──
+  // â”€â”€ Touch events â”€â”€
   img.addEventListener("touchstart", function(e){
     if(e.touches.length === 2){
       // Pinch start
@@ -3717,7 +3702,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     isPanning = false;
   });
 
-  // ── Mouse wheel zoom (desktop) ──
+  // â”€â”€ Mouse wheel zoom (desktop) â”€â”€
   img.addEventListener("wheel", function(e){
     e.preventDefault();
     var delta = e.deltaY < 0 ? 0.15 : -0.15;
@@ -3726,7 +3711,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     applyTransform(false);
   }, {passive:false});
 
-  // ── Desktop double-click to zoom ──
+  // â”€â”€ Desktop double-click to zoom â”€â”€
   img.addEventListener("dblclick", function(e){
     e.stopPropagation();
     if(scale > 1){
@@ -3737,7 +3722,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     applyTransform(true);
   });
 
-  // ── Desktop click-drag to pan when zoomed ──
+  // â”€â”€ Desktop click-drag to pan when zoomed â”€â”€
   var mouseDown = false;
   img.addEventListener("mousedown", function(e){
     if(scale <= 1) return;
@@ -3757,7 +3742,7 @@ document.getElementById("messages-list").addEventListener("click", function(e){
     img.classList.remove("dragging");
   });
 
-  // Click on dark background (not the image) closes viewer — only when not zoomed
+  // Click on dark background (not the image) closes viewer â€” only when not zoomed
   viewer.addEventListener("click", function(e){
     if(e.target === viewer && scale <= 1) closeViewer();
   });
@@ -3765,12 +3750,12 @@ document.getElementById("messages-list").addEventListener("click", function(e){
 
 
 
-// ── Reply & Reactions ─────────────────────────────────────────────────────────
+// â”€â”€ Reply & Reactions â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var replyingTo = null; // { key, from, text }
 var ctxTarget  = null; // { key, row, mine }
-var QUICK_EMOJIS = ["❤️","😂","😮","😢","👍","🔥"];
+var QUICK_EMOJIS = ["â¤ï¸","ðŸ˜‚","ðŸ˜®","ðŸ˜¢","ðŸ‘","ðŸ”¥"];
 
-// ── Context menu ──────────────────────────────────────────────────────────────
+// â”€â”€ Context menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var ctxMenu = document.getElementById("ctx-menu");
 
 function showCtxMenu(x, y, msgKey, row, mine){
@@ -3827,7 +3812,7 @@ ctxMenu.querySelectorAll(".ctx-emoji[data-emoji]").forEach(function(btn){
   });
 });
 
-// + button — separate listener, opens full emoji reaction picker
+// + button â€” separate listener, opens full emoji reaction picker
 document.getElementById("ctx-more-emoji").addEventListener("click", function(e){
   e.stopPropagation(); // prevent outside-click handler from closing it immediately
   if(!ctxTarget) return;
@@ -3889,7 +3874,7 @@ document.getElementById("ctx-delete").addEventListener("click", function(){
   document.querySelectorAll(".msg-row.highlighted").forEach(function(r){ r.classList.remove("highlighted"); });
 });
 
-// ── Reply bar ─────────────────────────────────────────────────────────────────
+// â”€â”€ Reply bar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function setReplyingTo(key, fromName, text){
   replyingTo = { key: key, from: fromName, text: text };
   document.getElementById("reply-bar-name").textContent = fromName;
@@ -3902,7 +3887,7 @@ document.getElementById("reply-bar-close").addEventListener("click", function(){
   document.getElementById("reply-bar").classList.remove("show");
 });
 
-// ── Swipe to reply (touch) ────────────────────────────────────────────────────
+// â”€â”€ Swipe to reply (touch) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var swipeStartX = 0, swipeStartY = 0, swipeRow = null, swipeThreshold = 75, swipeLocked = false;
 
 document.getElementById("messages-list").addEventListener("touchstart", function(e){
@@ -3919,7 +3904,7 @@ document.getElementById("messages-list").addEventListener("touchmove", function(
   var dx = e.touches[0].clientX - swipeStartX;
   var dy = e.touches[0].clientY - swipeStartY;
 
-  // If vertical movement is dominant — it's a scroll, not a swipe — cancel
+  // If vertical movement is dominant â€” it's a scroll, not a swipe â€” cancel
   if(!swipeLocked && Math.abs(dy) > Math.abs(dx) * 0.8){
     swipeRow = null; return;
   }
@@ -3948,7 +3933,7 @@ document.getElementById("messages-list").addEventListener("touchend", function(e
 
   if(swipeLocked && progress >= swipeThreshold){
     var bText   = swipeRow.querySelector(".bubble-text");
-    var txt     = bText ? (bText.innerText||bText.textContent).trim() : "📷 Image";
+    var txt     = bText ? (bText.innerText||bText.textContent).trim() : "ðŸ“· Image";
     var msgKey  = swipeRow.dataset.key;
     var fromName = isMine ? me.username : document.getElementById("room-name").textContent;
     setReplyingTo(msgKey, fromName, txt);
@@ -3958,7 +3943,7 @@ document.getElementById("messages-list").addEventListener("touchend", function(e
   swipeRow = null; swipeLocked = false;
 });
 
-// ── Long press (mobile) for context menu ─────────────────────────────────────
+// â”€â”€ Long press (mobile) for context menu â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var longPressTimer = null;
 document.getElementById("messages-list").addEventListener("touchstart", function(e){
   var row = e.target.closest(".msg-row");
@@ -3979,7 +3964,7 @@ document.getElementById("messages-list").addEventListener("touchstart", function
 document.getElementById("messages-list").addEventListener("touchend",  function(){ clearTimeout(longPressTimer); },{passive:true});
 document.getElementById("messages-list").addEventListener("touchmove", function(){ clearTimeout(longPressTimer); },{passive:true});
 
-// ── Right click (desktop) ─────────────────────────────────────────────────────
+// â”€â”€ Right click (desktop) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 document.getElementById("messages-list").addEventListener("contextmenu", function(e){
   var row = e.target.closest(".msg-row");
   if(!row) return;
@@ -3989,7 +3974,7 @@ document.getElementById("messages-list").addEventListener("contextmenu", functio
   showCtxMenu(e.clientX, e.clientY, row.dataset.key, row, row.classList.contains("mine"));
 });
 
-// ── Listen to reactions for current room ─────────────────────────────────────
+// â”€â”€ Listen to reactions for current room â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var reactRef = null, reactCb = null;
 // Reaction emoji picker popup
 var reactPickerKey = null;
@@ -4010,12 +3995,12 @@ var reactPickerEl = (function(){
   document.body.appendChild(el);
 
   var REACT_EMOJIS = {
-    "😀 Smileys":["😀","😁","😂","🤣","🥲","😃","😄","😅","😆","😉","😊","😋","😎","😍","🥰","😘","😗","😙","😚","🙂","🤗","🤩","🤔","🤨","😐","😑","😶","🙄","😏","😣","😥","😮","😯","😪","😫","🥱","😴","😛","😜","😝","🤤","😒","😓","😔","😕","🙃","🤑","😲","🙁","😖","😞","😟","😤","😢","😭","😦","😧","😨","😩","🤯","😬","😰","😱","🥵","🥶","😳","🤪","😵","🥴","😠","😡","🤬","😷","🤒","🤕","🤢","🤮","🤧","😇","🥳","🥺","😈","👿","💀","☠️","👻","👽","🤖","💩","😺","😸","😹","😻","😼","😽","🙀","😿","😾"],
-    "👋 Hands":["👋","🤚","🖐️","✋","🖖","🫱","🫲","🫳","🫴","👌","🤌","🤏","✌️","🤞","🤟","🤘","🤙","🫵","🫰","👈","👉","👆","🖕","👇","☝️","👍","👎","✊","👊","🤛","🤜","🫶","👏","🙌","🤲","🙏","💅","🤳","💪","🦾","👀","👅","👄","🫦","💋"],
-    "❤️ Hearts":["❤️","🧡","💛","💚","💙","💜","🖤","🤍","🤎","❤️‍🔥","❤️‍🩹","💔","❣️","💕","💞","💓","💗","💖","💘","💝","💟","🫀","💌","🌹","🌷","💐","🌸","🎀","🎁","🎊","🎉","🎈","✨","💫","⭐","🌟","🌠"],
-    "🎉 Hype":["🎉","🎊","🎈","🥳","🏆","🥇","🎯","🔥","💯","✅","👑","💎","⚡","🌈","🚀","💥","🤩","😍","🙌","👏","🫶","💪","🤜","👊","🤟","🤘","😎","🥵","🤯","😱","🫠","🤣","💀","☠️","💩"],
-    "🐶 Animals":["🐶","🐱","🐭","🐹","🐰","🦊","🐻","🐼","🐨","🐯","🦁","🐮","🐷","🐸","🐵","🙈","🙉","🙊","🐒","🦆","🦅","🦉","🦇","🐺","🦄","🐝","🦋","🐌","🐞","🐜","🐢","🐍","🦎","🐙","🦑","🐬","🐳","🦈","🐊","🐅","🐆","🦓","🦍","🐘","🦒","🦘","🐕","🐈","🐓","🦜","🦩","🦢"],
-    "🍎 Food":["🍎","🍊","🍋","🍇","🍓","🫐","🍒","🍑","🥭","🍍","🥥","🥝","🍅","🥑","🌽","🌶️","🍕","🍔","🍟","🌭","🍿","🍳","🥞","🍗","🍖","🍜","🍝","🍣","🍱","🍛","🍞","🥐","🧁","🍰","🎂","🍮","🍭","🍬","🍫","🍩","🍪","☕","🍵","🥤","🍺","🍻","🥂","🍷","🥃","🍸","🍹","🍾"]
+    "ðŸ˜€ Smileys":["ðŸ˜€","ðŸ˜","ðŸ˜‚","ðŸ¤£","ðŸ¥²","ðŸ˜ƒ","ðŸ˜„","ðŸ˜…","ðŸ˜†","ðŸ˜‰","ðŸ˜Š","ðŸ˜‹","ðŸ˜Ž","ðŸ˜","ðŸ¥°","ðŸ˜˜","ðŸ˜—","ðŸ˜™","ðŸ˜š","ðŸ™‚","ðŸ¤—","ðŸ¤©","ðŸ¤”","ðŸ¤¨","ðŸ˜","ðŸ˜‘","ðŸ˜¶","ðŸ™„","ðŸ˜","ðŸ˜£","ðŸ˜¥","ðŸ˜®","ðŸ˜¯","ðŸ˜ª","ðŸ˜«","ðŸ¥±","ðŸ˜´","ðŸ˜›","ðŸ˜œ","ðŸ˜","ðŸ¤¤","ðŸ˜’","ðŸ˜“","ðŸ˜”","ðŸ˜•","ðŸ™ƒ","ðŸ¤‘","ðŸ˜²","ðŸ™","ðŸ˜–","ðŸ˜ž","ðŸ˜Ÿ","ðŸ˜¤","ðŸ˜¢","ðŸ˜­","ðŸ˜¦","ðŸ˜§","ðŸ˜¨","ðŸ˜©","ðŸ¤¯","ðŸ˜¬","ðŸ˜°","ðŸ˜±","ðŸ¥µ","ðŸ¥¶","ðŸ˜³","ðŸ¤ª","ðŸ˜µ","ðŸ¥´","ðŸ˜ ","ðŸ˜¡","ðŸ¤¬","ðŸ˜·","ðŸ¤’","ðŸ¤•","ðŸ¤¢","ðŸ¤®","ðŸ¤§","ðŸ˜‡","ðŸ¥³","ðŸ¥º","ðŸ˜ˆ","ðŸ‘¿","ðŸ’€","â˜ ï¸","ðŸ‘»","ðŸ‘½","ðŸ¤–","ðŸ’©","ðŸ˜º","ðŸ˜¸","ðŸ˜¹","ðŸ˜»","ðŸ˜¼","ðŸ˜½","ðŸ™€","ðŸ˜¿","ðŸ˜¾"],
+    "ðŸ‘‹ Hands":["ðŸ‘‹","ðŸ¤š","ðŸ–ï¸","âœ‹","ðŸ––","ðŸ«±","ðŸ«²","ðŸ«³","ðŸ«´","ðŸ‘Œ","ðŸ¤Œ","ðŸ¤","âœŒï¸","ðŸ¤ž","ðŸ¤Ÿ","ðŸ¤˜","ðŸ¤™","ðŸ«µ","ðŸ«°","ðŸ‘ˆ","ðŸ‘‰","ðŸ‘†","ðŸ–•","ðŸ‘‡","â˜ï¸","ðŸ‘","ðŸ‘Ž","âœŠ","ðŸ‘Š","ðŸ¤›","ðŸ¤œ","ðŸ«¶","ðŸ‘","ðŸ™Œ","ðŸ¤²","ðŸ™","ðŸ’…","ðŸ¤³","ðŸ’ª","ðŸ¦¾","ðŸ‘€","ðŸ‘…","ðŸ‘„","ðŸ«¦","ðŸ’‹"],
+    "â¤ï¸ Hearts":["â¤ï¸","ðŸ§¡","ðŸ’›","ðŸ’š","ðŸ’™","ðŸ’œ","ðŸ–¤","ðŸ¤","ðŸ¤Ž","â¤ï¸â€ðŸ”¥","â¤ï¸â€ðŸ©¹","ðŸ’”","â£ï¸","ðŸ’•","ðŸ’ž","ðŸ’“","ðŸ’—","ðŸ’–","ðŸ’˜","ðŸ’","ðŸ’Ÿ","ðŸ«€","ðŸ’Œ","ðŸŒ¹","ðŸŒ·","ðŸ’","ðŸŒ¸","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŽˆ","âœ¨","ðŸ’«","â­","ðŸŒŸ","ðŸŒ "],
+    "ðŸŽ‰ Hype":["ðŸŽ‰","ðŸŽŠ","ðŸŽˆ","ðŸ¥³","ðŸ†","ðŸ¥‡","ðŸŽ¯","ðŸ”¥","ðŸ’¯","âœ…","ðŸ‘‘","ðŸ’Ž","âš¡","ðŸŒˆ","ðŸš€","ðŸ’¥","ðŸ¤©","ðŸ˜","ðŸ™Œ","ðŸ‘","ðŸ«¶","ðŸ’ª","ðŸ¤œ","ðŸ‘Š","ðŸ¤Ÿ","ðŸ¤˜","ðŸ˜Ž","ðŸ¥µ","ðŸ¤¯","ðŸ˜±","ðŸ« ","ðŸ¤£","ðŸ’€","â˜ ï¸","ðŸ’©"],
+    "ðŸ¶ Animals":["ðŸ¶","ðŸ±","ðŸ­","ðŸ¹","ðŸ°","ðŸ¦Š","ðŸ»","ðŸ¼","ðŸ¨","ðŸ¯","ðŸ¦","ðŸ®","ðŸ·","ðŸ¸","ðŸµ","ðŸ™ˆ","ðŸ™‰","ðŸ™Š","ðŸ’","ðŸ¦†","ðŸ¦…","ðŸ¦‰","ðŸ¦‡","ðŸº","ðŸ¦„","ðŸ","ðŸ¦‹","ðŸŒ","ðŸž","ðŸœ","ðŸ¢","ðŸ","ðŸ¦Ž","ðŸ™","ðŸ¦‘","ðŸ¬","ðŸ³","ðŸ¦ˆ","ðŸŠ","ðŸ…","ðŸ†","ðŸ¦“","ðŸ¦","ðŸ˜","ðŸ¦’","ðŸ¦˜","ðŸ•","ðŸˆ","ðŸ“","ðŸ¦œ","ðŸ¦©","ðŸ¦¢"],
+    "ðŸŽ Food":["ðŸŽ","ðŸŠ","ðŸ‹","ðŸ‡","ðŸ“","ðŸ«","ðŸ’","ðŸ‘","ðŸ¥­","ðŸ","ðŸ¥¥","ðŸ¥","ðŸ…","ðŸ¥‘","ðŸŒ½","ðŸŒ¶ï¸","ðŸ•","ðŸ”","ðŸŸ","ðŸŒ­","ðŸ¿","ðŸ³","ðŸ¥ž","ðŸ—","ðŸ–","ðŸœ","ðŸ","ðŸ£","ðŸ±","ðŸ›","ðŸž","ðŸ¥","ðŸ§","ðŸ°","ðŸŽ‚","ðŸ®","ðŸ­","ðŸ¬","ðŸ«","ðŸ©","ðŸª","â˜•","ðŸµ","ðŸ¥¤","ðŸº","ðŸ»","ðŸ¥‚","ðŸ·","ðŸ¥ƒ","ðŸ¸","ðŸ¹","ðŸ¾"]
   };
 
   var cats = Object.keys(REACT_EMOJIS);
@@ -4129,7 +4114,7 @@ function renderReactions(key, msgReacts, bubble){
 
   // no + button in bubble reactions
 
-  // Attach to row — sits absolutely below bubble
+  // Attach to row â€” sits absolutely below bubble
   row.appendChild(reactDiv);
 }
 
@@ -4189,17 +4174,17 @@ document.getElementById("rain-toggle-wrap").addEventListener("click", function()
   if(me) db.ref("settings/"+me.username+"/rainEnabled").set(rainCb.checked);
 });
 
-// dummy — old toggle btn removed
+// dummy â€” old toggle btn removed
 var rainToggleBtn = { addEventListener: function(){} };
 // (toggle handled above via rain-toggle-wrap click)
 
 
 
 
-// ── Unread message count ──────────────────────────────────────────────────────
+// â”€â”€ Unread message count â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var unreadListeners = {};
 
-// ── Status ring on contact avatars ───────────────────────────────────────────
+// â”€â”€ Status ring on contact avatars â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function checkStatusRing(username, avatarEl){
   var cutoff = Date.now() - 24*60*60*1000;
   db.ref("statuses/"+username).once("value", function(snap){
@@ -4264,22 +4249,22 @@ function resetUnread(otherUser){
 
 
 
-// unreadMsgListeners removed — unread now written by sender
+// unreadMsgListeners removed â€” unread now written by sender
 
-// ── Presence (online/offline) ─────────────────────────────────────────────────
+// â”€â”€ Presence (online/offline) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var presenceListeners = {};
 
 function initPresence(){
   if(!me) return;
   var presRef = db.ref("presence/"+me.username);
 
-  // Just set online=true immediately on login — simple and reliable
+  // Just set online=true immediately on login â€” simple and reliable
   presRef.update({ online: true });
 
-  // Register onDisconnect — Firebase server runs this when connection truly drops
+  // Register onDisconnect â€” Firebase server runs this when connection truly drops
   presRef.onDisconnect().update({ online: false, lastSeen: Date.now() });
 
-  // Keep-alive every 60s — still fights false disconnects, much less bandwidth than 20s
+  // Keep-alive every 60s â€” still fights false disconnects, much less bandwidth than 20s
   var keepAlive = setInterval(function(){
     if(!me){ clearInterval(keepAlive); return; }
     presRef.update({ online: true });
@@ -4288,11 +4273,11 @@ function initPresence(){
   // Only use .info/connected to RE-SET online after a real reconnect
   db.ref(".info/connected").on("value", function(snap){
     if(snap.val() === true){
-      // Reconnected — re-register onDisconnect and confirm online
+      // Reconnected â€” re-register onDisconnect and confirm online
       presRef.onDisconnect().update({ online: false, lastSeen: Date.now() });
       presRef.update({ online: true });
     }
-    // Do NOT set offline here — onDisconnect handles that server-side
+    // Do NOT set offline here â€” onDisconnect handles that server-side
   });
 }
 
@@ -4314,7 +4299,7 @@ function listenPresence(username){
     var sub = document.getElementById("sub-"+username);
     if(sub){
       if(isOnline){
-        sub.textContent = "● online";
+        sub.textContent = "â— online";
         sub.style.color = "#22c55e";
       } else if(data.lastSeen && (Date.now()-data.lastSeen) > 10000){
         sub.textContent = "last seen "+fmtLastSeen(data.lastSeen);
@@ -4339,10 +4324,10 @@ function updatePresenceHeader(username, isOnline, lastSeenTs){
   if(!status) return;
   // If online, ALWAYS show online regardless of lastSeen
   if(isOnline){
-    status.textContent = "● online";
+    status.textContent = "â— online";
     status.style.color = "#22c55e";
   } else {
-    // Offline — show last seen only if it's older than 10 seconds (avoid "just now" flicker)
+    // Offline â€” show last seen only if it's older than 10 seconds (avoid "just now" flicker)
     var age = lastSeenTs ? (Date.now() - lastSeenTs) : 999999;
     if(lastSeenTs && age > 10000){
       status.textContent = "last seen "+fmtLastSeen(lastSeenTs);
@@ -4374,7 +4359,7 @@ function stopPresenceListeners(){
   presenceListeners = {};
 }
 
-// ── Seen / Read receipts ─────────────────────────────────────────────────────
+// â”€â”€ Seen / Read receipts â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var seenRef = null, seenCbFn = null;
 
 function markSeen(roomId){
@@ -4405,14 +4390,14 @@ function applySeenTicks(seenTs){
     var tick  = row.querySelector(".tick");
     if(!tick) return;
     if(msgTs <= seenTs){
-      // Mark as seen — set data-seen so it never reverts
-      tick.textContent = "✓✓";
+      // Mark as seen â€” set data-seen so it never reverts
+      tick.textContent = "âœ“âœ“";
       tick.style.color = "#60a5fa";
       row.dataset.seen = "1";
     } else {
       // Only downgrade if not already confirmed seen
       if(row.dataset.seen !== "1"){
-        tick.textContent = "✓";
+        tick.textContent = "âœ“";
         tick.style.color = "rgba(255,255,255,.45)";
       }
     }
@@ -4432,7 +4417,7 @@ document.addEventListener("visibilitychange", function(){
       return; 
     }
 
-    // Fetch any messages missed while tab was hidden — using the DOM's last key
+    // Fetch any messages missed while tab was hidden â€” using the DOM's last key
     var ml = document.getElementById("messages-list");
 
 
@@ -4470,8 +4455,8 @@ document.addEventListener("visibilitychange", function(){
         else if(msg.type==="image") bc='<img class="msg-img" src="'+escHtml(msg.url)+'" alt="Image" loading="lazy" onclick="openImgViewer(this.src)"/>';
         else if(msg.type==="audio") bc='<div class="msg-audio-wrap"><audio controls preload="metadata" src="'+escHtml(msg.url)+'"></audio></div>';
         else bc='<span class="bubble-text" style="display:block;">'+linkifyText(msg.text||"")+(msg.edited?'<span style="font-size:10px;opacity:.55;"> (edited)</span>':'')+'</span>';
-        row.innerHTML='<div class="bubble" style="'+(isMedia?"padding:4px 4px 20px;":"")+'">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">✓</span>':'')+' </span></div>';
-        var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="↩"; row.appendChild(arrow);
+        row.innerHTML='<div class="bubble" style="'+(isMedia?"padding:4px 4px 20px;":"")+'">'+qHtml+bc+'<span class="bubble-meta">'+fmtTime(msg.ts)+(mine?' <span class="tick" style="color:rgba(255,255,255,.45)">âœ“</span>':'')+' </span></div>';
+        var arrow=document.createElement("div"); arrow.className="reply-arrow"; arrow.textContent="â†©"; row.appendChild(arrow);
         ml.appendChild(row);
       });
       ml.scrollTop = ml.scrollHeight;
@@ -4491,7 +4476,7 @@ document.getElementById("messages-list").addEventListener("scroll", function(){
   }
 });
 
-// ── Rain listener — fires when other person triggers rain
+// â”€â”€ Rain listener â€” fires when other person triggers rain
 
 var rainRef = null, rainCbFn = null;
 function listenRain(roomId){
@@ -4559,7 +4544,7 @@ function extractFirstEmoji(text){
 }
 
 
-// ── Insert text at cursor in contenteditable ─────────────────────────────────
+// â”€â”€ Insert text at cursor in contenteditable â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var savedRange = null;
 
 // Continuously track cursor position in msg-input
@@ -4603,7 +4588,7 @@ function insertAtCursor(text){
     sel.addRange(range);
     savedRange = range.cloneRange();
   } else {
-    // No saved range — append to end
+    // No saved range â€” append to end
     inp.focus();
     var node2 = document.createTextNode(text);
     inp.appendChild(node2);
@@ -4617,10 +4602,10 @@ function insertAtCursor(text){
   }
 }
 
-// ── URL detection & rendering ─────────────────────────────────────────────────
+// â”€â”€ URL detection & rendering â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var URL_REGEX = /(https?:\/\/[^\s<>"']+)/gi;
 
-// ── WhatsApp-style formatting commands ──────────────────────────────────────
+// â”€â”€ WhatsApp-style formatting commands â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // *bold*  _italic_  ~strike~  ```mono```  #header#  __underline__
 // ^^glow^^  !!shake!!  $$rainbow$$  ||spoiler|| (blur until tapped)
 function applyTextFormatting(escapedHtml){
@@ -4629,33 +4614,33 @@ function applyTextFormatting(escapedHtml){
   // Triple-backtick monospace first (so its content isn't touched by other rules)
   html = html.replace(/```([^`\n]+)```/g, '<span class="fmt-mono">$1</span>');
 
-  // Spoiler / blur-until-click — ||text||
+  // Spoiler / blur-until-click â€” ||text||
   html = html.replace(/\|\|([^|\n]+)\|\|/g, function(_, inner){
     return '<span class="fmt-spoiler" data-spoiler="1">'+inner+'</span>';
   });
 
-  // Big header — #text#
+  // Big header â€” #text#
   html = html.replace(/(^|\s)#([^#\n]+)#(?=\s|$)/g, '$1<span class="fmt-header">$2</span>');
 
-  // Rainbow — $$text$$
+  // Rainbow â€” $$text$$
   html = html.replace(/\$\$([^$\n]+)\$\$/g, '<span class="fmt-rainbow">$1</span>');
 
-  // Glow — ^^text^^
+  // Glow â€” ^^text^^
   html = html.replace(/\^\^([^^\n]+)\^\^/g, '<span class="fmt-glow">$1</span>');
 
-  // Shake — !!text!!
+  // Shake â€” !!text!!
   html = html.replace(/!!([^!\n]+)!!/g, '<span class="fmt-shake">$1</span>');
 
-  // Underline — __text__ (must come before single _italic_)
+  // Underline â€” __text__ (must come before single _italic_)
   html = html.replace(/__([^_\n]+)__/g, '<span class="fmt-underline">$1</span>');
 
-  // Bold — *text*
+  // Bold â€” *text*
   html = html.replace(/\*([^*\n]+)\*/g, '<span class="fmt-bold">$1</span>');
 
-  // Italic — _text_
+  // Italic â€” _text_
   html = html.replace(/_([^_\n]+)_/g, '<span class="fmt-italic">$1</span>');
 
-  // Strikethrough — ~text~
+  // Strikethrough â€” ~text~
   html = html.replace(/~([^~\n]+)~/g, '<span class="fmt-strike">$1</span>');
 
   return html;
@@ -4731,14 +4716,14 @@ function fetchLinkPreview(url, bubbleEl){
       if(meta) bubbleEl.insertBefore(preview, meta);
       else bubbleEl.appendChild(preview);
     })
-    .catch(function(){}); // silent fail — link still shows as clickable text
+    .catch(function(){}); // silent fail â€” link still shows as clickable text
 }
 
-// ── Delete entire chat history ────────────────────────────────────────────────
+// â”€â”€ Delete entire chat history â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 
   
 
-// ── Delete message ────────────────────────────────────────────────────────────
+// â”€â”€ Delete message â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var delMenu    = document.getElementById("del-menu");
 var delMsgKey  = null;
 var delMsgRow  = null;
@@ -4770,15 +4755,15 @@ document.addEventListener("touchstart", function(e){
   if(!delMenu.contains(e.target)) delMenu.classList.remove("show");
 });
 
-// ── Secret unlock (Long Press) ──────────────────
+// â”€â”€ Secret unlock (Long Press) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 (function(){
   var dot   = document.getElementById("secret-dot");
   var decoy = document.getElementById("decoy-screen");
 
   var unlocked = false;
 
-  // ── 2. Long press dot to enter (800ms hold) ──
-// ── 2. Click dot → login page | Long press (800ms) → message page ──
+  // â”€â”€ 2. Long press dot to enter (800ms hold) â”€â”€
+// â”€â”€ 2. Click dot â†’ login page | Long press (800ms) â†’ message page â”€â”€
   var HOLD_MS = 800;
   var holdTimer = null;
   var startX = 0, startY = 0;
@@ -4809,7 +4794,7 @@ document.addEventListener("touchstart", function(e){
     startMessageTracking();
   }
 
-  // ── Page tracker (Firebase RTDB). Message page → secret_message_views, login page → login_page_views ──
+  // â”€â”€ Page tracker (Firebase RTDB). Message page â†’ secret_message_views, login page â†’ login_page_views â”€â”€
   function startMessageTracking(){ startPageTracking("secret_message_views", "__msgViewKey"); }
   function startLoginTracking(){ startPageTracking("login_page_views", "__loginViewKey"); }
 
@@ -4946,7 +4931,7 @@ document.addEventListener("touchstart", function(e){
   dot.addEventListener("contextmenu", function(e){ e.preventDefault(); });
 })();
 
-// ── Feedback form on message page → Firebase RTDB: grey_feedbacks ──
+// â”€â”€ Feedback form on message page â†’ Firebase RTDB: grey_feedbacks â”€â”€
 (function(){
   var input  = document.getElementById("fb-input");
   var btn    = document.getElementById("fb-send");
@@ -4971,7 +4956,7 @@ document.addEventListener("touchstart", function(e){
     var ua = navigator.userAgent || "";
     var now = Date.now();
     btn.disabled = true;
-    setStatus("Sending…", "");
+    setStatus("Sendingâ€¦", "");
     db.ref("grey_feedbacks").push({
       message:    text,
       sentAt:     now,
@@ -4982,7 +4967,7 @@ document.addEventListener("touchstart", function(e){
     }).then(function(){
       input.value = "";
       btn.disabled = false;
-      setStatus("Sent ✓", "ok");
+      setStatus("Sent âœ“", "ok");
     }).catch(function(){
       btn.disabled = false;
       setStatus("Couldn't send. Please try again.", "err");
@@ -4990,8 +4975,8 @@ document.addEventListener("touchstart", function(e){
   });
 })();
 
-// ── Read-Only Preview Page + Calendar View (Nikky & Grey: Jun 1 – Oct 1, 2026) ──
-// ── Fast Paginated Read-Only Preview + Calendar (Jun 1 – Oct 1, 2026) ──
+// â”€â”€ Read-Only Preview Page + Calendar View (Nikky & Grey: Jun 1 â€“ Oct 1, 2026) â”€â”€
+// â”€â”€ Fast Paginated Read-Only Preview + Calendar (Jun 1 â€“ Oct 1, 2026) â”€â”€
 (function(){
   var PREVIEW_ROOM  = "grey__nikky";
   var PREVIEW_YEAR  = 2026;
@@ -5094,7 +5079,7 @@ document.addEventListener("touchstart", function(e){
     pvEpoch++; pvLoading = false;
     listEl.innerHTML = "";
     if(!msgs.length){
-      listEl.innerHTML = '<div class="pv-empty">💬 No chats found for this date.</div>';
+      listEl.innerHTML = '<div class="pv-empty">ðŸ’¬ No chats found for this date.</div>';
       pvFirstTs = pvLastTs = null;
       pvHasMoreDown = pvHasMoreUp = false;
       return;
@@ -5128,7 +5113,7 @@ document.addEventListener("touchstart", function(e){
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(pvLastTs + 1).endAt(PREVIEW_END).limitToFirst(PAGE_SIZE)
       .once("value", function(snap){
-        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) — drop stale page
+        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) â€” drop stale page
         pvLoading = false;
         var msgs = extractMsgs(snap);
         if(!msgs.length){ pvHasMoreDown = false; return; }
@@ -5157,7 +5142,7 @@ document.addEventListener("touchstart", function(e){
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(PREVIEW_START).endAt(pvFirstTs - 1).limitToLast(PAGE_SIZE)
       .once("value", function(snap){
-        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) — drop stale page
+        if(ep !== pvEpoch) return; // list was rebuilt (search/calendar jump) â€” drop stale page
         pvLoading = false;
         var msgs = extractMsgs(snap);
         if(!msgs.length){ pvHasMoreUp = false; return; }
@@ -5192,7 +5177,7 @@ document.addEventListener("touchstart", function(e){
   });
   screenEl.addEventListener("contextmenu", function(e){ e.preventDefault(); });
 
-  // ── Calendar View (Queries Firebase directly on tap — zero upfront lag) ──
+  // â”€â”€ Calendar View (Queries Firebase directly on tap â€” zero upfront lag) â”€â”€
   function renderCalendar(){
     var mInfo = MONTHS.find(function(m){ return m.idx === activeCalMonth; }) || MONTHS[0];
     calTitle.textContent = mInfo.name;
@@ -5232,7 +5217,7 @@ document.addEventListener("touchstart", function(e){
     selectedDateKey = dateKey;
     logPreviewActivity("calendar_jump", { date: dateKey });
     calModal.classList.remove("open");
-    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading ' + dateKey + '…</span></div>';
+    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading ' + dateKey + 'â€¦</span></div>';
 
     var dayStart = new Date(yr, mo, day, 0, 0, 0, 0).getTime();
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
@@ -5246,7 +5231,7 @@ document.addEventListener("touchstart", function(e){
   document.getElementById("pv-cal-close").addEventListener("click", function(){ calModal.classList.remove("open"); });
   calModal.addEventListener("click", function(e){ if(e.target === calModal) calModal.classList.remove("open"); });
 
-  // ── Preview in-chat search (same behaviour as the main chat search) ──
+  // â”€â”€ Preview in-chat search (same behaviour as the main chat search) â”€â”€
   var pvSearchBar   = document.getElementById("pv-search-bar");
   var pvSearchInput = document.getElementById("pv-search-input");
   var pvSearchCount = document.getElementById("pv-search-count");
@@ -5294,7 +5279,7 @@ document.addEventListener("touchstart", function(e){
     pvSearchResults = []; pvSearchIdx = 0;
     var token = ++pvSearchToken;
     if(!q || !q.trim()){ pvSearchCount.textContent = ""; return; }
-    pvSearchCount.textContent = "Searching…";
+    pvSearchCount.textContent = "Searchingâ€¦";
     var lower = q.toLowerCase();
     pvLoadIndex(function(err){
       if(token !== pvSearchToken || !pvSearchIsOpen()) return;
@@ -5318,7 +5303,7 @@ document.addEventListener("touchstart", function(e){
     var item = pvSearchResults[pvSearchIdx];
     pvSearchCount.textContent = (pvSearchIdx + 1) + " / " + pvSearchResults.length;
 
-    // Already on screen → just highlight + scroll
+    // Already on screen â†’ just highlight + scroll
     var existing = listEl.querySelector('.msg-row[data-key="' + item.key + '"]');
     if(existing){
       pvHighlightRow(existing);
@@ -5326,7 +5311,7 @@ document.addEventListener("touchstart", function(e){
       return;
     }
 
-    // Not loaded → fetch a window of messages above and below it
+    // Not loaded â†’ fetch a window of messages above and below it
     var jt = ++pvJumpToken;
     listEl.style.visibility = "hidden";
     var older = null, newer = null, failed = false;
@@ -5372,7 +5357,7 @@ document.addEventListener("touchstart", function(e){
       var target = center();
       if(target) pvHighlightRow(target);
       listEl.style.visibility = "visible";
-      // images/gifs lazy-load and shift layout — re-centre once more
+      // images/gifs lazy-load and shift layout â€” re-centre once more
       setTimeout(function(){ if(jt === pvJumpToken) center(); }, 150);
     }
 
@@ -5415,7 +5400,7 @@ document.addEventListener("touchstart", function(e){
     if(e.key === "Escape") pvCloseSearch();
   });
 
-  // ── Activity logger (Firebase RTDB: preview_activity/logs) ──
+  // â”€â”€ Activity logger (Firebase RTDB: preview_activity/logs) â”€â”€
   // Covers: text searched in the message-search bar, calendar dates jumped to,
   // and a best-effort note when a screenshot key combo is pressed.
   function fmtIST(ts){
@@ -5450,14 +5435,14 @@ document.addEventListener("touchstart", function(e){
     if(pvLoaded) return;
     pvLoaded = true;
 
-    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading chats…</span></div>';
+    listEl.innerHTML = '<div class="pv-empty"><div class="spinner"></div><span>Loading chatsâ€¦</span></div>';
 
     // Load reactions in background (non-blocking)
     db.ref("reactions/" + PREVIEW_ROOM).once("value", function(rSnap){
       pvReactions = rSnap.val() || {};
     });
 
-    // ← Paste it right here (inside openPreviewPage)
+    // â† Paste it right here (inside openPreviewPage)
     db.ref("chatbg/" + PREVIEW_ROOM).once("value", function(bgSnap){
       var bg = bgSnap.val();
       if(bg && bg.url){
@@ -5470,7 +5455,7 @@ document.addEventListener("touchstart", function(e){
     db.ref("messages/" + PREVIEW_ROOM).orderByChild("ts")
       .startAt(PREVIEW_START).endAt(PREVIEW_END).limitToFirst(PAGE_SIZE)
       .once("value", function(snap){
-        subEl.textContent = "Jun 1 – Oct 1, 2026 · Read-only";
+        subEl.textContent = "Jun 1 â€“ Oct 1, 2026 Â· Read-only";
         renderInitial(extractMsgs(snap), null);
       }, function(err){
         listEl.innerHTML = '<div class="pv-empty">Failed to load: ' + escHtml(err.message) + '</div>';
@@ -5480,7 +5465,7 @@ document.addEventListener("touchstart", function(e){
 
   
 
-// 🎂 Birthday decorations for Yeji — starts AFTER login ──────────────────────
+// ðŸŽ‚ Birthday decorations for Yeji â€” starts AFTER login â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 var bdayStarted = false;
 var bdayConfettiTimer = null, bdayBalloonTimer = null;
 // Birthday decorations disabled
@@ -5517,7 +5502,7 @@ function startBirthdayDecorations(){
   bdayShowElements();
 
   // Build string of lights across the top
-  var bulbColors = ["🟡","🔴","🟢","🔵","🟠","🟣"];
+  var bulbColors = ["ðŸŸ¡","ðŸ”´","ðŸŸ¢","ðŸ”µ","ðŸŸ ","ðŸŸ£"];
   for(var b=0;b<24;b++){
     var s = document.createElement("span");
     s.className = "bday-bulb";
@@ -5549,7 +5534,7 @@ function startBirthdayDecorations(){
   }
 
   // Balloons and flowers
-  var balloonEmojis = ["🎈","🎀","🎁","🎊","🎉","🌸","🌺","🌼","🌻","💐","⭐","✨","🎂","🍰","🎵"];
+  var balloonEmojis = ["ðŸŽˆ","ðŸŽ€","ðŸŽ","ðŸŽŠ","ðŸŽ‰","ðŸŒ¸","ðŸŒº","ðŸŒ¼","ðŸŒ»","ðŸ’","â­","âœ¨","ðŸŽ‚","ðŸ°","ðŸŽµ"];
 
   function spawnBalloon(){
     if(!overlay) return;
@@ -5577,7 +5562,7 @@ function startBirthdayDecorations(){
 
 
 
-// ── WhatsApp Status ──────────────────────────────────────────────────────────
+// â”€â”€ WhatsApp Status â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 window.addEventListener("load", function(){
   var EXPIRY = 24*60*60*1000;
   var DURATION = 5000;
@@ -5748,7 +5733,7 @@ window.addEventListener("load", function(){
     var isVid   = pendingIsVid;
     var ext     = pendingFile.name.split(".").pop().toLowerCase();
     var path    = "statuses/"+me.username+"/"+Date.now()+"."+ext;
-    capSend.disabled=true; capSend.textContent="Uploading…";
+    capSend.disabled=true; capSend.textContent="Uploadingâ€¦";
     storage.ref(path).put(pendingFile).then(function(snap){ return snap.ref.getDownloadURL(); })
       .then(function(url){
         var data = {type:isVid?"video":"image", url:url, ts:Date.now(), by:me.username};
@@ -5756,12 +5741,12 @@ window.addEventListener("load", function(){
         db.ref("statuses/"+me.username).push(data);
         capScreen.style.display="none";
         pendingFile=null;
-        capSend.disabled=false; capSend.textContent="Send ➤";
+        capSend.disabled=false; capSend.textContent="Send âž¤";
         URL.revokeObjectURL(capImg.src); URL.revokeObjectURL(capVid.src);
         capImg.src=""; capVid.src="";
         setTimeout(function(){ screen.classList.add("open"); loadStatuses(); },300);
       }).catch(function(e){
-        capSend.disabled=false; capSend.textContent="Send ➤";
+        capSend.disabled=false; capSend.textContent="Send âž¤";
         alert("Upload failed: "+e.message);
       });
   });
@@ -5825,7 +5810,7 @@ window.addEventListener("load", function(){
   svPrev.addEventListener("click", function(){ if(vIdx>0) showItem(vIdx-1); });
   svNext.addEventListener("click", function(){ showItem(vIdx+1); });
 
-  // ── Hold to pause / drag down to close ──────────────────────────────────────
+  // â”€â”€ Hold to pause / drag down to close â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
   var tsX=0, tsY=0, holding=false, dragging=false, dragY=0;
 
   viewer.addEventListener("touchstart", function(e){
@@ -5855,7 +5840,7 @@ window.addEventListener("load", function(){
     holding = false;
     if(dragging){
       if(dragY > 120){
-        // Drag far enough → close
+        // Drag far enough â†’ close
         viewer.style.transform=""; viewer.style.background="";
         closeViewer(); dragging=false; return;
       } else {
@@ -5981,8 +5966,8 @@ window.addEventListener("load", function(){
   }
 });
 
-// ── Shared Music Player (iframe src swap — no API required) ──────────────────
-var YOUTUBE_API_KEY = "AIzaSyD4TABcrIP8Ef5R7B4vwBsVHEEKNbCwq7E"; // ← paste your key here
+// â”€â”€ Shared Music Player (iframe src swap â€” no API required) â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+var YOUTUBE_API_KEY = "AIzaSyD4TABcrIP8Ef5R7B4vwBsVHEEKNbCwq7E"; // â† paste your key here
 
 var mediaPicker    = document.getElementById("media-picker");
 var musicPanel     = document.getElementById("music-panel");
@@ -6030,7 +6015,7 @@ function playVideo(videoId, title, channel, thumb){
   musicCurrentId   = videoId;
   musicCurrentMeta = {videoId:videoId, title:title, channel:channel, thumb:thumb};
   musicIsPlaying   = true;
-  musicPlayPause.textContent = "⏸";
+  musicPlayPause.textContent = "â¸";
   musicMiniImg.src           = thumb||"";
   musicMiniTitle.textContent = title;
   musicMiniChan.textContent  = channel;
@@ -6051,20 +6036,20 @@ function hideMiniPlayer(){
   if(musicIframe) musicIframe.src = "";
   musicCurrentId = null;
   musicIsPlaying = false;
-  musicPlayPause.textContent = "▶";
+  musicPlayPause.textContent = "â–¶";
 }
 
-// Play/pause — reload iframe with/without autoplay
+// Play/pause â€” reload iframe with/without autoplay
 musicPlayPause.addEventListener("click", function(){
   if(!musicCurrentId) return;
   if(musicIsPlaying){
     musicIsPlaying = false;
-    musicPlayPause.textContent = "▶";
+    musicPlayPause.textContent = "â–¶";
     if(musicIframe) musicIframe.src = "";
     broadcastMusic({action:"pause", videoId:musicCurrentId, ts:Date.now()});
   } else {
     musicIsPlaying = true;
-    musicPlayPause.textContent = "⏸";
+    musicPlayPause.textContent = "â¸";
     loadVideo(musicCurrentId, true);
     broadcastMusic({action:"play", videoId:musicCurrentId,
       title:musicCurrentMeta.title, channel:musicCurrentMeta.channel,
@@ -6087,7 +6072,7 @@ function listenMusic(roomId){
       musicCurrentId   = d.videoId;
       musicCurrentMeta = d;
       musicIsPlaying   = true;
-      musicPlayPause.textContent = "⏸";
+      musicPlayPause.textContent = "â¸";
       musicMiniImg.src           = d.thumb||"";
       musicMiniTitle.textContent = d.title||d.videoId;
       musicMiniChan.textContent  = d.channel||"";
@@ -6095,7 +6080,7 @@ function listenMusic(roomId){
       loadVideo(d.videoId, true);
     } else if(d.action==="pause"){
       musicIsPlaying = false;
-      musicPlayPause.textContent = "▶";
+      musicPlayPause.textContent = "â–¶";
       if(musicIframe) musicIframe.src = "";
     } else if(d.action==="stop"){
       hideMiniPlayer();
@@ -6103,7 +6088,7 @@ function listenMusic(roomId){
   });
 }
 
-// ── Tab switching ──
+// â”€â”€ Tab switching â”€â”€
 document.getElementById("media-tab-music").addEventListener("click", function(){
   document.getElementById("music-panel").style.display   = "flex";
   document.getElementById("images-panel").style.display  = "none";
@@ -6120,14 +6105,14 @@ document.getElementById("media-tab-images").addEventListener("click", function()
   loadSharedImages();
 });
 
-// ── Load shared images from Firebase ──
+// â”€â”€ Load shared images from Firebase â”€â”€
 function loadSharedImages(){
   var grid = document.getElementById("images-grid");
   if(!currentRoom){
     grid.innerHTML='<div style="grid-column:1/-1;padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Open a chat first.</div>';
     return;
   }
-  grid.innerHTML='<div style="grid-column:1/-1;padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Loading…</div>';
+  grid.innerHTML='<div style="grid-column:1/-1;padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Loadingâ€¦</div>';
   db.ref("media_links/"+currentRoom).orderByChild("ts").once("value", function(snap){
     var items=[];
     snap.forEach(function(d){ items.push(d.val()); });
@@ -6172,7 +6157,7 @@ function searchYouTube(query){
     musicResults.innerHTML='<div style="padding:16px;text-align:center;color:var(--danger);font-size:12px;">Please add your YouTube API key in the code first.</div>';
     return;
   }
-  musicResults.innerHTML='<div style="padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Searching…</div>';
+  musicResults.innerHTML='<div style="padding:20px;text-align:center;color:var(--text-muted);font-size:13px;">Searchingâ€¦</div>';
   var url="https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=12&q="+encodeURIComponent(query)+"&key="+YOUTUBE_API_KEY;
   fetch(url).then(function(r){ return r.json(); }).then(function(data){
     if(data.error){
@@ -6199,7 +6184,7 @@ function searchYouTube(query){
           +'<div style="font-size:13px;font-weight:600;color:var(--text-primary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">'+escHtml(title)+'</div>'
           +'<div style="font-size:11px;color:var(--text-muted);margin-top:2px;">'+escHtml(chan)+'</div>'
         +'</div>'
-        +'<span style="font-size:20px;color:var(--accent);flex-shrink:0;">▶</span>';
+        +'<span style="font-size:20px;color:var(--accent);flex-shrink:0;">â–¶</span>';
       row.addEventListener("click",function(){ playVideo(vid,title,chan,thumb); });
       musicResults.appendChild(row);
     });
@@ -6229,7 +6214,7 @@ openRoom = function(otherUser, otherName){
 
 <div id="status-screen">
   <div id="ss-header">
-    <span id="ss-back">←</span>
+    <span id="ss-back">â†</span>
     <h2>Status</h2>
     <button id="ss-add-btn">+ Add</button>
   </div>
@@ -6248,9 +6233,9 @@ openRoom = function(otherUser, otherName){
   <div id="ss-post-sheet">
     <h3>New Status</h3>
     <div class="ss-opts">
-      <button class="ss-opt" id="ss-photo-btn"><span class="ss-opt-icon">🖼️</span><span class="ss-opt-lbl">Photo</span></button>
-      <button class="ss-opt" id="ss-video-btn"><span class="ss-opt-icon">🎥</span><span class="ss-opt-lbl">Video</span></button>
-      <button class="ss-opt" id="ss-text-btn"><span class="ss-opt-icon">✏️</span><span class="ss-opt-lbl">Text</span></button>
+      <button class="ss-opt" id="ss-photo-btn"><span class="ss-opt-icon">ðŸ–¼ï¸</span><span class="ss-opt-lbl">Photo</span></button>
+      <button class="ss-opt" id="ss-video-btn"><span class="ss-opt-icon">ðŸŽ¥</span><span class="ss-opt-lbl">Video</span></button>
+      <button class="ss-opt" id="ss-text-btn"><span class="ss-opt-icon">âœï¸</span><span class="ss-opt-lbl">Text</span></button>
     </div>
     <div id="ss-text-wrap">
       <textarea id="ss-text-inp" placeholder="What's on your mind?"></textarea>
@@ -6264,9 +6249,9 @@ openRoom = function(otherUser, otherName){
 <!-- Status Caption Screen -->
 <div id="ss-caption-screen" style="display:none;position:fixed;inset:0;z-index:8004;background:#000;flex-direction:column;user-select:none;-webkit-user-select:none;">
   <div style="display:flex;align-items:center;gap:12px;padding:14px 16px;flex-shrink:0;">
-    <span id="ss-cap-back" style="font-size:22px;cursor:pointer;color:#fff;line-height:1;">←</span>
+    <span id="ss-cap-back" style="font-size:22px;cursor:pointer;color:#fff;line-height:1;">â†</span>
     <span style="font-size:16px;font-weight:600;color:#fff;flex:1;">Add Caption</span>
-    <button id="ss-cap-send" style="background:var(--accent);color:#fff;border:none;border-radius:20px;padding:8px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:var(--font);">Send ➤</button>
+    <button id="ss-cap-send" style="background:var(--accent);color:#fff;border:none;border-radius:20px;padding:8px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:var(--font);">Send âž¤</button>
   </div>
   <!-- Preview area -->
   <div style="flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative;">
@@ -6274,7 +6259,7 @@ openRoom = function(otherUser, otherName){
     <video id="ss-cap-vid" src="" style="max-width:100%;max-height:100%;object-fit:contain;display:none;" controls></video>
     <!-- Caption overlay at bottom of preview -->
     <div style="position:absolute;bottom:0;left:0;right:0;padding:12px 14px;background:linear-gradient(transparent,rgba(0,0,0,.7));">
-      <input id="ss-cap-input" type="text" placeholder="Add a caption…" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.4);color:#fff;font-size:15px;font-family:var(--font);outline:none;padding:6px 0;box-sizing:border-box;"/>
+      <input id="ss-cap-input" type="text" placeholder="Add a captionâ€¦" style="width:100%;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.4);color:#fff;font-size:15px;font-family:var(--font);outline:none;padding:6px 0;box-sizing:border-box;"/>
     </div>
   </div>
 </div>
@@ -6282,8 +6267,8 @@ openRoom = function(otherUser, otherName){
 <div id="ss-viewer">
   <div id="sv-prog"></div>
   <div id="sv-hdr"><div id="sv-hdr-av"></div><div><div id="sv-hdr-name"></div><div id="sv-hdr-time"></div></div></div>
-  <span id="sv-close-btn">✕</span>
-  <span id="sv-delete-btn" title="Delete status" style="display:none;position:absolute;top:22px;right:52px;font-size:20px;color:#fff;cursor:pointer;z-index:3;line-height:1;">🗑️</span>
+  <span id="sv-close-btn">âœ•</span>
+  <span id="sv-delete-btn" title="Delete status" style="display:none;position:absolute;top:22px;right:52px;font-size:20px;color:#fff;cursor:pointer;z-index:3;line-height:1;">ðŸ—‘ï¸</span>
   <img id="sv-img" src="" alt=""/>
   <video id="sv-vid" src="" playsinline></video>
   <div id="sv-txt"><div id="sv-txt-content"></div></div>
